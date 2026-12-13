@@ -1,0 +1,152 @@
+{
+  "format": "intrigarium.projet_generation_initiale.v0.7",
+  "titre": "Profil — Horreur danger — menace surnaturelle active",
+  "cadre": "Groupe restreint confronté à une menace surnaturelle réelle, active et dangereuse. Le scénario doit produire une peur concrète : les personnages sont exposés à un danger qui agit, se rapproche, blesse, détruit, menace des personnes ou transforme leur environnement. La forme réelle de la menace est fixée par une variante structurelle exclusive : entité surnaturelle incarnée, PNJ possédé ou force surnaturelle désincarnée. Les personnages doivent continuer à discuter, choisir, agir, manipuler des informations ou preuves, voter et assumer les conséquences de leurs décisions. L'objectif dramatique reste libre : il est défini par le créateur du scénario et, à défaut de précision, par l'IA génératrice.",
+  "effectif_optimal": 6,
+  "effectif_min_tolere": 5,
+  "effectif_max_tolere": 8,
+  "joueurs_min": 5,
+  "joueurs_max": 8,
+  "tours": 9,
+  "duree": "1 h 45 à 2 h 30 selon densité et effectif ; architecture prévue pour 9 tours",
+  "ton": "horreur fantastique, peur, danger surnaturel, menace active, décisions sous pression",
+  "ton_source": "Autre…",
+  "ton_autre": "horreur fantastique, peur, danger surnaturel, menace active, décisions sous pression",
+  "complexite": "moyenne",
+  "mode": "sans_mj",
+  "mode_generation_ia": "simple",
+  "mode_generation_ia_libelle": "Génération simple",
+  "modele_ia_destinataire": "IA avancée",
+  "visibilite_votes": {
+    "preference": "mixte",
+    "selon_necessites_narratives": true
+  },
+  "densite_traces_privees_observabilite": "renforcée",
+  "fiabilite_suspicions": "personnalisée",
+  "fiabilite_suspicions_precision": "Les suspicions doivent être des fragments interprétables qui modifient réellement ce qu’un personnage peut craindre, croire, protéger, révéler, risquer ou tenter face au danger. Elles ne doivent pas toutes être présentes d’emblée : certaines informations importantes doivent apparaître en cours de jeu par des actions, événements, messages déclenchés ou autres mécanismes compatibles avec le scénario. La progression ne doit pas devenir une collecte obligatoire d’objets, de documents ou de vérifications techniques, et aucun quota fixe de suspicions ou d’acquisitions ne doit se substituer à la densité de jeu réglée par Intrigagen.",
+  "parametres_suspicion": {
+    "fiabilite_suspicions": "personnalisée",
+    "precision_personnalisee": "Les suspicions doivent être des fragments interprétables qui modifient réellement ce qu’un personnage peut craindre, croire, protéger, révéler, risquer ou tenter face au danger. Elles ne doivent pas toutes être présentes d’emblée : certaines informations importantes doivent apparaître en cours de jeu par des actions, événements, messages déclenchés ou autres mécanismes compatibles avec le scénario. La progression ne doit pas devenir une collecte obligatoire d’objets, de documents ou de vérifications techniques, et aucun quota fixe de suspicions ou d’acquisitions ne doit se substituer à la densité de jeu réglée par Intrigagen."
+  },
+  "variante_structurelle_verite": {
+    "format": "intrigarium.variante_structurelle_verite.v1",
+    "axe": "forme réelle de la menace surnaturelle",
+    "selection_auteur": {
+      "mode": "tirage_selon_profil",
+      "variante_forcee_id": ""
+    },
+    "possibilites": [
+      {
+        "id": "entite_incarnee",
+        "nom": "Entité surnaturelle incarnée",
+        "description": "La menace possède une présence physique propre : démon, créature, bête surnaturelle ou autre entité capable d’agir directement dans le monde matériel.",
+        "probabilite": 33.333333,
+        "contrat_positif": "La vérité canonique comporte une entité surnaturelle réellement incarnée, dotée d’une présence physique et d’une capacité d’action matérielle. Sa nature, ses limites, ses modes d’action et ses vulnérabilités éventuelles doivent être cohérents dès la génération initiale. La possibilité de la combattre, la neutraliser, la détruire, la contenir, l’éviter ou lui échapper dépend du scénario : elle est fixée par le créateur et, à défaut de précision, par l’IA génératrice."
+      },
+      {
+        "id": "pnj_possede",
+        "nom": "PNJ possédé",
+        "description": "La menace surnaturelle agit à travers un PNJ possédé, qui n’est plus pleinement lui-même et devient une source active de peur et de danger.",
+        "probabilite": 33.333333,
+        "contrat_positif": "La vérité canonique comporte la possession surnaturelle réelle d’un PNJ. Aucun personnage joueur ne peut être le possédé principal. La possession doit modifier concrètement les actes, capacités, comportements ou effets produits par ce PNJ. Le sort final du possédé — sauvé, libéré, condamné, tué, maintenu sous emprise ou autre issue cohérente — dépend du scénario : il est fixé par le créateur et, à défaut de précision, par l’IA génératrice."
+      },
+      {
+        "id": "force_desincarnee",
+        "nom": "Force surnaturelle désincarnée",
+        "description": "La menace n’a pas de corps propre : elle agit par les lieux, objets, sons, images, déplacements, phénomènes physiques, atteintes aux personnes ou autres manifestations surnaturelles.",
+        "probabilite": 33.333334,
+        "contrat_positif": "La vérité canonique comporte une force surnaturelle réelle sans incarnation physique propre. Elle peut agir sur l’environnement, les objets et les PNJ, et peut blesser les personnages joueurs lorsque le scénario sait représenter cette conséquence sans supprimer leur participation. Elle ne doit pas tuer définitivement un personnage joueur avant la clôture. Ses règles d’action, ses limites et les moyens éventuels de lui résister doivent être cohérents dès la génération initiale."
+      }
+    ]
+  },
+  "mecaniques": {
+    "secrets": "imposer",
+    "jauges": "imposer",
+    "votes": "imposer",
+    "evenements_globaux": "imposer",
+    "evenements_etat": "imposer",
+    "conditions_fin": "imposer",
+    "saisie_texte": "autoriser",
+    "messages_declenches": "imposer",
+    "actions_debloquees": "imposer",
+    "votes_ponderes": "autoriser"
+  },
+  "ambiance": "Profil dramaturgique : l’horreur naît d’une menace surnaturelle certaine, dangereuse et active, pas d’un simple doute sur l’existence du fantastique.\nLa peur doit être produite par ce que la menace peut réellement faire : approcher, poursuivre, frapper, blesser, détruire, isoler, menacer des PNJ, modifier un lieu, rendre une décision urgente ou retirer des marges de sécurité.\nLes manifestations doivent rester vécues et concrètes. Elles doivent modifier ce que les personnages osent faire, ce qu’ils protègent, ce qu’ils abandonnent, ce qu’ils révèlent et les risques qu’ils acceptent.\nL’intensification doit être réelle au cours de la partie sans devenir une simple inflation spectaculaire. Le danger peut être brutal, insidieux ou intermittent, mais il doit rester crédible dans les règles propres au scénario et continuer à produire de la peur.",
+  "personnages": "Prévoir des personnages complets dont chacun possède des relations, responsabilités, intérêts, vulnérabilités et engagements qui existent au-delà de la menace.\nLeur manière de réagir au danger doit pouvoir diverger pour des raisons biographiques, affectives, morales ou pratiques, sans les réduire à des fonctions comme « le courageux », « le sceptique », « l’expert » ou « la victime ».\nChaque personnage doit disposer de moyens compatibles avec son statut réel et capables d’affecter la situation, de protéger ou d’exposer quelqu’un, de révéler ou retenir une information, de préparer une défense, d’ouvrir une fuite, d’accepter un risque ou d’y renoncer. Un bouton ne doit pas lui créer une autorité, une compétence ou un accès absent de la fiction.\nAucun personnage joueur ne peut être le support principal d’une possession qui lui retirerait son agence. Les personnages joueurs doivent rester jouables jusqu’à la clôture.",
+  "indispensables": "Respecter la doctrine Intrigarium : actions et votes font évoluer des jauges, états ou conséquences, puis événements et fins.\n\nLa menace surnaturelle est réelle dans toutes les variantes. Le scénario ne doit pas reposer sur un retournement final niant le surnaturel. Les personnages peuvent ignorer sa nature exacte, ses limites ou la bonne manière d’y faire face.\n\nLes jauges nécessaires doivent être incarnées par la situation. Elles peuvent représenter l’exposition, l’intégrité d’un lieu, la protection d’un groupe, l’emprise d’une force, l’état d’une défense ou toute autre réalité fictionnelle utile. Les surfaces joueur doivent traduire leur évolution par des conséquences compréhensibles plutôt que par un vocabulaire abstrait de progression.\n\nLes événements d’état décrivent les segments de jauge sans modifier directement les jauges.\n\nLes votes doivent porter sur ce que le groupe décide de faire, permettre, empêcher, protéger, révéler, abandonner ou risquer. Les votes ne répètent pas les mêmes questions au fil des tours. Ils visent à régler des questions parallèles, en veillant à ce que leur répétition et leur contenu ne brisent pas la causalité.\n\nLe danger doit avoir des conséquences réelles. Blessures graves et morts de PNJ sont possibles si elles sont cohérentes avec la fiction et les décisions prises. Un personnage joueur peut être blessé, diminué, isolé ou mis en danger, mais ne doit pas être définitivement éliminé avant la clôture. Une éventuelle mort d’un personnage joueur appartient à une résolution finale, jamais à une interruption anticipée de sa participation.\n\nLes agressions et conséquences ne doivent pas annuler l’agence des joueurs. Elles doivent découler d’états, de décisions, d’événements ou de règles établies, et laisser aux joueurs de véritables possibilités d’anticipation, de réaction, de protection, de fuite, de résistance ou d’arbitrage.\n\nL’objectif principal du scénario n’est pas imposé par le profil. Fuir, survivre, protéger, contenir, exorciser, affronter, détruire, sauver, comprendre ou toute autre finalité cohérente peut être retenue. Ce choix appartient au créateur du scénario et, à défaut de précision, à l’IA génératrice.\n\nLes fins doivent combiner l’état collectif, les décisions prises, les conséquences personnelles et la manière dont le groupe a répondu au danger, sans réduire la résolution à une simple réussite technique.\n\nLes décisions structurantes doivent créer de véritables arbitrages entre des biens, protections, loyautés, responsabilités, libertés, besoins de compréhension ou risques légitimes. La conduite la plus prudente ne doit pas être systématiquement la meilleure sur tous les plans. Une option risquée doit pouvoir avoir une raison fictionnelle défendable.\n\nLa menace doit continuer à évoluer après les premiers arbitrages. La seconde partie ne doit pas se contenter de gérer les conséquences initiales : de nouvelles agressions, manifestations, pertes de sécurité, changements de comportement, atteintes aux lieux ou recontextualisations doivent encore modifier ce que les personnages croient possible et les choix qui leur restent.",
+  "interactions": "Privilégier des actions concrètes qui transforment la situation, les possibilités, les relations, la protection, l’exposition, la circulation d’une information ou la capacité du groupe à faire face au danger.\n\nLes personnages peuvent selon le scénario examiner une manifestation, sécuriser un lieu, déplacer une personne, préparer un moyen de défense, ouvrir une voie de fuite, tenter un rituel établi, contenir une menace, confronter des faits ou agir directement contre elle. Ces possibilités ne forment pas une recette obligatoire : elles doivent découler de la vérité canonique propre au scénario.\n\nLes messages privés et révélations progressives doivent apporter des faits, observations, paroles, blessures, pertes, manifestations ou menaces nouvelles qui changent une décision, une responsabilité, un risque, une relation, une protection ou une possibilité d’action.\n\nLes actions rendent une confrontation possible, révèlent un fait, ouvrent ou ferment une possibilité, rendent effectif un choix ou appliquent un moyen que le personnage possède réellement. La discussion, la conviction, l’interrogation, la négociation, la menace, la promesse et l’aveu restent dans les mains des joueurs.\n\nLes informations et preuves peuvent être cachées, révélées, déplacées ou exploitées lorsqu’elles ont un effet réel sur les choix. Elles ne doivent pas transformer le scénario en enquête procédurale ni remplacer le danger vécu.\n\nLorsque plusieurs conduites sont proposées, elles doivent pouvoir être défendues pour des raisons humaines distinctes. Les joueurs choisissent ce qu’ils protègent et ce qu’ils acceptent de risquer, avec des avantages et des renoncements compréhensibles.\n\nLe danger surnaturel accompagne en permanence le jeu relationnel. Après les premières décisions d’organisation ou de protection, le jeu fait encore survenir ou recontextualise des faits menaçants qui changent ce que les personnages envisagent, ce qu’ils craignent et les possibilités d’action qui leur restent.\n\nIl doit y avoir au moins un vote sur au moins 80% des tours.",
+  "exclusions": "Ne pas produire une suite d’apparitions gratuites sans danger, conséquences ni choix.\nNe pas transformer le scénario en simple combat automatique ou en succession d’attaques qui remplacerait les relations, discussions, actions, informations, votes et arbitrages d’Intrigarium.\nNe pas résoudre le scénario par une collecte obligatoire d’objets suivie d’un geste automatique sans dilemme humain.\nNe pas transformer la progression en enquête procédurale où fouilles, comparaisons, registres ou contrôles techniques constituent l’essentiel du jeu.\nNe pas révéler finalement que le surnaturel n’existait pas : dans ce profil, il appartient toujours à la vérité canonique.\nNe pas utiliser le médical réel comme explication clinique sérieuse ; toute référence médicale éventuelle doit rester fictionnelle et dramaturgique.\nNe pas créer de gore gratuit, de contenu sexuel, humiliant ou centré sur la torture.\nNe pas imposer une possession d’enfant comme ressort obligatoire.\nNe jamais utiliser un personnage joueur comme possédé principal ni lui retirer durablement son agence.\nNe pas tuer définitivement un personnage joueur avant la clôture ni l’empêcher de participer à la suite de la partie.\nNe pas faire parler une entité comme un PNJ libre qu’un moteur Sans MJ devrait improviser et ne pas demander au moteur de comprendre des incantations libres.\nNe pas laisser une agression majeure survenir arbitrairement sans lien avec les états, règles, choix ou événements prévus dans la vérité canonique.\nNe pas construire une ligne de conduite moralement évidente qui soit systématiquement optimale sur les plans collectif, personnel, mécanique et surnaturel.\nNe pas laisser la seconde moitié du scénario devenir seulement la gestion logistique des premiers incidents : le danger doit continuer à évoluer et à produire des situations nouvelles.",
+  "remarque_libre": "Créer une horreur fantastique de danger compatible Sans MJ, dans laquelle la réalité surnaturelle est certaine et les personnages doivent faire face à une menace active. La forme de cette menace est déterminée par la variante structurelle active : entité incarnée, PNJ possédé ou force désincarnée. Le moyen de résoudre, contenir, fuir ou affronter la menace ainsi que l’objectif principal sont définis par le créateur du scénario et, à défaut de précision, par l’IA génératrice. Le profil doit pouvoir produire des scénarios très différents sans banque d’exemples imposée. Les faits nécessaires à la causalité, aux capacités de la menace et aux moyens disponibles doivent être créés dès la génération initiale dans la vérité canonique ; les corrections ultérieures ne doivent pas inventer rétrospectivement une autorité, un objet indispensable, une relation, une vulnérabilité ou une cause absente de cette vérité.\n\nVoici les 4 critères sur lesquels l'intérêt ludique du scénario sera particulièrement jugé:\n- la différenciation des choix des personnages (conséquences réellement différentes?)\n- la divergence des intérêts des personnages\n- l'influence mutuelle des personnages\n- la valeur décisionnelle des informations (les informations de tour peuvent entre autres y aider)",
+  "profil_dramaturgique": {
+    "famille": "horreur danger",
+    "variante": "entité surnaturelle incarnée, PNJ possédé ou force surnaturelle désincarnée",
+    "usage": "profil de génération Intrigagen, non jouable directement",
+    "principe": "Un groupe est confronté à une menace surnaturelle réelle qui peut lui nuire et qui continue à agir pendant la partie. La peur vient de la possibilité concrète d’être blessé, séparé, piégé, poursuivi, de perdre quelqu’un ou de voir disparaître une protection, tandis que les personnages doivent encore discuter et décider ensemble.",
+    "moteur_de_tension": [
+      "menace surnaturelle réelle et active",
+      "danger concret qui réduit progressivement les marges de sécurité",
+      "informations incomplètes sur la nature, les limites ou les moyens de résister",
+      "protections, affrontements, fuites, révélations et renoncements coûteux",
+      "résolution cohérente avec la forme réelle de menace active"
+    ],
+    "taille_recommandee": "5 à 8 joueurs, optimal 6",
+    "duree_recommandee": "9 tours"
+  },
+  "resume_profil": "Horreur fantastique de danger où le surnaturel est réel et menace concrètement le groupe. Selon la variante active, le danger prend la forme d’une entité incarnée, d’un PNJ possédé ou d’une force désincarnée. Le scénario maintient les exigences classiques d’Intrigarium — personnages complets, discussions, actions, informations, votes, jauges, événements et fins — tandis que la menace agit et se renforce. L’objectif et le moyen d’y répondre restent libres, sous contrôle du créateur du scénario ou, à défaut, de l’IA génératrice.",
+  "flux_information_chronologique": {
+    "principe": "Les informations importantes ne doivent pas toutes être disponibles dès le départ. La progression doit révéler la nature précise, les règles, les intentions, les limites, les conséquences ou les moyens d’action liés à la menace selon les besoins de la dramaturgie et la densité réglée dans Intrigagen, sans pourcentage ni minimum fixe propre à ce profil.",
+    "fiches_initiales": "Chaque personnage doit disposer dès le début d’assez de raisons, relations, inquiétudes, informations et moyens réels pour agir et parler. Les acquisitions ultérieures enrichissent ensuite la situation par de nouveaux faits, observations, blessures, paroles, manifestations, risques ou possibilités.",
+    "acquisitions_en_jeu": "Les nouvelles informations doivent réellement être nouvelles pour leurs destinataires et changer une relation, un risque, une responsabilité, une protection, une décision ou une possibilité d’action. Chaque acquisition présente d’abord le fait fictionnel nouvellement accessible et laisse les joueurs décider de son importance.",
+    "garde_fou": "La progression de connaissance ne doit pas devenir la forme dominante du jeu par défaut : elle doit rester liée à des décisions, agressions, protections et conséquences qui transforment aussi la situation."
+  },
+  "anti_redite": true,
+  "densite_jeu": {
+    "prereglage": "moyenne",
+    "base_prereglage": "moyenne",
+    "actions_candidates_personnage_tour": 7,
+    "suspicions_actives_personnage": 5,
+    "profondeur_chaine": 4,
+    "atomes_prerequis": 3
+  },
+  "progression_dramaturgique": {
+    "principe": "La partie fait évoluer simultanément la peur, le danger et les possibilités d’action sans imposer une recette tour par tour. Les premiers incidents établissent que quelque chose menace réellement le groupe ; des manifestations ou agressions ultérieures réduisent les marges de sécurité, révèlent des règles du danger ou rendent certains choix plus coûteux ; puis le groupe agit avec les moyens dont il dispose. La seconde moitié doit encore contenir une progression effective du danger : attaque nouvelle, perte de protection, modification d’un PNJ, atteinte à un lieu, conséquence inattendue ou recontextualisation qui change ce que les personnages peuvent faire.",
+    "memoire": "Les décisions antérieures doivent laisser des conséquences : une protection accordée ou refusée, une confiance rompue, une vérité révélée, un lieu sécurisé ou abandonné, une personne exposée, une défense préparée, une blessure ou un geste irréversible doit pouvoir peser sur la suite.",
+    "cloture": "La clôture doit raconter ce qui a été sauvé, perdu, détruit, contenu, fui, assumé, révélé ou sacrifié, ainsi que les conséquences personnelles des décisions prises face au danger.",
+    "arbitrages": "À mesure que la menace se resserre, les décisions importantes doivent opposer des biens ou responsabilités réellement défendables plutôt qu’une bonne conduite évidente à une mauvaise. Une conduite protectrice peut coûter une possibilité d’action, une information, un temps précieux, une relation ou une autre forme de marge. Une conduite plus risquée doit avoir une raison fictionnelle légitime."
+  },
+  "principes_de_construction": {
+    "cadre": "Choisir un cadre où des personnes ont déjà des liens, obligations ou raisons de rester impliquées lorsque le danger apparaît, et où la menace peut réellement réduire leurs possibilités de sécurité, de fuite ou de contrôle.",
+    "regime": "Appliquer la variante structurelle de vérité déjà figée dans la session avant de concevoir l’intrigue ; `variante_active` et son `contrat_positif` constituent la vérité canonique structurante de cette génération. Le surnaturel est toujours réel.",
+    "signes": "Introduire des manifestations concrètes et sensibles qui établissent progressivement le danger. Elles doivent pouvoir effrayer par leurs effets, leur proximité, leur imprévisibilité limitée ou leurs conséquences, sans dépendre uniquement d’un spectaculaire croissant.",
+    "personnages": "Construire les personnages comme des personnes avant de distribuer leurs réactions au danger ; leurs intérêts et relations doivent produire des raisons distinctes d’agir, de rester, de fuir, de protéger, de révéler ou de prendre un risque.",
+    "progression": "Faire apparaître en cours de jeu de nouvelles informations, manifestations ou agressions qui changent les décisions, les risques, les responsabilités, les relations ou les possibilités d’action, sans nombre minimal imposé et sans vider les fiches initiales. La seconde moitié doit encore contenir une progression effective du danger.",
+    "bascule": "Prévoir au moins une décision importante qui doit être prise alors que le groupe connaît l’existence du danger mais ne maîtrise pas encore complètement sa nature, ses règles, ses limites ou la meilleure manière d’y répondre.",
+    "cloture": "Faire dépendre la clôture de ce que les personnages ont protégé, exposé, sauvé, détruit, fui, contenu, révélé, accepté ou refusé, et non de la seule exécution correcte d’une procédure.",
+    "arbitrages": "Construire les décisions structurantes de sorte qu’aucune ligne morale unique ne domine tous les axes. Une conduite protectrice doit pouvoir comporter un renoncement réel, et une conduite plus risquée doit avoir une raison fictionnelle légitime.",
+    "surfaces_joueur": "Écrire les surfaces joueur comme de la fiction vécue : faits, perceptions, paroles, documents, gestes, blessures, attaques, pertes de sécurité et conséquences. Les analyses de causalité, les règles complètes de la menace et les contrôles de cohérence appartiennent aux couches auteur et de contrôle ; le texte joueur donne la matière à vivre, interpréter et décider."
+  },
+  "anti_redite_directive": "Le profil doit varier librement les cadres, relations, formes de menace, manifestations, capacités, vulnérabilités éventuelles et types de conséquences. Il ne doit pas recycler mécaniquement les images, lieux, objets, rituels, créatures ou dispositifs d’anciens scénarios ou d’anciens exemples de profil. L’anti-redite doit venir de la diversité de la situation humaine, de la variante structurelle de menace et des choix de résolution, non d’une nouvelle banque d’exemples.",
+  "doctrine_generation_concrete": {
+    "statut": "profil aligné sur la génération concrète, romanesque, humaniste et le contre-moteur",
+    "portee": "texte de profil uniquement ; aucune modification de moteur, de scénario, de vote, de jauge, de condition ou d'interface",
+    "regles": [
+      "Les personnages doivent être écrits comme des personnes complètes avec relations, responsabilités, intérêts, vulnérabilités et engagements propres ; ils ne doivent pas être réduits à une fonction de victime, combattant, expert, sceptique ou gardien de l’explication",
+      "Sur toutes les surfaces destinées aux joueurs, présenter affirmativement ce qui est perçu, entendu, découvert, lu, reconnu, accompli, subi ou rendu possible. Une information, une preuve ou une révélation s’arrête au fait fictionnel qu’elle apporte et à ses conséquences concrètes ; les joueurs relient eux-mêmes les faits disponibles et choisissent leur conduite",
+      "La menace surnaturelle est toujours réelle. La variante structurelle détermine sa forme réelle — entité incarnée, PNJ possédé ou force désincarnée — et cette vérité doit être cohérente de bout en bout",
+      "Les manifestations, objets, traces, documents et vérifications matérielles ne doivent pas constituer par défaut la matière principale du jeu ; lorsqu’un élément matériel est utilisé, son intérêt ludique doit venir de ce qu’il change dans une relation, une responsabilité, un risque, une protection, une décision ou une possibilité d’action",
+      "La progression des suspicions et informations doit être réelle mais ne doit pas être régie par un quota fixe ni transformer le scénario en collecte de preuves ; elle doit respecter la densité de jeu réglée par Intrigagen et rester liée à des transformations de situation",
+      "Une action ne doit pas convaincre, interroger, négocier, menacer, faire promettre, obtenir un aveu ou produire l’adhésion d’un autre personnage à la place des joueurs ; elle doit seulement rendre effectif ce que le personnage peut réellement provoquer dans la fiction",
+      "Les votes doivent décider d’une conduite collective ou d’une conséquence fictionnelle et ne doivent pas décider par eux-mêmes de la réalité du surnaturel, de la sincérité d’un personnage ou de l’interprétation correcte d’un signe",
+      "Les moyens d’action doivent être compatibles avec le statut réel des personnages ; aucun bouton ne doit créer une autorité, une compétence, un accès, un objet, un rituel, une arme ou un pouvoir absent de la vérité canonique",
+      "Les jauges et états internes doivent être traduits sur les surfaces joueur par des manifestations et conséquences fictionnelles compréhensibles sans vocabulaire de tableau de bord",
+      "Les agressions, blessures et pertes de sécurité doivent découler de règles, états, événements ou décisions établis. Elles ne doivent pas être arbitraires ni supprimer l’agence des joueurs",
+      "Aucun personnage joueur ne peut être le possédé principal. Aucun personnage joueur ne doit être définitivement éliminé avant la clôture ; une éventuelle mort appartient à une résolution finale",
+      "Les PNJ peuvent être blessés ou tués en cours de partie lorsque cela découle cohérentement de la menace, des états et des décisions. Les personnages joueurs peuvent subir des blessures ou limitations qui restent jouables",
+      "L’objectif principal et la manière possible de répondre à la menace sont définis par le créateur du scénario et, à défaut de précision, par l’IA génératrice ; le profil n’impose ni fuite, ni combat, ni exorcisme, ni destruction comme solution universelle",
+      "Les faits concrets nécessaires à une causalité, une relation, un accès, une manifestation, une vulnérabilité, une capacité de la menace ou une conséquence doivent être créés dès la génération initiale plutôt qu’inventés en correction tardive",
+      "Les décisions structurantes doivent créer de véritables arbitrages entre des biens, protections, loyautés, responsabilités, libertés ou risques légitimes ; une même ligne de conduite ne doit pas être systématiquement la plus favorable sur les axes collectifs, personnels, mécaniques et face à la menace",
+      "La progression du danger doit rester active tout au long du scénario : après les premiers incidents et arbitrages, de nouvelles agressions, manifestations, pertes de sécurité ou recontextualisations doivent encore modifier ce que les personnages croient possible, augmenter la peur et changer leurs possibilités d’action, sans remplacer le jeu humain par une simple succession de scènes d’attaque"
+    ]
+  },
+  "referentiel_resultats_personnels": "intrigarium.scores.v1"
+}

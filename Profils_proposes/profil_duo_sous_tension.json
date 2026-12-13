@@ -1,0 +1,122 @@
+{
+  "format": "intrigarium.projet_generation_initiale.v0.7",
+  "titre": "Profil — Duo sous tension",
+  "cadre": "Scénario pour deux joueurs. Deux personnages agonistes au sens dramaturgique poursuivent un objectif commun qui exige réellement leur coopération, mais ils n'accordent pas la même valeur aux différentes formes possibles de réussite. Chacun possède une priorité personnelle secrète à l'intérieur de cet objectif commun ; ces priorités sont partiellement concurrentes et aucun personnage ne doit pouvoir fabriquer directement sa propre réussite par ses actions ou ses révélations. Le scénario doit être conçu comme une forme ludique propre au duo : l'absence de groupe est compensée par une forte densité d'informations, de choix, de conséquences, de leviers croisés et de tiers non joués qui donnent un visage humain aux décisions.",
+  "effectif_optimal": 2,
+  "effectif_min_tolere": 2,
+  "effectif_max_tolere": 2,
+  "joueurs_min": 2,
+  "joueurs_max": 2,
+  "tours": 18,
+  "duree": "1 h 30 environ",
+  "ton": "dramatique",
+  "ton_source": "dramatique",
+  "ton_autre": "",
+  "complexite": "riche",
+  "mode": "sans_mj",
+  "mode_generation_ia": "simple",
+  "mode_generation_ia_libelle": "Génération simple",
+  "modele_ia_destinataire": "IA avancée",
+  "visibilite_votes": {
+    "preference": "mixte",
+    "selon_necessites_narratives": true
+  },
+  "densite_traces_privees_observabilite": "standard",
+  "fiabilite_suspicions": "personnalisée",
+  "fiabilite_suspicions_precision": "Distribuer l'information privée de manière asymétrique et progressive. Les deux joueurs doivent disposer dès l'ouverture de matière suffisante pour agir, mais ils ne doivent ni connaître toute la situation ni pouvoir déduire immédiatement la priorité personnelle de l'autre. Les informations nouvelles doivent modifier une décision, une négociation, une possibilité d'action, un rapport à un tiers ou la lecture d'une priorité ; elles ne doivent pas seulement ajouter du texte.\n\nPour `sens_en_jeu` ou `pourquoi_c_est_utile`, employer une fonction relationnelle courte lorsque cela aide la lecture : secret de confiance, secret de pression, contradiction à expliquer, secret défensif, secret de rupture, secret de rapprochement, engagement envers un tiers ou levier de négociation. Pour une preuve, préciser brièvement ce qu'elle change dans la confiance, la compréhension d'un choix ou la possibilité d'un accord, sans transformer cette aide en solution imposée.",
+  "parametres_suspicion": {
+    "fiabilite_suspicions": "personnalisée",
+    "precision_personnalisee": "Distribuer l'information privée de manière asymétrique et progressive. Les deux joueurs doivent disposer dès l'ouverture de matière suffisante pour agir, mais ils ne doivent ni connaître toute la situation ni pouvoir déduire immédiatement la priorité personnelle de l'autre. Les informations nouvelles doivent modifier une décision, une négociation, une possibilité d'action, un rapport à un tiers ou la lecture d'une priorité ; elles ne doivent pas seulement ajouter du texte.\n\nPour `sens_en_jeu` ou `pourquoi_c_est_utile`, employer une fonction relationnelle courte lorsque cela aide la lecture : secret de confiance, secret de pression, contradiction à expliquer, secret défensif, secret de rupture, secret de rapprochement, engagement envers un tiers ou levier de négociation. Pour une preuve, préciser brièvement ce qu'elle change dans la confiance, la compréhension d'un choix ou la possibilité d'un accord, sans transformer cette aide en solution imposée."
+  },
+  "densite_jeu": {
+    "prereglage": "riche",
+    "base_prereglage": "riche",
+    "actions_candidates_personnage_tour": 10,
+    "suspicions_actives_personnage": 7,
+    "profondeur_chaine": 5,
+    "atomes_prerequis": 4
+  },
+  "mecaniques": {
+    "secrets": "imposer",
+    "jauges": "imposer",
+    "votes": "imposer",
+    "evenements_globaux": "imposer",
+    "evenements_etat": "imposer",
+    "conditions_fin": "imposer",
+    "saisie_texte": "autoriser",
+    "messages_declenches": "imposer",
+    "actions_debloquees": "imposer",
+    "votes_ponderes": "imposer"
+  },
+  "ambiance": "Orientation romanesque et humaniste. La tension doit venir de deux personnes qui ont de bonnes raisons de réussir ensemble mais qui n'essaient pas de donner la même forme à cette réussite. Leur histoire commune, leurs engagements, leurs responsabilités et les personnes absentes qu'elles veulent protéger ou satisfaire doivent compter autant que les faits matériels. La fiction peut comporter des objets, des contraintes techniques ou des ressources lorsque le sujet les rend naturels, mais ils doivent servir les relations et les décisions plutôt que devenir un inventaire ou une procédure à optimiser. Le duo doit donner l'impression d'un monde habité : des tiers nommés peuvent écrire, appeler, attendre, dépendre d'une décision, apporter une information ou subir une conséquence sans devenir des personnages jouables.",
+  "personnages": "Construire les deux personnages comme des personnes avant de les réduire à des fonctions. Ils doivent avoir une raison forte de coopérer, une histoire ou une responsabilité qui rende cette coopération crédible, des accès différents à l'information et des coûts personnels différents devant les mêmes choix. Chacun connaît sa propre priorité personnelle ; celle de l'autre n'est jamais affichée publiquement. Les priorités doivent rester compatibles avec une réussite collective viable mais assez concurrentes pour que leur identification ait une valeur stratégique réelle. Aucun personnage ne doit disposer, dans son propre compagnon, d'un levier direct qui lui attribue ses propres bénéfices personnels. Les tiers non joués peuvent être fortement caractérisés et liés différemment aux deux personnages afin de donner aux décisions des conséquences humaines concrètes.",
+  "indispensables": "Conserver une architecture collective riche : le profil générique vise en principe six jauges publiques réellement collectives, afin que les priorités personnelles ne soient pas déductibles de la simple existence d'une ou deux dimensions privilégiées. Un profil spécifique peut ajuster ce nombre si sa fiction l'exige, mais doit préserver un espace collectif assez large. Plusieurs formes de fin collective satisfaisante doivent rester possibles. Ces dimensions ne sont pas des leurres destinés à cacher les priorités personnelles : elles doivent toutes compter pour la situation commune. Les barèmes de scores donnent à certaines de ces dimensions, décisions ou conséquences une importance particulière pour chaque personnage, sans transformer la réussite collective en somme de deux compteurs privés.\n\nLes leviers personnels doivent être croisés. Lorsqu'une dimension ou une condition nourrit directement la réussite personnelle d'un personnage, les actions et révélations contrôlées par ce personnage ne doivent pas constituer le chemin direct vers cette réussite. L'autre joueur, les décisions réellement collectives et les chaînes causales distribuées doivent fournir l'essentiel des moyens nécessaires. Les votes peuvent contribuer à une priorité personnelle seulement s'ils restent véritablement collectifs et ne deviennent pas un bouton unilatéral du bénéficiaire.\n\nLes actions doivent avoir des effets croisés, des coûts, des renoncements, des risques ou des conséquences relationnelles. Une action utile à une priorité personnelle doit rester défendable pour d'autres raisons dans la fiction, afin que l'insistance d'un joueur fournisse un indice sans révéler automatiquement son objectif. Les informations, preuves et événements doivent ouvrir ou reconfigurer des trajectoires plutôt que remplir l'écran.\nLes actions peuvent aussi signer une interaction avec un personnage extérieur aux joueurs.\n\nLes fins doivent croiser l'état commun, les arbitrages réellement joués, la relation et les engagements envers les tiers.",
+  "interactions": "RIVALITÉ DUO — paramètre de conception à expliciter dans tout profil spécifique dérivé. Pour ce profil générique, la rivalité visée est MODÉRÉE. Les intérêts des deux personnages peuvent converger moyennant des compromis, sans rendre la négociation inutile. Identifier la priorité de l'autre doit donner un avantage stratégique concret : mieux négocier son concours, demander une contrepartie, choisir une autre branche, préserver un levier ou contrarier une priorité sans devoir saboter l'objectif commun. Aucun niveau de score ni résultat simultané n’est exigé.\n\nLorsqu'un créateur humain, éventuellement assisté par IA, dérive un profil Duo spécifique, il doit préciser la rivalité attendue. FAIBLE : intérêts souvent compatibles. MODÉRÉE : compromis et arbitrages significatifs. ÉLEVÉE : intérêts fortement concurrents, mais objectif commun suffisamment important pour décourager son sabotage. Décrire les formes de concurrence dans la fiction, sans imposer de seuil, d’écart ou de probabilité de score.\n\nLa discussion entre les joueurs reste libre, mais le jeu ne doit pas dépendre d'un arbitrage subjectif de persuasion. Les interactions doivent s'appuyer sur des décisions fermées, des actions uniques ou concurrentes, des informations privées, des révélations, des votes, des conséquences différées et des leviers que l'autre détient. Le secret de la priorité personnelle doit avoir une utilité stratégique réelle : si la révéler dès l'ouverture ne change rien aux décisions possibles de l'autre, la rivalité est trop décorative pour le niveau demandé.\n\nIl doit y avoir au moins un vote sur au moins 80% des tours.",
+  "exclusions": "Ne pas produire un simple scénario de groupe réduit.\nNe pas transformer le duo en duel frontal ou en jeu à somme nulle : les deux personnages doivent conserver un objectif commun qui mérite réellement d'être sauvé.\nNe pas imposer un traître caché, un saboteur ou un antagoniste interne comme moteur par défaut.\nNe pas donner à un personnage des actions ou révélations personnelles qui lui attribuent directement ses propres bénéfices personnels ; ne pas contourner cette règle par un bouton terminal décoratif.\nNe pas rendre les priorités personnelles parfaitement compatibles au point que leur secret n'ait aucune valeur stratégique.\nNe pas réduire la rivalité à deux jauges opposées ou à un échange mécanique de points.\nNe pas faire des autres dimensions collectives de simples leurres.\nNe pas transformer le scénario en simulation de procédure, en succession de contrôles, en inventaire de ressources ou en catalogue d'objets à manipuler.\nNe pas réduire les personnages à leur fonction technique, professionnelle ou institutionnelle.\nNe pas utiliser un vote à deux comme une majorité ordinaire impossible ni rendre un vote pondéré unilatéralement contrôlable par le personnage qu'il avantage.\nNe pas faire dépendre une réussite d'une interprétation libre du moteur.\nNe pas ajouter de troisième personnage jouable par défaut.",
+  "remarque_libre": "Profil expérimental de Duo sous tension, refondu autour d'une coopération concurrente. Le cœur du jeu est moins la quantité de contenu que la densité d'interdépendance : deux personnes ont besoin de réussir ensemble, mais chacune veut secrètement orienter cette réussite vers une priorité que l'autre peut aider, négocier ou contrarier. Le compagnon doit fournir suffisamment de matière ludique pour remplacer une partie de la complexité sociale absente à deux joueurs, sans transformer le jeu en tableau de bord abstrait.\n\nOrientation romanesque et humaniste : les jauges, états, coûts et rapports de force restent des outils internes de conception. Sur les surfaces joueur, ils doivent autant que possible prendre la forme de personnes, de gestes, de choix, de conséquences, d'engagements et de changements visibles dans le monde. Si une clarification exige un nom, un lieu, un objet, un détenteur ou une causalité, ce fait doit être créé dès la génération initiale dans la vérité canonique et les champs appropriés.\n\nVoici les 4 critères sur lesquels l'intérêt ludique du scénario sera particulièrement jugé:\n- la différenciation des choix des personnages (conséquences réellement différentes?)\n- la divergence des intérêts des personnages\n- l'influence mutuelle des personnages\n- la valeur décisionnelle des informations (les informations de tour peuvent entre autres y aider)",
+  "profil_dramaturgique": {
+    "famille": "duo sous tension",
+    "variante": "coopération nécessaire et priorités personnelles concurrentes",
+    "usage": "profil de génération Intrigagen, non jouable directement",
+    "principe": "Deux personnages poursuivent une réussite commune dont plusieurs formes restent possibles. Chacun possède une priorité personnelle secrète à l'intérieur de cet espace commun et dépend largement de l'autre pour la faire aboutir.",
+    "objectif_commun": "Créer un état final commun suffisamment désirable pour les deux personnages pour que leur coopération reste rationnelle jusqu'à la fin, même lorsqu'ils se contrarient sur la forme précise de cette réussite.",
+    "concurrence_personnelle": "Les priorités personnelles doivent être assez distinctes pour produire des arbitrages et donner une valeur stratégique à leur secret, mais leur opposition ne doit pas convertir par défaut l'un des personnages en antagoniste de la réussite commune.",
+    "interdependance": "La réussite personnelle se construit principalement par les leviers détenus par l'autre personnage, les décisions réellement collectives et les chaînes causales distribuées. Chacun peut contribuer largement à la réussite commune sans disposer du bouton de sa propre réussite.",
+    "tiers_non_joueurs": "Le monde peut être peuplé de tiers nommés qui existent par messages, attentes, informations, engagements et conséquences. Ils enrichissent la fiction et donnent un visage aux enjeux, sans remplacer l'interdépendance entre les deux joueurs.",
+    "difference_avec_secrets_sous_objectif_commun": "Le secret ne porte pas seulement sur des informations à partager : il porte aussi sur la forme de réussite que chacun cherche à privilégier, et le fait de décoder l'autre doit modifier la négociation des leviers.",
+    "difference_avec_factions_divergentes": "Il n'existe pas deux camps séparés. Les deux personnages ont besoin du même espace de réussite collective et leur rivalité se déploie à l'intérieur de cet espace.",
+    "difference_avec_traitre_cache": "Aucun personnage n'a pour fonction normale de faire échouer l'objectif commun. Contrarier la priorité personnelle de l'autre ne doit pas rendre rationnel le sabotage du monde partagé.",
+    "compatibilite_sans_mj": "Compatible si les informations, actions, conséquences, votes, événements et fins nécessaires à l'arbitrage sont pré-écrits sous forme fermée et si aucune réussite ne dépend d'une interprétation libre de la persuasion."
+  },
+  "resume_profil": "Deux personnages doivent réussir quelque chose ensemble, mais chacun veut secrètement donner à cette réussite une forme particulière qu'il ne peut obtenir sans l'autre. Les compagnons fournissent informations asymétriques, leviers croisés, choix et conséquences ; les tiers non joués donnent un visage humain aux décisions ; les votes servent d'arbitrages collectifs où l'histoire accumulée compte.",
+  "procedure_duo_sous_tension": {
+    "etape_premisse": "Définir un objectif commun assez important pour que les deux personnages aient une raison durable de coopérer et plusieurs formes collectivement satisfaisantes de réussite.",
+    "etape_personnages": "Créer deux personnes liées par une responsabilité, une histoire ou une nécessité commune ; leur donner des coûts, relations, informations et engagements différents devant les mêmes décisions.",
+    "etape_priorites": "Attribuer à chacun une priorité personnelle secrète à l'intérieur de l'objectif commun. Ces priorités doivent être concurrentes selon le niveau de rivalité défini dans `interactions`, sans devenir deux camps indépendants.",
+    "etape_jauges": "Créer un ensemble de dimensions publiques réellement collectives assez large pour que les priorités personnelles ne soient pas déductibles de la simple existence des jauges. Toutes doivent compter pour le monde commun et plusieurs doivent participer aux fins satisfaisantes.",
+    "etape_leviers": "Distribuer les leviers de façon croisée : chacun doit détenir des moyens qui comptent pour l'autre, avec des effets multiples, des coûts et des raisons fictionnelles défendables.",
+    "etape_information": "Faire apparaître progressivement des informations privées, preuves, messages de tiers ou conséquences qui changent la valeur des choix et permettent de mieux lire la priorité adverse sans la révéler automatiquement.",
+    "etape_votes": "Placer les votes aux moments où une divergence réelle doit être résolue. Leur résultat doit dépendre de l'histoire accumulée sans devenir un pouvoir unilatéral permanent.",
+    "etape_fins": "Construire plusieurs issues communes et des barèmes de scores qui évaluent ce que cette même histoire signifie pour chacun. Préserver la possibilité d'un compromis selon le niveau de rivalité demandé."
+  },
+  "structure_recommandee": {
+    "ouverture": "Installer la nécessité de coopération, les premiers engagements envers le monde et les tiers, et assez de matière privée pour que chacun puisse agir sans comprendre déjà la priorité de l'autre.",
+    "developpement": "Faire apparaître des conséquences et informations qui rendent plusieurs formes de réussite commune différemment désirables pour les deux personnages.",
+    "bascule": "Introduire des choix réellement concurrents, des leviers dont la valeur dépend de ce que l'on a compris de l'autre et des décisions collectives qui engagent la suite.",
+    "resolution": "Faire payer les arbitrages accumulés, laisser les tiers et la relation porter les conséquences, puis résoudre conjointement l'état du monde et les scores personnels."
+  },
+  "modele_votes_ponderes": {
+    "consigne": "Chaque vote structurant doit être une décision de fiction dont les options engagent des formes différentes de la réussite commune. Les pondérations éventuelles doivent provenir d'états, de légitimités ou de conséquences acquises auparavant ; elles ne doivent pas être une propriété arbitraire et permanente d'un joueur. Les bonus liés aux jauges doivent soutenir des options de fiction et conserver une résolution réellement collective."
+  },
+  "flux_information_chronologique": {
+    "regle": "Ne pas placer toute l'information sensible, toutes les preuves ni tous les leviers dans les fiches initiales. Les deux personnages doivent commencer avec assez d'éléments pour agir, mais une part réelle de ce qui modifiera leurs arbitrages doit apparaître en cours de partie.",
+    "repartition_recommandee": {
+      "initiale": "Donner à chacun sa situation, sa priorité personnelle, des raisons d'agir et des informations propres, sans livrer toute la causalité future ni la priorité de l'autre.",
+      "en_cours_de_jeu": "Faire émerger informations, messages, preuves, conséquences ou leviers par les mécanismes existants lorsqu'ils changent une décision, un rapport à un tiers ou la valeur d'une négociation.",
+      "preuve_verrouillee": "Une preuve verrouillée doit changer une possibilité, une décision ou un rapport de force ; elle ne doit pas seulement confirmer ce que les deux joueurs savent déjà.",
+      "information_confirmee": "Quand une information devient publique, distinguer le fait montré, ce qu'il permet raisonnablement de conclure et ce que sa révélation change dans la décision ou la relation."
+    },
+    "garde_fou": "Éviter à la fois les fiches saturées dès l'ouverture et la rétention artificielle qui empêcherait d'agir. La chronologie doit nourrir négociation, confiance, rivalité et conséquences plutôt que retarder arbitrairement l'information."
+  },
+  "votes_ponderes_bonus_vote": "imposer",
+  "precision_mecaniques_duo_sous_tension": {
+    "votes_ponderes_bonus_vote": "Les votes pondérés et les bonus issus de l'histoire accumulée sont requis lorsque le scénario doit départager une divergence ; ils doivent rester lisibles et ne pas garantir à un personnage le résultat qui sert sa priorité personnelle.",
+    "secrets_leviers": "Les informations privées et leviers doivent être asymétriques, progressifs et utiles à la négociation ou aux trajectoires ; leur volume relève de la Densité de jeu structurée et de la fiction créée.",
+    "saisie_texte": "Autoriser seulement des réponses fermées ou codes objectifs ; aucune réussite ne doit dépendre d'une interprétation libre."
+  },
+  "anti_redite": false,
+  "doctrine_generation_concrete": {
+    "statut": "profil aligné sur la génération concrète, romanesque et humaniste",
+    "portee": "texte de profil uniquement ; aucune modification de moteur, de scénario, de vote, de jauge, de condition ou d'interface",
+    "regles": [
+      "traduire les jauges et états internes en manifestations fictionnelles compréhensibles pour les joueurs",
+      "Les actions et votes doivent être formulés comme des gestes ou décisions qui engagent des personnes et des conséquences, plutôt que comme la simple exécution correcte d'une procédure",
+      "distinguer le fait ou l'objet de preuve de la conclusion qu'il permet",
+      "créer dès la génération initiale les personnes, lieux, objets et causalités nécessaires plutôt que les inventer en correction tardive",
+      "La richesse ludique du duo ne doit pas être fournie principalement par des procédures, contrôles, vérifications techniques, manipulations de matériel ou démarches administratives",
+      "La matière de jeu doit provenir prioritairement de décisions qui engagent des personnes, des relations, des engagements, des informations asymétriques, des arbitrages, des renoncements, des risques ou des conséquences humaines",
+      "Une action technique ne doit être retenue comme action de jeu que si son intérêt ludique vient d'un choix ou d'une conséquence fictionnelle distincte de la seule bonne exécution d'une procédure : elle doit notamment pouvoir ouvrir ou fermer une possibilité, exposer ou protéger quelqu'un, engager une relation, modifier une négociation ou faire payer un arbitrage"
+    ]
+  },
+  "referentiel_resultats_personnels": "intrigarium.scores.v1"
+}

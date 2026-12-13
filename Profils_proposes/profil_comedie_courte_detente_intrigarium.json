@@ -1,0 +1,234 @@
+{
+  "format": "intrigarium.projet_generation_initiale.v0.7",
+  "titre": "Profil — Comédie courte de détente",
+  "cadre": "Cadre contemporain, quotidien ou légèrement décalé. Un petit groupe de personnages se retrouve pris dans un incident ridicule, embarrassant ou disproportionné, sans gravité réelle. L’incident sert de déclencheur : le cœur du scénario est la manière dont des personnes ordinaires, chacune avec ses attachements, ses promesses, ses petites fiertés et ses raisons compréhensibles, tentent de s’en sortir ensemble sans trop perdre la face. La vérité matérielle sur l’incident peut être simple, partielle ou comprise assez tôt ; le jeu doit rester intéressant par ce que les personnages choisissent alors d’avouer, de préserver, de réparer, d’assumer, de couvrir ou de sacrifier légèrement.\n\nLa situation doit avoir un potentiel d’emballement comique visible : une bonne idée peut arriver au mauvais moment, une solution peut déplacer la gêne sur quelqu’un d’autre, deux gestes raisonnables peuvent se contredire, un arrangement discret peut devenir très visible, ou une tentative de sauver les apparences peut obliger à improviser davantage. Le comique doit donc exister dans la causalité du scénario et pas seulement dans le ton des textes.",
+  "effectif_optimal": 4,
+  "effectif_min_tolere": 3,
+  "effectif_max_tolere": 6,
+  "joueurs_min": 3,
+  "joueurs_max": 6,
+  "tours": 7,
+  "tours_min_recommandes": 6,
+  "tours_max_recommandes": 8,
+  "duree": "30 à 60 minutes",
+  "ton": "moment de détente, quiproquo, embarras social, absurdité contrôlée, rythme vif, emballement comique, petites rivalités sans méchanceté",
+  "ton_source": "Autre…",
+  "ton_autre": "moment de détente, quiproquo, embarras social, absurdité contrôlée, rythme vif, emballement comique, petites rivalités sans méchanceté",
+  "complexite": "simple",
+  "mode": "sans_mj",
+  "compatibilite_mj_absent": "possible mais non prioritaire",
+  "mode_generation_ia": "simple",
+  "mode_generation_ia_libelle": "Génération simple",
+  "modele_ia_destinataire": "IA avancée",
+  "visibilite_votes": {
+    "preference": "mixte",
+    "selon_necessites_narratives": true
+  },
+  "densite_traces_privees_observabilite": "standard",
+  "fiabilite_suspicions": "faible",
+  "fiabilite_suspicions_precision": "Les suspicions doivent rester légères, comiques et réversibles. Elles peuvent porter sur une maladresse, un oubli, un objet déplacé, une consigne mal comprise, une petite honte ou une tentative de sauver la face. Elles ne doivent pas créer de coupable grave, de trahison centrale, de faute morale lourde ou de tension punitive.",
+  "parametres_suspicion": {
+    "fiabilite_suspicions": "faible",
+    "proportion_confirmable_cible": 0.5
+  },
+  "anti_redite": true,
+  "mecaniques": {
+    "secrets": "imposer",
+    "jauges": "imposer",
+    "votes": "imposer",
+    "evenements_globaux": "imposer",
+    "evenements_etat": "autoriser",
+    "conditions_fin": "imposer",
+    "saisie_texte": "autoriser",
+    "messages_declenches": "imposer",
+    "actions_debloquees": "imposer",
+    "votes_ponderes": "autoriser"
+  },
+  "ambiance": "Profil dramaturgique : produire une petite comédie humaine jouable, fondée sur un incident concret qui prend trop de place sans devenir le véritable sujet du récit.\nLes personnages veulent sincèrement que tout se termine bien, mais chacun a quelque chose de personnel à préserver : une promesse, une surprise, une relation, une petite fierté, une réputation locale, une responsabilité ou le désir de ne pas décevoir quelqu’un.\nLe comique doit naître des incompatibilités entre intentions légitimes, des maladresses, des quiproquos, des demi-aveux, des efforts pour sauver les apparences et des solutions qui arrangent certains personnages tout en en embarrassant d’autres. Il doit aussi être perceptible dans l’enchaînement des conséquences : une intervention utile peut créer une complication secondaire, deux protections peuvent se gêner mutuellement, un mensonge de politesse peut demander un nouvel arrangement, une réparation peut déplacer le problème au lieu de le supprimer.\nÉviter une comédie seulement décorative où les personnages discutent avec humour d’une situation essentiellement sérieuse et rationnelle. Même lorsque les enjeux humains sont sincères, le jeu doit conserver du mouvement, des retournements légers, des mauvaises coordinations, des moments où chacun comprend enfin pourquoi la solution raisonnable des autres lui complique précisément la vie.\nLe scénario doit faire sourire sans humilier les personnages, sans fabriquer de méchant et sans transformer l’incident en prétexte à une procédure de recherche de la bonne réponse.",
+  "personnages": "Prévoir des personnages ordinaires, immédiatement incarnables et reliés à la situation par autre chose qu’une simple fonction. Leur rôle pratique explique ce qu’ils peuvent faire ; leur désir, leur relation, leur promesse, leur petite faute, leur peur du ridicule ou leur souci de quelqu’un explique pourquoi leurs choix comptent.\n\nChaque personnage doit disposer d’un levier concret dans la situation et d’un enjeu humain léger mais réel : être cru, ne pas décevoir, préserver une surprise, tenir une promesse, éviter une gêne publique, aider quelqu’un sans l’exposer, obtenir enfin quelque chose, reconnaître une erreur ou empêcher qu’un petit conflit s’envenime.\n\nLes rôles doivent rester bienveillants ou ambigus, jamais franchement hostiles. Les personnages ne doivent pas être interchangeables : leurs bonnes raisons doivent pouvoir conduire à des choix différents sans qu’un seul comportement apparaisse comme la procédure évidemment correcte.",
+  "indispensables": "Le scénario doit proposer un incident central lisible et une issue collective simple, mais l’incident est un déclencheur plutôt qu’une énigme à résoudre. La partie doit rester intéressante même si l’explication matérielle devient assez claire avant la fin.\n\nPrévoir uniquement les jauges nécessaires à la structure et à la situation. Elles peuvent suivre le calme du groupe, la gêne publique, le désordre, la confiance, le temps ou la qualité de la sortie, mais chacune doit produire des conséquences fictionnelles observables.\n\nPrévoir plusieurs votes portant sur de vraies décisions de fiction : priorité commune, règle provisoire, responsabilité légère, protection d’une personne ou d’une surprise, manière d’assumer la situation, ou choix de sortie. Les votes ne doivent pas servir principalement à désigner qui a raison sur les faits.\n\nPrévoir des actions faciles à comprendre et utiles même lorsqu’elles ne sont pas optimales. Leur quantité et leur disponibilité doivent suivre la Densité de jeu structurée, sans quota textuel supplémentaire.\n\nPrévoir des secrets courts lorsque la situation en a besoin : petites omissions, promesses incompatibles, raisons personnelles de retarder un aveu, maladresses, interprétations partielles ou tentatives de protéger quelqu’un. Un secret doit modifier un choix, une relation, une responsabilité ou le prix d’une solution ; il ne doit pas seulement alimenter une recherche d’indices.\n\nPrévoir une gamme de fins allant d’une sortie élégante à une sortie franchement bancale mais encore comique. Les fins doivent raconter qui a assumé quoi, ce qui a été préservé, réparé, révélé ou laissé de travers, plutôt que récompenser seulement la découverte de la bonne explication. Une bonne fin n’a pas besoin d’effacer tout le ridicule : elle peut laisser une trace amusante, un compromis un peu absurde, une petite dette relationnelle ou une apparence sauvée de justesse.\n\nDoctrine de génération concrète : les jauges, axes, coûts, pressions, rapports de force, progression, cohésion ou qualité de réussite restent des repères internes de conception. Dans les textes destinés aux joueurs, chacun de ces repères doit être traduit par une manifestation fictionnelle observable. Le contexte commun peut nommer quelques ancrages publics indispensables lorsqu’ils structurent la scène ; il ne doit pas les remplacer par des notions générales.",
+  "interactions": "Privilégier la discussion libre, les négociations rapides, les petites révélations, les promesses, les aveux utiles, les tentatives de réparation, les choix de protection, les renoncements légers et les décisions collectives qui changent concrètement la manière dont les personnages vont sortir de l’incident.\n\nChercher des interactions où les choix raisonnables ne s’additionnent pas proprement. Une action peut résoudre un problème tout en créant une gêne ailleurs, rendre une autre action plus urgente, exposer involontairement quelqu’un, forcer un personnage à maintenir une explication fragile ou transformer une petite discrétion en scène publique. Ces rebonds doivent rester lisibles, légers et causalement reliés aux décisions des joueurs ; ils ne doivent pas être des gags arbitraires tombés du ciel. Les actions peuvent aussi signer une interaction avec un personnage extérieur aux joueurs.\n\nLes messages privés déclenchés doivent apporter un dilemme léger, une responsabilité, une occasion d’aveu, une contrainte relationnelle ou une information qui change une décision ; jamais une solution obligatoire. Les preuves publiques peuvent exister, mais elles servent surtout à requalifier les responsabilités, les intentions ou les options disponibles, pas à construire une chaîne d’enquête.\n\nDoctrine de génération concrète : chaque vote doit être une décision de fiction compréhensible, pas un simple arbitrage d’axe. Chaque preuve ou suspicion doit séparer l’élément présenté de la conclusion raisonnablement permise. Après un vote, la conséquence visible doit pouvoir être reformulée sans citer les jauges. Les votes ne répètent pas les mêmes questions au fil des tours. Ils visent à régler des questions parallèles, en veillant à ce que leur répétition et contenu ne brisent bien sûr pas la causalité.\n\nIl doit y avoir au moins un vote sur au moins 80% des tours.",
+  "exclusions": "Ne pas produire une grande intrigue politique, historique, militaire, criminelle, médicale ou tragique.\nNe pas créer de meurtre, de menace grave, de catastrophe réelle, de culpabilité lourde ou de trahison centrale.\nNe pas transformer le scénario en enquête complexe à solution unique, ni en recherche progressive de la bonne explication. La compréhension de l’incident peut être partielle, rapide ou acquise assez tôt : l’essentiel du jeu doit rester dans ce que les personnages choisissent ensuite de faire les uns avec les autres.\nNe pas construire la progression comme une procédure de vérifications successives où la meilleure manière de jouer consiste simplement à découvrir et appliquer la bonne méthode.\nNe pas réduire les personnages à leur fonction pratique ni rendre leurs enjeux personnels purement décoratifs.\nNe pas multiplier les factions, les lieux ou les temporalités.\nNe pas imposer un savoir extérieur spécialisé.\nNe pas faire dépendre la réussite d’une longue saisie libre subjective. Si une saisie texte existe, elle doit être courte, objectivable et validable par une réponse fermée adaptée.\nNe pas punir fortement un joueur pour avoir joué le ton comique.\nNe pas conclure par une morale indépendante des choix, relations, aveux, renoncements et conséquences réellement joués.\nNe pas produire une comédie seulement verbale où les mécaniques restent sages, consensuelles et sans rebond tandis que seuls les intitulés ou dialogues essaient d’être drôles.\nNe pas transformer chaque complication en punition : l’emballement comique doit déplacer les problèmes, les responsabilités ou les apparences plus souvent qu’il ne retire brutalement des possibilités de jeu.",
+  "remarque_libre": "Profil destiné à tester la capacité d’Intrigagen à produire un scénario court, léger, humain et franchement comique avec un profil suffisamment structuré, sans rechercher une grande intrigue. L’incident doit donner aux personnages quelque chose à faire immédiatement, mais les personnages restent le sujet du récit.\n\nOrientation romanesque et humaniste : rechercher des désirs modestes mais sincères, des responsabilités compréhensibles, des relations concrètes et des conflits entre bonnes raisons incompatibles. Le comique gagne à venir de ce que chacun tente de préserver ou d’éviter, et des conséquences de ses choix, plutôt que d’une accumulation de gags ou d’une chasse aux indices. Une fois les faits suffisamment compris, le scénario doit encore avoir quelque chose à jouer.\n\nOrientation comique visible : les mécaniques elles-mêmes doivent permettre des enchaînements amusants. Une solution trop appliquée peut devenir encombrante, une précaution peut être mal interprétée, deux initiatives bien intentionnées peuvent entrer en collision, un personnage peut devoir assumer publiquement ce qu’il voulait régler discrètement, et une sortie satisfaisante peut conserver un petit prix ridicule. La comédie ne doit pas dépendre uniquement de la qualité littéraire de Babel : elle doit déjà être présente dans l’architecture des choix et des conséquences.\n\nLe scénario généré doit rester un moment de détente pour jouer avec les mécaniques Intrigarium : actions, votes, jauges, petits secrets, événements et fins. Les textes doivent être en français courant, accessibles à un jeune lecteur autonome mais agréables pour des adultes. La variété des sorties est souhaitée : le profil doit permettre plusieurs formes de comédies courtes sans refaire toujours le même type d’incident.\n\nDoctrine de génération concrète : le vocabulaire mécanique du profil guide l’auteur et Intrigagen, mais il ne doit pas devenir le vocabulaire principal des joueurs. Si une clarification exige un nom, un lieu, un objet, un détenteur ou une causalité, ce fait doit être créé dès la génération initiale dans la vérité canonique et dans les champs de jeu appropriés ; il ne doit pas être inventé plus tard par une correction de surface.\n\nVoici les 4 critères sur lesquels l'intérêt ludique du scénario sera particulièrement jugé:\n- la différenciation des choix des personnages (conséquences réellement différentes?)\n- la divergence des intérêts des personnages\n- l'influence mutuelle des personnages\n- la valeur décisionnelle des informations (les informations de tour peuvent entre autres y aider)",
+  "profil_dramaturgique": {
+    "famille": "comedie_courte_incident_quotidien",
+    "variante": "incident léger révélant des priorités humaines incompatibles, avec emballement comique des tentatives de résolution et sortie collective",
+    "usage": "profil de génération Intrigagen, non jouable directement",
+    "principe": "Un incident banal ou absurde oblige un petit groupe à agir ensemble. L’explication de l’incident compte, mais elle n’est pas le but principal : la progression doit surtout révéler ce que chacun veut préserver, assumer, cacher sans gravité, réparer ou obtenir, puis faire de ces intentions des choix réellement incompatibles ou coûteux. La comédie naît de la manière dont le groupe compose avec ces bonnes raisons concurrentes et de la façon dont leurs solutions partielles se croisent, se gênent ou déplacent le ridicule au lieu de le faire disparaître immédiatement.",
+    "objectif_commun": "sortir de l’incident sans transformer le moment en dispute, en préservant autant que possible les personnes, les promesses et les petites dignités engagées",
+    "tension_centrale": "arbitrer entre des intentions légitimes incompatibles : efficacité, discrétion, loyauté, honnêteté, protection d’une personne, envie de sauver la face et qualité de la sortie collective, tandis que les tentatives raisonnables de chacun peuvent créer de nouvelles complications légères pour les autres",
+    "contre_jeu_recommande": [
+      "une promesse ou une petite responsabilité qui rend la solution la plus simple humainement coûteuse",
+      "un quiproquo où plusieurs personnages ont de bonnes raisons de laisser subsister temporairement une mauvaise interprétation",
+      "une révélation qui éclaire surtout une intention ou une relation plutôt qu’un coupable",
+      "une action efficace pour le groupe qui expose, embarrasse ou oblige personnellement celui qui la choisit",
+      "une solution finale où plusieurs sorties restent défendables mais ne préservent pas les mêmes personnes, engagements ou apparences",
+      "une solution bien intentionnée qui règle réellement un aspect de l’incident mais crée ailleurs une complication sociale, pratique ou relationnelle plus visible",
+      "deux initiatives cohérentes prises séparément mais incompatibles lorsqu’elles se rencontrent, obligeant le groupe à improviser sans désigner de fautif grave",
+      "un effort pour sauver les apparences qui fonctionne d’abord, puis oblige quelqu’un à assumer une explication de plus en plus difficile à maintenir"
+    ],
+    "anti_redite": "Le profil peut produire plusieurs micro-comédies, mais doit varier l'incident central, le lieu, l'objet déclencheur, les types de secrets et le style de solution.",
+    "axes_variation_prioritaires": [
+      "lieu quotidien : palier, cuisine, salle des fêtes, bureau, vestiaire, hall, jardin, cave, boutique, salle d'attente",
+      "incident central : objet perdu, bruit suspect, odeur, message mal envoyé, commande absurde, animal déplacé, surprise menacée, règle incomprise",
+      "type de gêne : petite honte, retard, responsabilité floue, excès de zèle, mensonge de politesse, promesse impossible",
+      "type de solution : ranger, restituer, expliquer, cacher provisoirement, assumer, organiser, détourner, voter une règle"
+    ]
+  },
+  "procedure_comedie_courte": {
+    "objectif": "Aider l’IA à produire une comédie brève où un incident concret met surtout à l’épreuve les relations, les promesses, les petites fiertés et les responsabilités des personnages, avec un emballement comique lisible des conséquences sans devenir une enquête miniature.",
+    "structure_recommandee": [
+      "Ouverture : présenter l’incident central, le ton léger et assez d’enjeux personnels pour que chaque personnage ait immédiatement quelque chose à préserver, obtenir, réparer ou éviter. La situation doit déjà contenir une possibilité crédible de mauvaise coordination ou de quiproquo.",
+      "Première phase : ouvrir des actions simples qui permettent de prendre en charge la situation tout en faisant apparaître des priorités humaines différentes ; ne pas réserver le jeu aux seules observations et vérifications. Les premières solutions doivent pouvoir déplacer légèrement le problème plutôt que tout simplifier.",
+      "Premier arbitrage : faire choisir une priorité, une règle provisoire ou une manière de se répartir la gêne, la responsabilité ou l’effort. Le choix doit rendre certaines intentions plus faciles et d’autres plus embarrassantes.",
+      "Milieu : faire surgir des révélations, maladresses, collisions d’initiatives ou conséquences qui requalifient les intentions et les relations. Une information nouvelle peut éclairer les faits, mais elle doit surtout changer ce que les personnages sont prêts à faire ou à reconnaître. L’emballement doit rester causé par les choix déjà joués.",
+      "Approche de la clôture : rendre les solutions concrètes disponibles, chacune avec un petit prix humain, relationnel, pratique ou comique ; la connaissance de la vérité ne doit pas suffire à déterminer automatiquement la meilleure option. Une solution peut être efficace sans être élégante et élégante sans être confortable pour tout le monde.",
+      "Clôture : résoudre par une décision de sortie qui établit ce qui a été réparé, préservé, assumé, révélé ou laissé bancal, puis donner aux personnages des conséquences personnelles liées à ce qu’ils ont réellement joué. Une fin favorable peut conserver un embarras, une trace absurde ou une petite conséquence comique plutôt que revenir à un ordre parfait."
+    ],
+    "jauges_recommandees": {
+      "calme_groupe": "capacité du groupe à rester bon enfant",
+      "clarte_situation": "compréhension de ce qui se passe vraiment",
+      "desordre_visible": "niveau de bazar, gêne ou chaos matériel",
+      "confiance_mutuelle": "envie de croire les explications des autres",
+      "temps_restant": "pression légère avant l'arrivée d'un voisin, d'un invité, d'un responsable ou d'un horaire limite",
+      "qualite_solution": "propreté, élégance ou ridicule contrôlé de la sortie finale"
+    },
+    "modeles_de_secrets": [
+      "avoir commis une maladresse bénigne qui complique maintenant une promesse ou une relation",
+      "avoir voulu préparer ou protéger quelque chose de bien intentionné qui ressemble maintenant à une faute",
+      "avoir une raison personnelle de différer un aveu ou une explication sans vouloir nuire au groupe",
+      "avoir promis trop vite quelque chose d’incompatible avec la solution la plus simple",
+      "vouloir protéger quelqu’un d’une gêne légère au prix d’un détour collectif",
+      "avoir mal compris une intention et agir encore à partir de cette interprétation",
+      "avoir besoin que la sortie finale préserve une petite dignité, une relation ou un engagement précis"
+    ],
+    "modeles_de_votes": [
+      "vote de priorité : décider ce que le groupe protège ou règle d’abord et qui supporte l’inconvénient correspondant",
+      "vote de règle commune : fixer temporairement une manière d’agir, de parler, de protéger une personne ou de partager une responsabilité",
+      "vote de responsabilité légère : choisir qui prend en charge, annonce, garde, accompagne, assume ou explique quelque chose",
+      "vote de solution finale : choisir entre plusieurs sorties concrètes qui ne préservent pas les mêmes engagements, apparences ou relations"
+    ],
+    "anti_patterns_a_eviter": [
+      "enquête policière déguisée",
+      "mini-enquête où la progression consiste surtout à accumuler des indices jusqu’à la bonne explication",
+      "un seul coupable dont tout dépend",
+      "personnages définis uniquement par leur fonction pratique",
+      "solution objectivement optimale que les joueurs doivent seulement découvrir",
+      "punitivité forte",
+      "trop de lore ou de contexte",
+      "votes redondants avec les actions",
+      "secrets inutiles ou purement décoratifs",
+      "finale morale au lieu d’une conséquence des choix joués",
+      "comédie seulement portée par les formulations alors que les choix mécaniques restent sans surprise ni conséquence comique",
+      "enchaînement parfaitement rationnel où chaque bonne action simplifie la situation jusqu’à une résolution propre et prévisible",
+      "gags arbitraires sans lien avec les décisions des personnages"
+    ]
+  },
+  "axes_de_variation_anti_redite": {
+    "objectif": "Permettre de générer plusieurs scénarios de détente sans répéter toujours la même comédie de voisinage.",
+    "principe": "Le profil fixe la famille : incident léger, groupe restreint, petits secrets, actions concrètes, votes de priorité, fins amusantes. La génération doit varier le lieu, l'objet, la source du quiproquo et la forme de la solution.",
+    "corpus_reference": "Si l'archive Intrigarium est fournie, les scénarios présents dans Scenarios/Officiels, Scenarios/Personnels et Scenarios/Archives constituent ensemble le corpus anti-redite.",
+    "axes_de_variation_obligatoires": [
+      "Changer le lieu principal.",
+      "Changer la nature de l'incident central.",
+      "Changer l'objet ou signe qui cristallise le malentendu.",
+      "Changer la forme des secrets personnels.",
+      "Changer la solution finale la plus favorable.",
+      "Changer le gag ou coût comique de la fin de secours."
+    ],
+    "regle_de_divergence": "Pour produire un nouveau scénario du même profil, faire diverger plusieurs axes majeurs parmi le lieu, l’incident central, les enjeux personnels, les relations, les secrets, l’objet déclencheur, la forme du vote final ou le style de fin.",
+    "a_eviter": [
+      "refaire systématiquement un colis sur un palier",
+      "refaire systématiquement une odeur ou un bruit comme incident central",
+      "faire de tous les scénarios une recherche de propriétaire d’objet",
+      "faire de tous les scénarios une recherche de la bonne explication",
+      "rendre les personnages interchangeables",
+      "laisser l’incident matériel occuper tout le scénario au détriment des relations et des choix humains",
+      "prolonger la partie sans évolution visible des choix, des relations ou des conséquences"
+    ]
+  },
+  "flux_information_chronologique": {
+    "regle": "Les informations doivent apparaître progressivement par actions, messages, votes et révélations, mais la progression ne doit pas se confondre avec une enquête. Le début donne assez pour agir, le milieu requalifie les intentions et les responsabilités, et la fin donne assez pour choisir une sortie sans que la vérité matérielle suffise à dicter cette sortie.",
+    "application_au_scenario": {
+      "avant_action": "impression, gêne personnelle, promesse, responsabilité légère, soupçon réversible ou détail concret qui donne une raison d’agir",
+      "pendant_action": "geste concret qui prend en charge la situation, vérifie si nécessaire un élément, protège ou expose quelqu’un, répare une maladresse, transmet une information ou modifie une relation pratique",
+      "apres_action": "message privé ou public indiquant ce qui est maintenant possible, assumable, risqué, embarrassant ou discutable",
+      "preuve_publique": "élément concret qui permet de mieux comprendre une intention, une responsabilité ou une option, sans transformer automatiquement le jeu en désignation d’un coupable"
+    },
+    "repartition_recommandee": {
+      "initiale": "Chaque personnage reçoit une accroche simple, un levier et une raison personnelle de tenir à l’issue, pas une longue intrigue ni un dossier d’indices.",
+      "en_cours_de_jeu": "Des informations, aveux, conséquences ou changements de contexte doivent modifier les choix possibles, les relations ou le prix d’une solution.",
+      "preuve_verrouillee": "Une preuve peut confirmer ou déplacer une interprétation, mais ne doit pas constituer à elle seule l’objectif dominant de la progression.",
+      "information_confirmee": "Une information confirmée doit aider une décision, une responsabilité, une révélation ou une fin ; elle n’a pas besoin de clore une énigme."
+    },
+    "garde_fou": "Ne pas concentrer toute la compréhension dans les fiches initiales, mais ne pas retenir artificiellement les faits pour fabriquer une enquête. Le scénario doit rester jouable et intéressant après que l’essentiel de l’incident est compris."
+  },
+  "origine": {
+    "statut": "profil neuf",
+    "intention": "Créer un profil court, léger et comique pour tester Intrigagen avec une entrée mieux structurée qu'une simple idée libre.",
+    "ne_pas_confondre_avec": "scénario jouable ou correctif d'un scénario existant"
+  },
+  "doctrine_generation_concrete": {
+    "statut": "renforcement contractuel de la génération concrète, comique et humaine",
+    "portee": "ajout de doctrine de profil uniquement ; aucun paramètre structuré, aucune mécanique et aucune autre consigne du profil ne sont modifiés",
+    "regles": [
+      "Les actions et votes doivent être formulés comme des gestes ou décisions qui engagent des personnes, des relations, des promesses, une responsabilité, une gêne ou une conséquence visible, plutôt que comme la simple exécution correcte d'une procédure",
+      "La richesse ludique de la comédie ne doit pas être fournie principalement par des contrôles, vérifications techniques, démarches administratives, inventaires, manipulations de matériel ou chaînes de procédure",
+      "La matière de jeu doit provenir prioritairement d'intentions légitimes qui se croisent mal, de relations, de petites fiertés, de promesses, d'aveux, de renoncements légers, de risques d'embarras et de conséquences humaines ou sociales",
+      "Une action du moteur ne doit pas parler, convaincre, interroger, négocier, obtenir un accord, faire avouer ou décider à la place des joueurs ; elle doit produire un changement objectivable et laisser la conversation ou la réaction humaine à jouer",
+      "Une action technique ou matérielle ne doit être retenue comme action de jeu que si son intérêt vient d'un choix ou d'une conséquence fictionnelle distincte de sa bonne exécution, notamment lorsqu'elle protège ou expose quelqu'un, déplace une gêne, engage une relation ou crée un rebond comique causal",
+      "Le comique doit être porté par la causalité des choix et de leurs conséquences ; il ne doit pas dépendre seulement du ton, des intitulés, des dialogues ou du polissage rédactionnel",
+      "Toute information, preuve ou révélation importante doit distinguer le fait rendu disponible de la conclusion qu'il permet et doit modifier un choix, une relation, une responsabilité ou le prix d'une solution plutôt que remplir une simple chaîne de vérification",
+      "Les fins doivent raconter ce que les personnages ont préservé, réparé, assumé, révélé, déplacé ou laissé imparfait dans leurs relations et dans la situation ; elles ne doivent pas récompenser la simple application d'une procédure correcte"
+    ]
+  },
+  "doctrine_generation_concrete_0_981ai_bis": {
+    "statut": "profil aligne sur la generation concrete",
+    "portee": "texte de profil uniquement ; aucune modification de moteur, de scenario, de vote, de jauge, de condition ou d interface",
+    "regles": [
+      "traduire les jauges et axes internes en manifestations fictionnelles visibles pour les joueurs",
+      "formuler actions et votes comme gestes ou decisions de fiction",
+      "distinguer objet de preuve, conclusion permise",
+      "creer les faits concrets necessaires pendant la generation initiale plutot qu en correction tardive"
+    ]
+  },
+  "densite_jeu": {
+    "prereglage": "simple",
+    "base_prereglage": "simple",
+    "actions_candidates_personnage_tour": 4,
+    "suspicions_actives_personnage": 3,
+    "profondeur_chaine": 3,
+    "atomes_prerequis": 2
+  },
+  "orientation_comedie_humaine": {
+    "statut": "prioritaire dans l’écriture et la conception dramaturgique, sans modifier les paramètres structurés du profil",
+    "principe_central": "L’incident déclenche le jeu ; les personnages et leurs bonnes raisons en sont le sujet, et leurs tentatives de bien faire doivent pouvoir produire un emballement comique visible sans les rendre stupides ou malveillants.",
+    "regles": [
+      "La fonction pratique d’un personnage détermine ses moyens d’action mais ne constitue pas son identité principale.",
+      "Chaque personnage doit vouloir préserver, obtenir, réparer, assumer ou éviter quelque chose de personnel et compréhensible dans la situation.",
+      "Privilégier les conflits entre intentions légitimes plutôt que l’opposition entre une personne raisonnable et une personne fautive.",
+      "Une maladresse, une omission ou un petit mensonge de politesse doit pouvoir rester humainement compréhensible sans devenir une trahison centrale.",
+      "La vérité sur l’incident ne doit pas suffire à résoudre la partie : les joueurs doivent encore décider quoi faire de cette vérité et qui supporte le prix de la sortie choisie.",
+      "Les actions importantes gagnent à engager une relation, une promesse, une responsabilité, une petite exposition publique, un renoncement ou une réparation concrète.",
+      "Les libellés des gains et pertes de points doivent rendre compréhensible ce que chacun a préservé, assumé, réparé, avoué, raté ou laissé de travers, en lien avec les choix réellement joués.",
+      "L’humour doit naître des personnages et des conséquences de leurs choix plutôt que d’un catalogue de gags ou d’une accumulation d’indices ridicules.",
+      "La mécanique doit régulièrement donner une conséquence comique aux choix : déplacement de gêne, mauvaise coordination, exposition involontaire, explication devenue difficile à tenir, solution partielle qui crée un nouveau petit problème.",
+      "L’escalade comique doit venir des décisions et des relations déjà établies, jamais d’un hasard gratuit ajouté uniquement pour faire un gag.",
+      "Une issue favorable peut laisser subsister une petite absurdité, une gêne assumée ou un compromis imparfait ; la réussite ne doit pas nécessairement remettre tout le monde dans une situation parfaitement propre."
+    ]
+  },
+  "orientation_comique_visible": {
+    "statut": "prioritaire avec l’orientation humaine ; ne change aucun paramètre structuré de densité, de mécanique, d’effectif ou de durée",
+    "principe": "La saveur comique doit être portée par l’architecture des choix et des conséquences, pas seulement par les dialogues, les titres ou le polissage Babel.",
+    "regles": [
+      "Faire naître le comique d’initiatives raisonnables qui se croisent mal, de protections incompatibles, de demi-aveux, de solutions déplacant la gêne et de tentatives de sauver les apparences.",
+      "Permettre qu’une action utile améliore réellement un aspect de la situation tout en compliquant légèrement un autre aspect humain, pratique ou social.",
+      "Préférer les complications réversibles et jouables aux punitions : elles doivent créer un nouveau choix, une nouvelle exposition ou une nouvelle négociation plutôt que fermer brutalement le jeu.",
+      "Éviter que tous les personnages convergent trop vite vers la même solution raisonnable ; leurs bonnes raisons doivent continuer à produire des préférences différentes jusque dans l’approche de la clôture.",
+      "Faire en sorte que les votes importants puissent répartir l’embarras, la responsabilité, l’effort, la discrétion ou la manière d’assumer la sortie, plutôt que seulement optimiser une jauge.",
+      "Conserver la dignité des personnages : ils peuvent être maladroits, trop zélés, trop prudents ou coincés par leurs propres promesses sans devenir des caricatures incapables.",
+      "Une fin très favorable peut être humainement réussie tout en restant visiblement comique : quelque chose a été sauvé de justesse, assumé devant les mauvaises personnes, réparé d’une manière un peu absurde ou laissé volontairement imparfait."
+    ]
+  },
+  "referentiel_resultats_personnels": "intrigarium.scores.v1"
+}

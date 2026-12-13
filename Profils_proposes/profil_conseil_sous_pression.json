@@ -1,0 +1,214 @@
+{
+  "format": "intrigarium.projet_generation_initiale.v0.7",
+  "titre": "Profil — Conseil sous pression",
+  "cadre": "Décision collective sous contrainte : un conseil, comité, assemblée restreinte ou groupe investi d’une légitimité réelle doit choisir ce qu’il accepte de faire, de préserver, de sacrifier ou d’assumer avant que la situation ne se referme. Le moteur principal est la décision collective elle-même : des biens légitimes entrent en conflit, l’information reste incomplète et la manière de décider engage autant que le résultat. La pression extérieure donne urgence et conséquences aux choix, mais les personnages, leurs relations, leurs responsabilités, leurs promesses et les personnes concrètes affectées par leurs décisions sont le sujet du récit.",
+  "effectif_optimal": 9,
+  "effectif_min_tolere": 6,
+  "effectif_max_tolere": 12,
+  "joueurs_min": 6,
+  "joueurs_max": 12,
+  "tours": 8,
+  "duree": "2 heures",
+  "ton": "dramatique",
+  "ton_source": "dramatique",
+  "ton_autre": "",
+  "complexite": "riche",
+  "mode": "sans_mj",
+  "mode_generation_ia": "simple",
+  "mode_generation_ia_libelle": "Génération simple",
+  "modele_ia_destinataire": "IA avancée",
+  "visibilite_votes": {
+    "preference": "majoritairement publics",
+    "selon_necessites_narratives": true
+  },
+  "densite_traces_privees_observabilite": "standard",
+  "fiabilite_suspicions": "personnalisée",
+  "fiabilite_suspicions_precision": "Le profil ne doit pas reposer sur une chasse au coupable. Les suspicions et informations privées servent à requalifier un choix, une responsabilité, une relation, une promesse ou la légitimité d’une décision. Elles peuvent révéler une erreur, une omission, un intérêt personnel ou une dissimulation humainement compréhensible, sans désigner automatiquement un adversaire. Une part significative de l’information sensible doit pouvoir apparaître en cours de jeu et modifier la manière dont les personnages se comprennent ou évaluent les options.",
+  "parametres_suspicion": {
+    "fiabilite_suspicions": "personnalisée",
+    "precision_personnalisee": "Le profil ne doit pas reposer sur une chasse au coupable. Les suspicions et informations privées servent à requalifier un choix, une responsabilité, une relation, une promesse ou la légitimité d’une décision. Elles peuvent révéler une erreur, une omission, un intérêt personnel ou une dissimulation humainement compréhensible, sans désigner automatiquement un adversaire. Une part significative de l’information sensible doit pouvoir apparaître en cours de jeu et modifier la manière dont les personnages se comprennent ou évaluent les options."
+  },
+  "ambiance": "Profil dramaturgique : un groupe légitime doit décider sous pression alors qu’aucune option ne permet de tout préserver. La tension vient de biens défendables qui deviennent incompatibles et de la nécessité d’assumer collectivement une décision dont le prix sera supporté par des personnes concrètes.\n\nLe scénario doit rester romanesque et humaniste. Les fonctions institutionnelles expliquent pourquoi les personnages participent à la décision, mais ne constituent pas leur identité principale. Leurs attachements, responsabilités passées, promesses, loyautés, dettes, désaccords et liens avec des absents doivent donner un sens personnel aux choix collectifs.\n\nLa pression extérieure doit resserrer les possibilités sans transformer le jeu en gestion de procédure. Une information nouvelle ou une conséquence différée peut changer le sens d’un choix antérieur, mais elle ne doit pas révéler qu’une solution technique parfaite était cachée.\n\nAnti-redite obligatoire : varier fortement la nature de l’instance, la décision à prendre, les personnes affectées, les formes de légitimité, les relations mises sous pression et la logique des fins. Lorsque l’archive Intrigarium est disponible, utiliser les scénarios existants comme corpus anti-redite.",
+  "personnages": "Prévoir des personnages pleinement incarnés qui disposent chacun d’une raison crédible de participer à la décision et d’un moyen réel d’en modifier le contexte. Leur fonction donne une compétence, une autorité, un accès, une information ou une capacité d’influence ; elle ne doit jamais résumer leur identité.\n\nChaque personnage doit avoir quelque chose de personnel ou relationnel réellement engagé par la décision : une personne à protéger, une promesse à tenir, une responsabilité antérieure, un lien de confiance, une dette, une peur de perdre quelque chose d’irremplaçable ou une conception défendable de ce qui est juste. Ces enjeux doivent croiser ceux des autres personnages plutôt que former des camps automatiques.\n\nAucun personnage ne doit être seulement « pour » ou « contre ». Chacun doit pouvoir réviser sa position lorsque les conséquences, les relations ou les informations changent. Un personnage optionnel retenu au casting est traité comme un personnage complet, avec de vrais leviers, enjeux, relations et barèmes de scores personnels.",
+  "indispensables": "Respecter la doctrine Intrigarium : actions et votes font évoluer des jauges ou états, puis événements et fins. Le conseil sous pression doit rester entièrement objectivable sans MJ : décisions fermées, informations pré-écrites, conséquences déterminées et clôture robuste.\n\nPrévoir uniquement les jauges nécessaires à la structure. Elles doivent représenter des dimensions réellement perceptibles de la situation et produire des conséquences fictionnelles observables ; les joueurs ne doivent pas avoir besoin de penser en termes de paramètres abstraits pour comprendre ce qui arrive.\nLa partie doit comporter plusieurs décisions collectives qui transforment réellement la suite du récit, et pas seulement préparer un vote final. Chaque option importante doit préserver quelque chose et faire courir un coût, un renoncement, une exposition ou une responsabilité.\n\nLes fins doivent tenir compte à la fois des décisions prises, de leurs conséquences collectives et du prix humain ou relationnel réellement payé. Elles ne doivent pas sanctionner une supposée bonne procédure ni révéler après coup une solution objectivement correcte.\n\nDoctrine de génération concrète : si un fait précis est nécessaire à la causalité, il doit être créé dès la génération initiale dans la vérité canonique.",
+  "interactions": "Privilégier la délibération intéressée mais sincère, les arbitrages successifs, les révélations qui changent le sens d’une décision, les engagements pris devant les autres, les demandes de soutien, les désaccords entre personnes qui ont de bonnes raisons de penser différemment et les votes qui rendent une responsabilité collective visible.\n\nLes actions individuelles doivent préparer, déplacer ou compliquer les choix collectifs par des gestes de fiction compréhensibles. Elles gagnent à engager quelqu’un, à exposer une responsabilité, à tenir ou rompre une promesse, à rendre un coût humain visible, à obtenir un consentement ou à assumer publiquement une position. Éviter les séries de vérifications techniques qui ne font qu’optimiser une procédure. Les actions peuvent signer une interaction avec un personnage extérieur aux joueurs.\n\nLes votes peuvent être publics lorsque l’engagement des personnages et la légitimité de la décision doivent être visibles ; ils peuvent être privés lorsque le secret du choix produit une conséquence narrative réelle. Les votes pondérés restent possibles si cette asymétrie a un sens fictionnel clair.\nLes votes ne répètent pas les mêmes questions au fil des tours. Ils visent à régler des questions parallèles, en veillant à ce que leur répétition et contenu ne brisent bien sûr pas la causalité.\n\nLes événements doivent faire sentir que le temps et les décisions précédentes transforment la situation. Ils ne doivent ni remplacer les choix des joueurs ni ajouter artificiellement des complications indépendantes. Après une action ou un vote, la conséquence doit pouvoir être comprise dans la fiction sans citer les jauges.\n\nIl doit y avoir au moins un vote sur au moins 80% des tours.",
+  "exclusions": "Ne pas créer un simple débat libre suivi d’un vote final sans conséquences intermédiaires.\nNe pas produire une enquête déguisée ni une chasse au coupable.\nNe pas imposer un traître, un saboteur central ou des factions fixes qui détermineraient d’avance les votes.\nNe pas donner une option manifestement correcte face à des alternatives artificiellement mauvaises.\nNe pas réduire les personnages à leur fonction professionnelle, institutionnelle ou idéologique.\nNe pas transformer le scénario en simulation de procédure, en audit, en succession de contrôles, en gestion de registres ou en tableau d’optimisation de ressources.\nNe pas confondre action concrète et manipulation d’objet administratif : le concret doit surtout rendre visibles les personnes, les engagements, les renoncements et les conséquences.\nNe pas opposer systématiquement la personne compétente et rationnelle à la personne émotionnelle ou fautive. Plusieurs positions doivent pouvoir rester humainement défendables.\nNe pas multiplier les traumatismes, fautes graves ou sacrifices pour fabriquer artificiellement de l’émotion.\nNe pas créer une mécanique d’élimination ou de silence durable d’un joueur.\nNe pas conclure par une morale indépendante des décisions, relations, informations et conséquences réellement jouées.",
+  "remarque_libre": "Créer un scénario de Conseil sous pression compatible Sans MJ. Le moteur du récit est une décision collective légitime prise sous contrainte : le groupe doit choisir ce qu’il accepte de préserver, de perdre, de révéler, de promettre ou d’assumer sans pouvoir tout sauver. Le profil doit rester distinct de Cellule de crise : moins de gestion opérationnelle d’un système instable, davantage de délibération, de responsabilité collective et de conséquences attachées à la manière dont une décision est construite et assumée.\n\nOrientation romanesque et humaniste : la décision collective est le moteur de l’action ; les personnages sont le sujet du récit. La génération doit chercher des relations croisées, des responsabilités compréhensibles, des attachements réels et des conflits entre valeurs légitimes. Les conséquences collectives doivent autant que possible prendre un visage humain sans transformer chaque enjeu en mélodrame.\n\nDoctrine de génération concrète : le vocabulaire mécanique guide l’auteur et Intrigagen, mais ne doit pas devenir le vocabulaire principal des joueurs. Le profil ne doit pas susciter par défaut des listes de procédures, de contrôles, de registres, de dates, de formulaires ou d’objets à vérifier. Si une clarification exige un nom, un lieu, un objet, un détenteur ou une causalité, ce fait doit être créé dès la génération initiale dans la vérité canonique et dans les champs de jeu appropriés.\n\nVoici les 4 critères sur lesquels l'intérêt ludique du scénario sera particulièrement jugé:\n- la différenciation des choix des personnages (conséquences réellement différentes?)\n- la divergence des intérêts des personnages\n- l'influence mutuelle des personnages\n- la valeur décisionnelle des informations (les informations de tour peuvent entre autres y aider)",
+  "mecaniques": {
+    "secrets": "autoriser",
+    "jauges": "imposer",
+    "votes": "imposer",
+    "evenements_globaux": "imposer",
+    "evenements_etat": "imposer",
+    "conditions_fin": "imposer",
+    "saisie_texte": "autoriser",
+    "messages_declenches": "imposer",
+    "actions_debloquees": "imposer",
+    "votes_ponderes": "autoriser"
+  },
+  "profil_dramaturgique": {
+    "famille": "conseil sous pression",
+    "variante": "décision collective à coûts humains et légitimité disputée",
+    "usage": "profil de génération Intrigagen, non jouable directement",
+    "principe": "Un groupe investi d’une légitimité réelle doit prendre et assumer des décisions fermées alors que plusieurs biens défendables deviennent incompatibles. La pression extérieure rend l’arbitrage nécessaire ; les relations, responsabilités et engagements donnent à chaque option son prix humain.",
+    "difference_avec_cellule_de_crise": "Le moteur principal n’est pas de stabiliser opérationnellement un système qui se dégrade, mais de construire une décision collective, d’en assumer la légitimité et d’en supporter les conséquences.",
+    "difference_avec_factions_divergentes": "Les personnages peuvent défendre des priorités opposées, mais ils ne sont pas organisés en camps dont les intérêts déterminent mécaniquement les votes. Les positions doivent pouvoir évoluer.",
+    "difference_avec_secrets_sous_objectif_commun": "Les secrets ne servent pas principalement à mesurer la confiance ; ils changent le poids moral, relationnel ou pratique d’une décision et peuvent redistribuer les responsabilités.",
+    "difference_avec_traitre_cache": "Le désaccord est légitime et le scénario doit fonctionner sans adversaire interne à neutraliser.",
+    "difference_avec_enquete_asymetrique": "Comprendre les faits aide à décider, mais identifier un coupable ou établir toute la vérité n’est pas la condition principale de réussite.",
+    "compatibilite_sans_mj": "Compatible si les décisions, options, informations, conséquences, votes, événements et fins nécessaires sont pré-écrits sous forme fermée. Le moteur ne doit pas arbitrer librement un débat improvisé.",
+    "anti_redite": "Obligatoire : traiter les scénarios présents dans Scenarios/ comme corpus anti-redite lorsque l’archive Intrigarium est fournie. Diverger notamment sur l’instance, le problème collectif, les relations, les biens incompatibles, les formes de légitimité et les fins.",
+    "anti_abstraction": "Obligatoire : chaque enjeu mécanique doit produire une situation, une décision ou une conséquence fictionnelle observable et reliée à des personnes. Le concret ne doit pas être obtenu par accumulation d’accessoires procéduraux.",
+    "axes_variation_prioritaires": [
+      "nature et légitimité du groupe qui décide",
+      "nature du choix collectif devenu inévitable",
+      "biens légitimes rendus incompatibles",
+      "personnes présentes ou absentes qui supporteront les conséquences",
+      "relations et responsabilités croisées entre décideurs",
+      "forme de l’information incomplète ou tardive",
+      "nature des engagements et renoncements",
+      "écart entre efficacité, légitimité et fidélité aux personnes",
+      "façon dont les décisions intermédiaires transforment le choix final",
+      "ce que chacun devra assumer après la décision"
+    ],
+    "corpus_intrigarium": {
+      "dossier": "Scenarios/",
+      "regle": "Chaque scénario présent dans Scenarios/Officiels, Scenarios/Personnels ou Scenarios/Archives est un repère structurel à éviter, même s’il n’a pas encore été joué.",
+      "sous_dossiers": [
+        "Officiels",
+        "Personnels",
+        "Archives"
+      ]
+    }
+  },
+  "resume_profil": "Profil Conseil sous pression, orientation romanesque et humaniste : un groupe légitime mais divisé doit prendre des décisions fermées lorsque plusieurs biens défendables deviennent incompatibles. La pression impose de choisir, mais le récit porte d’abord sur les personnes, leurs relations, leurs responsabilités et ce qu’elles acceptent de préserver, perdre ou assumer. Le scénario doit rester concret, compatible Sans MJ, distinct d’une cellule de crise opérationnelle, d’une enquête, d’un traître caché, d’une guerre de factions et d’une simulation de procédure.",
+  "procedure_conseil_sous_pression": {
+    "objectif": "Produire un scénario de décision collective où les joueurs ne cherchent pas une solution parfaite, mais construisent une réponse défendable dont les conséquences collectives et humaines devront être assumées.",
+    "architecture_recommandee": [
+      "Ouverture : faire comprendre immédiatement ce que le groupe doit décider, pourquoi il est légitime pour le faire et quelles personnes ou valeurs sont déjà exposées.",
+      "Premier mouvement : faire apparaître plusieurs priorités défendables et donner à chaque personnage une raison personnelle ou relationnelle de ne pas considérer le problème de la même manière.",
+      "Développement : enchaîner des décisions intermédiaires qui modifient réellement les possibilités, les responsabilités, les alliances de circonstance ou la perception des coûts.",
+      "Bascule : introduire une conséquence, une information ou une responsabilité qui change le sens d’au moins une position sans rendre les choix précédents absurdes.",
+      "Dernier mouvement : obliger le groupe à choisir entre des biens qu’il ne peut plus préserver simultanément et rendre visible qui supportera le prix de chaque option.",
+      "Clôture : établir l’issue collective et les conséquences personnelles à partir des décisions, engagements, informations et renoncements réellement joués."
+    ],
+    "construction_des_personnages": "Créer des décideurs dont les compétences et responsabilités sont utiles au conseil mais dont les positions sont aussi façonnées par des relations, des promesses, des expériences et des conséquences personnelles. Aucun rôle ne doit être un simple porte-parole idéologique.",
+    "construction_des_decisions": "Chaque décision importante doit opposer des biens ou responsabilités réellement défendables. Ses options doivent produire des conséquences différentes plutôt qu’une échelle cachée allant de mauvaise à correcte.",
+    "construction_de_la_pression": "La pression doit réduire le confort de l’indécision, révéler les coûts et rendre certains engagements irréversibles. Elle ne doit pas transformer la partie en chronomètre procédural ni en série d’incidents indépendants.",
+    "cloture": "La fin doit répondre à deux questions liées : ce que le groupe a effectivement décidé et obtenu, puis ce que cette décision a fait aux personnes, aux relations, aux engagements et à la légitimité du collectif.",
+    "garde_fous": [
+      "chaque option importante doit préserver quelque chose et exposer autre chose",
+      "les décisions intermédiaires doivent laisser une trace dans la suite du scénario",
+      "les personnages doivent pouvoir changer de position sans devenir incohérents",
+      "les actions individuelles doivent modifier le contexte des choix sans résoudre seules le dilemme",
+      "les conséquences humaines doivent découler des choix plutôt que d’un mélodrame ajouté",
+      "la fin doit reconnaître les compromis et contradictions au lieu de distribuer une morale simpliste"
+    ]
+  },
+  "axes_de_variation_anti_redite": {
+    "objectif": "Réutiliser ce profil sans produire toujours le même conseil ni la même opposition morale.",
+    "principe": "Le profil fixe une famille dramaturgique, pas une trame. La génération doit varier les formes de légitimité, les biens incompatibles, les relations, les conséquences et la structure des décisions.",
+    "consigne_intrigagen": "Si une archive Intrigarium est fournie, inspecter Scenarios/ comme corpus anti-redite avant de figer la structure. Les scénarios existants doivent servir de contre-modèles, même s’ils n’ont pas encore été joués.",
+    "axes_de_variation_obligatoires": [
+      "légitimité et composition de l’instance",
+      "nature du choix collectif",
+      "biens ou devoirs rendus incompatibles",
+      "relations et responsabilités personnelles engagées",
+      "personnes ou communautés affectées par les options",
+      "information incomplète et moment de sa révélation",
+      "effets des décisions intermédiaires sur la décision finale",
+      "écart possible entre résultat efficace, décision légitime et prix humain",
+      "forme de la clôture collective et personnelle"
+    ],
+    "regle_de_divergence": "La génération doit diverger nettement du corpus existant sur plusieurs dimensions structurantes, et pas seulement changer le décor, les noms ou les fonctions.",
+    "a_eviter": [
+      "reproduire toujours la même institution sous un autre nom",
+      "opposer systématiquement deux valeurs abstraites sans personnes affectées",
+      "faire du vote final le seul moment où les choix comptent",
+      "réutiliser les mêmes relations ou la même logique de sacrifice",
+      "cacher une bonne solution que les joueurs auraient seulement dû découvrir",
+      "changer le décor sans changer la structure dramaturgique"
+    ]
+  },
+  "corpus_anti_redite": {
+    "dossier_canonique": "Scenarios/",
+    "principe": "Lorsqu’une génération est demandée avec une archive Intrigarium, les scénarios présents dans Scenarios/Officiels, Scenarios/Personnels et Scenarios/Archives constituent la bibliothèque active et le corpus anti-redite.",
+    "portee": "Un scénario présent dans Scenarios/, y compris Archives, est un repère structurel à éviter qu’il ait déjà été joué ou non.",
+    "consigne_generation": "Le nouveau scénario ne doit pas reproduire la structure dramaturgique des scénarios présents avec un autre décor, une autre époque ou d’autres rôles.",
+    "divergences_attendues": [
+      "diverger sur l’instance et la nature de sa légitimité",
+      "diverger sur les biens incompatibles et les personnes affectées",
+      "diverger sur les relations et responsabilités croisées",
+      "diverger sur les décisions intermédiaires et leurs conséquences",
+      "diverger sur la logique de la clôture collective et personnelle"
+    ],
+    "references_utilisateur": "Si l’utilisateur fournit un scénario précis à éviter ou un souvenir de partie, cette référence devient le contre-modèle prioritaire.",
+    "sous_dossiers": [
+      "Scenarios/Officiels",
+      "Scenarios/Personnels",
+      "Scenarios/Archives"
+    ]
+  },
+  "flux_information_chronologique": {
+    "regle": "Ne pas saturer les fiches initiales de toutes les informations sensibles. Les personnages doivent commencer avec assez d’éléments pour agir et se positionner, tandis qu’une part réelle de l’information doit être découverte pendant la partie et requalifier des décisions, relations ou responsabilités.",
+    "repartition_recommandee": {
+      "initiale": "Donner à chacun une accroche, une responsabilité, une relation ou une information suffisante pour participer immédiatement au conseil sans dévoiler toute l’évolution du scénario.",
+      "en_cours_de_jeu": "Faire apparaître des informations nouvelles par actions, messages, événements, votes ou révélations dont les conséquences ont été pré-écrites.",
+      "preuve_verrouillee": "Une preuve verrouillée doit apporter un fait ou une interprétation nouvelle utile à la décision ; elle ne doit pas seulement répéter un soupçon déjà connu.",
+      "information_confirmee": "Lorsqu’un élément devient public, distinguer ce qui est effectivement établi de l’interprétation que les personnages peuvent encore en discuter."
+    },
+    "durcissement_v057bf": {
+      "objectif_general": "Préserver une véritable progression de l’information sensible lorsque la forme dramaturgique le permet.",
+      "repere_pratique": "La progression doit être perceptible sans devenir un quota : de nouvelles informations doivent réellement changer la lecture d’un choix, d’une responsabilité ou d’une relation.",
+      "grant_secret_non_redondant": "Un grant_secret ne compte comme progression que s’il apporte effectivement une information nouvelle à au moins un destinataire.",
+      "souplesse": "Le profil peut justifier davantage d’informations initiales si elles sont nécessaires pour jouer, à condition que la partie conserve des changements d’interprétation ou des conséquences nouvelles."
+    },
+    "garde_fou": "Éviter à la fois la fiche saturée dès l’ouverture et la rétention arbitraire qui empêcherait de décider. La chronologie doit créer une progression narrative, pas cacher le scénario."
+  },
+  "doctrine_generation_concrete_0_981ai_bis": {
+    "statut": "profil aligné sur la génération concrète",
+    "portee": "texte de profil uniquement ; aucune modification de moteur, de scénario, de vote, de jauge, de condition ou d’interface",
+    "regles": [
+      "traduire les jauges et axes internes en situations et conséquences fictionnelles visibles pour les joueurs",
+      "formuler les actions comme des scènes qui changent un choix, une relation, une responsabilité ou une possibilité",
+      "ne pas utiliser les accessoires procéduraux comme substitut automatique au concret",
+      "distinguer le fait présenté de ce qu’il permet raisonnablement de conclure",
+      "créer pendant la génération initiale les faits concrets nécessaires à la causalité plutôt que les inventer en correction tardive"
+    ]
+  },
+  "anti_redite": false,
+  "densite_jeu": {
+    "prereglage": "riche",
+    "base_prereglage": "riche",
+    "actions_candidates_personnage_tour": 10,
+    "suspicions_actives_personnage": 7,
+    "profondeur_chaine": 5,
+    "atomes_prerequis": 4
+  },
+  "orientation_romanesque_humaniste": {
+    "statut": "prioritaire dans l’écriture et la conception dramaturgique, sans modifier les mécaniques fondamentales du profil",
+    "principe_central": "La décision collective est le moteur de l’action ; les personnages sont le sujet du récit.",
+    "regles": [
+      "La fonction d’un personnage détermine ses moyens d’action et sa place dans la décision mais ne constitue pas son identité principale.",
+      "Chaque personnage doit avoir quelque chose de personnel, relationnel ou moral réellement engagé par les choix du conseil.",
+      "Privilégier les responsabilités sans méchant évident et les conflits entre valeurs légitimes.",
+      "Faire en sorte que les positions puissent évoluer lorsque les conséquences, les informations ou les relations changent.",
+      "Une erreur, une dissimulation ou une décision contestable doit pouvoir rester humainement compréhensible sans être excusée mécaniquement.",
+      "Les choix importants doivent éviter la solution optimale évidente : plusieurs options peuvent être raisonnables tout en faisant payer des prix différents.",
+      "Faire croiser les enjeux personnels entre personnages afin que les relations comptent dans la délibération sans constituer des factions fixes.",
+      "Les libellés des gains et pertes de points doivent rendre compréhensible ce que chacun a préservé, perdu, assumé, réparé, trahi ou laissé derrière lui en lien avec les décisions réellement jouées.",
+      "L’émotion doit naître des choix et de leurs conséquences plutôt que d’une accumulation de drames imposés."
+    ]
+  },
+  "doctrine_exemples": {
+    "principe": "Limiter volontairement les exemples de contenu afin de ne pas fournir à l’IA une banque d’idées à recycler.",
+    "regles": [
+      "Employer un exemple seulement lorsqu’il est nécessaire pour distinguer une catégorie de consigne ou éviter une abstraction.",
+      "Préférer les propriétés attendues d’un élément à une liste d’objets, de métiers, de lieux, de crises ou de scènes possibles.",
+      "Éviter les longues listes de verbes, ressources, professions, documents, procédures, décors, fins ou situations.",
+      "Lorsqu’un exemple est conservé, le considérer comme illustratif et non comme une proposition préférentielle.",
+      "Les axes de variation doivent décrire des dimensions à inventer, non proposer un catalogue de contenus."
+    ]
+  },
+  "referentiel_resultats_personnels": "intrigarium.scores.v1"
+}

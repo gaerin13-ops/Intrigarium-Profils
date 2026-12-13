@@ -1,0 +1,297 @@
+{
+  "format": "intrigarium.projet_generation_initiale.v0.7",
+  "titre": "Profil — Huis clos",
+  "cadre": "Petit groupe enfermé, captif, isolé ou retenu sous pression extérieure. Les personnages doivent produire une version commune crédible d’un événement, d’une mission, d’une présence, d’une faute, d’un accès ou d’une vérité dangereuse. Cette version ne peut pas protéger simultanément tout ce qui mérite de l’être ; elle force donc un arbitrage entre crédibilité, protection, cohésion et coût moral.",
+  "effectif_optimal": 5,
+  "effectif_min_tolere": 4,
+  "effectif_max_tolere": 7,
+  "joueurs_min": 4,
+  "joueurs_max": 7,
+  "tours": 8,
+  "duree": "1 h 30 à 2 heures",
+  "ton": "dramatique",
+  "ton_source": "dramatique",
+  "ton_autre": "",
+  "complexite": "simple",
+  "mode": "sans_mj",
+  "mode_generation_ia": "simple",
+  "mode_generation_ia_libelle": "Génération simple",
+  "modele_ia_destinataire": "IA avancée",
+  "visibilite_votes": {
+    "preference": "mixte",
+    "selon_necessites_narratives": true
+  },
+  "densite_traces_privees_observabilite": "renforcée",
+  "fiabilite_suspicions": "personnalisée",
+  "fiabilite_suspicions_precision": "Les suspicions doivent révéler des contradictions réelles, des fragments de vérité ou des risques concrets, mais ne doivent pas imposer automatiquement une culpabilité morale. La contradiction d’un personnage peut être un mensonge protecteur, une omission stratégique ou une vérité trop dangereuse à formuler. Les suspicions ne doivent pas toutes être présentes d’emblée : prévoir une progression par informations acquises en jeu.",
+  "parametres_suspicion": {
+    "fiabilite_suspicions": "personnalisée",
+    "precision_personnalisee": "Les suspicions doivent révéler des contradictions réelles, des fragments de vérité ou des risques concrets, mais ne doivent pas imposer automatiquement une culpabilité morale. La contradiction d’un personnage peut être un mensonge protecteur, une omission stratégique ou une vérité trop dangereuse à formuler. Les suspicions ne doivent pas toutes être présentes d’emblée : prévoir une progression par informations acquises en jeu."
+  },
+  "mecaniques": {
+    "secrets": "imposer",
+    "jauges": "imposer",
+    "votes": "imposer",
+    "evenements_globaux": "imposer",
+    "evenements_etat": "imposer",
+    "conditions_fin": "imposer",
+    "saisie_texte": "autoriser",
+    "messages_declenches": "imposer",
+    "actions_debloquees": "imposer",
+    "votes_ponderes": "autoriser"
+  },
+  "ambiance": "Profil dramaturgique : un petit groupe est enfermé, captif, isolé ou retenu sous une pression extérieure suffisamment forte pour qu'il doive arrêter une version commune de ce qui s'est passé, de ce qu'il cherche, de ce qu'il sait ou de ce qu'il accepte d'assumer. Cette version doit pouvoir être dite, soutenue ou actée devant le monde extérieur, mais aucune ligne crédible ne doit préserver simultanément tout ce que les personnages ont de bonnes raisons de protéger.\n\nLe cœur humain du jeu doit provenir prioritairement des décisions qui engagent des personnes : ce que chacun accepte de révéler, taire, assumer, protéger, abandonner, promettre, contredire ou laisser exposé ; des relations et loyautés qui rendent ces choix coûteux ; et des conséquences que la version retenue fera peser sur le groupe, des absents ou l'avenir. La pression extérieure, les preuves, contradictions, objets, traces, documents et vérifications peuvent rendre ces arbitrages plus aigus, mais ils doivent rester des supports et ne jamais devenir la matière principale du jeu.\n\nLa version commune n'est pas nécessairement un mensonge. Elle peut être une vérité partielle, un aveu, une responsabilité assumée, une omission protectrice, une ligne commune encore incertaine ou une vérité complète dont le prix est difficile à accepter. Le scénario ne doit pas coder une morale simple où dire toute la vérité, mentir, protéger les siens ou sacrifier un intérêt particulier serait systématiquement la meilleure conduite.\n\nL'enfermement doit compter comme situation dramatique et non comme simple décor. La pression extérieure doit évoluer, réagir aux décisions ou rendre certaines conséquences plus proches, sans transformer la partie en compte à rebours abstrait ni en interrogatoire procédural.",
+  "personnages": "Prévoir un petit groupe de personnages très interdépendants, construits comme des personnes avant d'être réduits à leur fonction dans le récit commun. Chacun doit avoir une relation, une responsabilité, une loyauté, une promesse, une vulnérabilité, un intérêt ou une personne à protéger qui explique pourquoi une même version ne lui coûte pas la même chose qu'aux autres.\n\nChaque personnage doit détenir un levier réel sur la situation : un fait qu'il peut rendre public, une responsabilité qu'il peut assumer ou refuser, une relation dont il peut préserver ou rompre la confiance, une décision qu'il est légitime à prendre, une protection qu'il peut accorder ou retirer, un accès ou une information qui change le prix d'une version. Les informations asymétriques doivent nourrir des arbitrages, pas seulement distribuer des morceaux d'une énigme.\n\nAucun personnage ne doit être réduit au simple menteur, au gardien d'une preuve, au porte-parole, au technicien ou à la personne qu'il faut protéger. Si une identité protégée est utilisée, le personnage concerné reste actif, prend des décisions qui peuvent modifier son propre risque et possède des raisons de préférer plusieurs issues différentes.",
+  "indispensables": "Respecter la doctrine Intrigarium : actions, votes, informations, événements et fins sont pré-écrits et résolus sans arbitrage subjectif du moteur. La conversation libre sert à négocier, convaincre, contester, promettre et construire la version ; les mécaniques rendent effectifs les faits, engagements et conséquences qui doivent être objectivables.\n\nPrévoir uniquement les jauges et états nécessaires à la situation. Les jauges imposées par le profil doivent être limitées aux dimensions réellement nécessaires ; il n'impose pas un trio fixe « crédibilité / pression / cohésion ». La viabilité de la version, la pression extérieure, la cohésion, la sécurité d'absents, l'accès recherché, la mission ou un autre enjeu peuvent être représentés par jauges, états, événements et conditions selon la fiction. Chaque dimension retenue doit produire des conséquences fictionnelles observables.\n\nLe scénario doit rendre possible une véritable construction de version commune : plusieurs lignes défendables doivent émerger de faits et d'engagements joués, se modifier sous l'effet des révélations et décisions, puis converger vers une décision fermée que le moteur peut résoudre. La version finale ne doit pas être une saisie libre interprétée par l'IA ou par un MJ.\n\nLes décisions collectives intermédiaires doivent avoir une descendance causale réelle. Un vote de cadrage ou de risque doit produire une conséquence immédiate ou modifier ce qui devient possible, coûteux, crédible, exposé ou soutenable ensuite. Il ne doit pas seulement enregistrer une préférence. Si un vote est censé autoriser, interdire ou choisir une conduite, une action équivalente ne doit pas être librement exécutable avant ce vote.\n\nLes fins doivent croiser la version effectivement retenue avec les conséquences réellement créées pendant la partie : engagements assumés ou rompus, personnes protégées ou exposées, preuves rendues publiques ou laissées dans l'ombre, relations préservées ou abîmées, accès obtenu ou perdu, mission sauvée ou sacrifiée. Plusieurs fins doivent rester humainement défendables ; aucune stratégie ne doit maximiser automatiquement crédibilité, sécurité, cohésion et intérêts personnels.\n\nDoctrine de génération concrète : les jauges, axes, coûts, pressions et qualités de réussite restent des repères internes. Sur les surfaces joueur, ils doivent être traduits en personnes, engagements, faits, accès, objets, absences, décisions ou conséquences compréhensibles sans vocabulaire de tableau de bord. Tout fait nécessaire à la causalité doit exister dès la génération initiale dans la vérité canonique et les champs appropriés.",
+  "interactions": "Privilégier la discussion libre, les négociations, les révélations choisies, les engagements, les renoncements, les protections, les prises de responsabilité et les décisions collectives qui changent réellement ce que le groupe pourra soutenir devant l'extérieur.\n\nLes actions du moteur doivent rendre effectif ce qu'un personnage peut réellement provoquer dans la fiction : remettre ou retenir un élément, rendre public un fait, prendre une responsabilité à son nom, prévenir un absent, accepter une conséquence, retirer une protection, ouvrir ou fermer un accès, confier quelque chose à quelqu'un, détruire ou conserver une trace lorsque la fiction le permet, ou rendre irréversible une décision déjà prise par le joueur. Elles ne doivent pas convaincre, interroger, négocier, menacer, faire avouer, faire promettre ni produire l'adhésion d'un autre personnage à la place des joueurs. Elles peuvent en revanche signer une interaction avec un personnage extérieur aux joueurs, ce qui doit rester rare dans un huis-clos, bien que possible.\n\nLes contradictions, preuves et informations nouvelles doivent requalifier ce qu'un personnage peut défendre, risquer, révéler ou demander aux autres. Elles ne doivent pas former une chaîne d'enquête dont la récompense serait simplement de découvrir la bonne version. Quand une preuve est présentée, distinguer le fait réellement établi de l'interprétation et de la décision que les personnages doivent encore discuter.\n\nChaque vote doit être une décision de fiction compréhensible et causalement nécessaire à ce qu'il prétend décider. Après une action ou un vote, la conséquence visible doit pouvoir être racontée sans citer les jauges, et un choix humain significatif doit rester à jouer plutôt qu'être automatiquement résolu par le moteur. Les votes ne répètent pas les mêmes questions au fil des tours. Ils visent à régler des questions parallèles, en veillant à ce que leur répétition et contenu ne brisent bien sûr pas la causalité.\n\nIl doit y avoir au moins un vote sur au moins 80% des tours.",
+  "exclusions": "Ne pas produire une enquête pure dont l'objectif serait seulement de découvrir le coupable ou de reconstituer la bonne chronologie.\nNe pas transformer le huis clos en simulation d'interrogatoire, audit, procédure judiciaire, chaîne de vérifications, gestion de dossier ou optimisation de crédibilité.\nNe pas faire reposer la partie sur la réputation honteuse, l'identité cachée ou le sacrifice d'un membre comme moteur systématique.\nNe pas utiliser de champ texte libre obligeant le moteur à comprendre une version improvisée.\nNe pas confondre version commune et unanimité obligatoire : le groupe peut adopter une ligne malgré des désaccords, à condition que les conséquences soient pré-écrites et lisibles.\nNe pas créer de vote récurrent dont la fonction principale serait de désigner quelqu'un à sacrifier ou à blâmer.\nNe pas éliminer un joueur ni bloquer durablement toutes ses possibilités d'agir.\nNe pas rendre tous les personnages antipathiques, coupables, lâches ou interchangeables.\nNe pas écrire d'action qui convainc, interroge, négocie, menace, obtient une promesse, un aveu ou l'adhésion d'un autre personnage à la place des joueurs.\nNe pas créer une ligne de conduite moralement ou mécaniquement évidente qui soit simultanément optimale pour le groupe, les personnages et l'enjeu protégé. Vérité, omission, mensonge, aveu, protection et renoncement doivent pouvoir avoir des raisons et des coûts différents selon la situation.\nNe pas permettre qu'un vote structurant soit causalement orphelin ou court-circuité par des actions déjà disponibles qui accomplissent la même décision avant lui.\nNe pas conclure par une morale indépendante des relations, engagements, décisions, révélations, renoncements et conséquences réellement joués.",
+  "remarque_libre": "Créer un huis clos de version commune compatible Sans MJ dans lequel le groupe doit arrêter une ligne racontable ou assumable devant une pression extérieure, sans que la partie se réduise à fabriquer techniquement un dossier cohérent. La version est le point de convergence des choix humains, pas un puzzle rédactionnel.\n\nVarier fortement d'une génération à l'autre ce qui exerce la pression, ce qui doit être protégé, ce qui rend chaque personnage vulnérable, la nature de la vérité disponible, la forme de la décision finale et le coût des versions concurrentes. L'identité protégée reste une variante forte mais non obligatoire ; la réputation reste secondaire si elle n'est pas reliée à des conséquences humaines plus concrètes.\n\nLe vocabulaire mécanique du profil guide Intrigagen mais ne doit pas devenir le vocabulaire principal des joueurs. Si une causalité exige une personne, un lieu, une autorité, un objet, un accès, une relation ou une conséquence précise, ce fait doit être créé dès la génération initiale dans la vérité canonique ; il ne doit pas être inventé par une correction tardive.\n\nVoici les 4 critères sur lesquels l'intérêt ludique du scénario sera particulièrement jugé:\n- la différenciation des choix des personnages (conséquences réellement différentes?)\n- la divergence des intérêts des personnages\n- l'influence mutuelle des personnages\n- la valeur décisionnelle des informations (les informations de tour peuvent entre autres y aider)",
+  "profil_dramaturgique": {
+    "famille": "huis clos de version commune",
+    "variante": "groupe enfermé sous pression extérieure, version finale à produire",
+    "usage": "profil de génération Intrigagen, non jouable directement",
+    "principe": "Un petit groupe doit élaborer et finalement assumer une version commune crédible ou soutenable d'un événement ou d'une situation. Le cœur du jeu n'est pas la fabrication technique du récit mais les décisions humaines nécessaires pour choisir ce qui sera révélé, tu, assumé, protégé ou sacrifié, et les conséquences que cette ligne fera peser sur les personnes présentes ou absentes.",
+    "difference_avec_reputation": "La réputation sociale n’est qu’une variante mineure. Le moteur principal doit être un enjeu plus actif : survivre, obtenir un passage, préserver une mission, protéger des absents, doser une vérité dangereuse ou garder une identité à l’abri.",
+    "difference_avec_enquete_asymetrique": "Le scénario peut contenir preuves et contradictions, mais celles-ci ne servent pas à découvrir une solution unique. Elles modifient le prix et la défendabilité de plusieurs versions ; l'objectif est de décider ce que le groupe assumera devant l'extérieur et avec quelles conséquences.",
+    "difference_avec_secrets_objectif_commun": "Le groupe ne cherche pas seulement à accomplir une tâche commune malgré des secrets. Il doit transformer des informations, engagements et loyautés incompatibles en une ligne commune assumable, dont l'adoption produit elle-même des conséquences.",
+    "compatibilite_sans_mj": "Compatible si les faits, conséquences, versions possibles, votes et fins sont pré-écrits sous forme fermée. Les joueurs construisent librement leur argumentation, mais le moteur n'interprète ni la qualité d'un discours ni un récit improvisé.",
+    "anti_redite": "Obligatoire : traiter les scénarios présents dans Scenarios/ comme corpus anti-redite lorsque l’archive Intrigarium est fournie. Diverger sur la nature de la pression extérieure, l’enjeu protégé, la structure de la version, les contradictions et la logique des fins. Ne pas faire de l’identité protégée le ressort systématique.",
+    "axes_variation_prioritaires": [
+      "forme de pression extérieure",
+      "enjeu principal à protéger",
+      "statut de la vérité",
+      "structure de la version finale",
+      "coût du mensonge ou de la vérité",
+      "place éventuelle du personnage ou groupe protégé",
+      "logique des barèmes de scores"
+    ],
+    "corpus_intrigarium": {
+      "dossier": "Scenarios/",
+      "regle": "Chaque scénario présent dans Scenarios/Officiels, Scenarios/Personnels ou Scenarios/Archives est un repère structurel à éviter, même s’il n’a pas encore été joué.",
+      "sous_dossiers": [
+        "Officiels",
+        "Personnels",
+        "Archives"
+      ]
+    }
+  },
+  "resume_profil": "Profil de huis clos de version commune : un petit groupe isolé doit produire une version crédible sous pression extérieure. Le jeu repose sur contradictions, omissions, preuves, votes de cadrage et décision finale fermée. La version choisie doit protéger certains enjeux tout en en sacrifiant ou fragilisant d’autres. Les moteurs prioritaires sont survie, mission, innocents absents, alliance, accès vital, vérité dangereuse ou cohésion ; l’identité protégée est une variante forte, non obligatoire, et la réputation une variante secondaire.",
+  "procedure_huis_clos_version_commune": {
+    "objectif": "Produire un petit huis clos où la tension principale est la construction puis l'adoption d'une version commune sous pression, mais où l'activité dominante reste humaine et décisionnelle : arbitrer entre personnes, engagements, protections, vérités, omissions et renoncements. Les preuves, vérifications et procédures ne sont que des supports lorsqu'elles changent réellement ces arbitrages.",
+    "architecture_recommandee": [
+      "Ouverture : poser l'enfermement, la pression extérieure, ce qui devra être expliqué ou assumé et plusieurs enjeux humains incompatibles qui donnent immédiatement des raisons différentes d'agir.",
+      "Développement : faire apparaître contradictions, conséquences et informations nouvelles qui requalifient les relations, responsabilités et versions défendables, sans transformer la partie en collecte de preuves.",
+      "Recomposition : les décisions intermédiaires, engagements et renoncements doivent ouvrir ou fermer des possibilités réelles et modifier le coût des lignes encore soutenables.",
+      "Convergence : plusieurs versions ou lignes d'aveu, d'omission ou de protection restent défendables jusqu'à ce que les joueurs doivent en retenir une sous forme fermée.",
+      "Clôture : résoudre la version retenue à partir des conséquences réellement créées pendant la partie et raconter ce que chacun a protégé, assumé, perdu, exposé ou rendu possible."
+    ],
+    "jauges_recommandees": {
+      "principe": "Utiliser seulement les jauges nécessaires. Le profil n'impose pas une jauge distincte pour chaque fonction dramaturgique et ne doit pas reproduire mécaniquement le même trio d'un scénario à l'autre.",
+      "fonctions_possibles": [
+        {
+          "fonction": "tenabilite_de_la_version",
+          "description": "Suivre, si nécessaire, ce qui rend une ligne commune encore soutenable devant l'extérieur. Cette fonction peut aussi être portée par des états, preuves, engagements ou conditions plutôt que par une jauge dédiée."
+        },
+        {
+          "fonction": "pression_exterieure",
+          "description": "Représenter, si utile, l'évolution concrète de la contrainte extérieure. Elle doit se manifester par des événements, demandes, délais, pertes d'accès ou conséquences visibles."
+        },
+        {
+          "fonction": "enjeu_humain_ou_protege",
+          "description": "Suivre seulement lorsqu'une dimension collective importante exige une évolution graduelle : sécurité d'absents, mission, accès, confiance, cohésion ou autre conséquence propre à la fiction."
+        }
+      ],
+      "garde_fou": "Ne pas créer des jauges pour rendre visibles toutes les tensions du profil. Une relation, une promesse, une responsabilité, une décision ou un état discret peuvent porter une partie de la dramaturgie sans devenir un compteur."
+    },
+    "variantes_fortes": {
+      "interrogatoire_de_captifs": {
+        "principe": "Des prisonniers, rescapés, agents ou membres d’équipage doivent expliquer leur mission ou leur présence à une autorité hostile.",
+        "enjeux": [
+          "survie du groupe",
+          "protection d’alliés absents",
+          "préservation d’une mission encore active",
+          "choix de ce qui peut être avoué sans tout perdre"
+        ],
+        "garde_fou": "Ne pas transformer le scénario en simple escape game ou interrogatoire libre. La progression doit passer par actions, jauges, versions fermées et votes."
+      },
+      "acces_ou_asile": {
+        "principe": "Le groupe doit convaincre des gardiens, une cité, un bunker, une ambassade ou une communauté de l’accueillir ou de le laisser passer.",
+        "enjeux": [
+          "obtenir un droit d’entrée",
+          "choisir quelle vérité rend le groupe acceptable",
+          "ne pas condamner des absents ou des vulnérables",
+          "conserver assez de cohésion pour être cru"
+        ]
+      },
+      "verite_dangereuse": {
+        "principe": "La vérité complète existe, mais sa publication peut provoquer panique, guerre, purge, effondrement religieux, rupture d’alliance ou catastrophe morale.",
+        "enjeux": [
+          "dosage de vérité",
+          "mensonge protecteur",
+          "preuve détruite ou publiée",
+          "fin collective selon coût de la révélation"
+        ]
+      },
+      "identite_protegee": {
+        "principe": "Un membre du groupe, ou parfois un absent représenté par le groupe, possède une identité ou une fonction qui ne doit pas être révélée. Variante forte, mais non obligatoire.",
+        "enjeux": [
+          "protéger une personne sans la rendre passive",
+          "maintenir une couverture crédible",
+          "choisir qui prend le risque de mentir ou d’être exposé",
+          "décider si l’identité doit être sauvée, échangée, révélée ou sacrifiée"
+        ],
+        "implementation": "Pré-coder les risques par secrets techniques, jauges et conditions de fin. Ne pas demander au moteur de deviner dynamiquement qui est nommé dans une saisie libre.",
+        "garde_fou": "Ne pas faire de cette variante le modèle systématique du profil. Le personnage protégé doit être actif et disposer de choix propres."
+      },
+      "reputation": {
+        "principe": "Une institution, un rang ou une légitimité sociale doit être préservé, mais ce levier doit rester secondaire ou être enrichi par un enjeu plus concret.",
+        "enjeux": [
+          "version officielle",
+          "bouc émissaire évitable",
+          "coût moral de la façade",
+          "différence entre respectabilité et protection réelle"
+        ]
+      },
+      "mission_a_preserver": {
+        "principe": "Le groupe doit livrer une version qui protège encore une opération, une promesse, un code, une route ou un objectif extérieur.",
+        "enjeux": [
+          "préserver une action future",
+          "ne pas livrer les alliés absents",
+          "choisir entre crédibilité immédiate et réussite de mission",
+          "accepter qu’une version vraie puisse rendre la mission impossible"
+        ],
+        "garde_fou": "La mission doit rester représentée par jauges, preuves, messages et fins ; ne pas dépendre d’une résolution libre hors moteur."
+      }
+    },
+    "modeles_de_votes": {
+      "vote_de_cadrage": {
+        "moment": "premier ou deuxième tiers",
+        "fonction": "Choisir une orientation qui modifie réellement les possibilités suivantes : ce que le groupe accepte de rendre public, ce qu'il protège en priorité, qui prend une responsabilité ou quelle ligne devient préparée et coûteuse.",
+        "forme": "vote fermé, privé, public ou mixte selon la fiction ; il doit avoir une conséquence causale et ne pas être un simple sondage"
+      },
+      "vote_de_risque": {
+        "moment": "milieu de partie",
+        "fonction": "Décider d'une exposition ou d'un engagement réel : rendre public un élément, assumer une responsabilité, confier ou retirer une protection, remettre quelque chose à l'extérieur, ou fermer une ligne devenue trop coûteuse.",
+        "forme": "vote fermé dont le résultat produit une conséquence ou modifie réellement les actions, états, événements ou conditions ultérieurs"
+      },
+      "vote_final_version_commune": {
+        "moment": "dernier tour ou avant-dernier tour",
+        "fonction": "Adopter la version ou ligne commune que le groupe présentera, assumera ou laissera produire ses effets ; ce vote doit être le véritable acte de convergence du profil.",
+        "forme": "vote à options fermées",
+        "options_possibles": [
+          "vérité complète assumée",
+          "vérité partielle protectrice",
+          "mensonge de survie",
+          "responsabilité externe",
+          "sacrifice volontaire ou assumé",
+          "protection prioritaire de l’identité",
+          "silence collectif"
+        ],
+        "regle": "Les fins doivent tester le résultat du vote avec les conséquences réellement créées auparavant. Les conduites équivalentes aux options finales ne doivent pas avoir déjà été librement exécutables de façon à rendre le vote décoratif ou court-circuité."
+      }
+    },
+    "voix_consultative_votes_ponderes": {
+      "usage": "Autorité de parole contestée, personnage récusé, témoin protégé, porte-parole désigné, vote consultatif d’un membre dont la voix ne peut pas compter dans une décision officielle.",
+      "implementation": "Utiliser une jauge technique bornée 0–1 comme poids dynamique du personnage. Ne pas utiliser un poids fixe à 0 sans information claire.",
+      "information_joueur": "Message privé immédiat si le joueur sait que sa voix ne compte pas ; nouvelle ou affichage public si la récusation est révélée avec retard.",
+      "limite": "Le joueur reste actif : discussion, défense, actions et messages demeurent possibles. Seule la voix du vote concerné est affectée."
+    },
+    "anti_patterns_a_eviter": [
+      "faire de la version finale un champ texte libre à interpréter",
+      "réduire la partie à l'identification d'un coupable ou à la reconstitution de la bonne chronologie",
+      "confondre version commune et unanimité obligatoire",
+      "faire de la honte sociale, de l'identité cachée ou du sacrifice d'un membre le moteur systématique",
+      "transformer la construction de version en succession de contrôles, vérifications, documents et procédures",
+      "donner au personnage protégé un rôle passif ou décoratif",
+      "multiplier les jauges jusqu'à transformer les tensions humaines en tableau de bord",
+      "répéter à chaque tour un vote de désignation, de blâme ou de sacrifice",
+      "créer un vote qui n'a pas de descendance causale ou dont la décision est déjà exécutable avant son déclenchement",
+      "coder une version moralement correcte qui maximise presque tous les intérêts importants"
+    ],
+    "regle_equilibre_variantes": {
+      "principe": "Choisir un moteur humain principal avant de construire les rôles : qui ou quoi les personnages veulent protéger, quel engagement ils risquent de rompre, quelle responsabilité ils refusent ou acceptent d'assumer et pourquoi plusieurs lignes restent défendables.",
+      "identite_protegee": "Variante forte à utiliser lorsqu'elle enrichit les arbitrages. Le personnage concerné reste actif et l'identité ne doit pas absorber tous les autres enjeux.",
+      "sans_identite_cachee": "Le profil doit pouvoir produire un scénario excellent sans personnage caché, en concentrant la tension sur une mission, des absents, un accès, une alliance, une responsabilité partagée, une vérité dangereuse ou une conséquence future.",
+      "contre_moteur": "Aucune conduite ne doit être simultanément la plus sûre, la plus morale, la plus crédible, la plus favorable à la cohésion et la meilleure pour les intérêts de la majorité des personnages. Les lignes concurrentes doivent faire payer des coûts différents et compréhensibles."
+    }
+  },
+  "axes_de_variation_anti_redite": {
+    "objectif": "Réutiliser ce profil sans produire toujours le même huis clos d’interrogatoire ou le même récit de couverture.",
+    "principe": "Le profil fixe une mécanique de version commune, pas un décor, pas une morale unique et pas forcément une identité cachée. La génération doit varier la pression extérieure, ce qui est protégé, la structure des preuves et la nature de la version finale.",
+    "consigne_intrigagen": "Si une archive Intrigarium est fournie, inspecter Scenarios/ comme corpus anti-redite avant de figer la structure. Les scénarios existants doivent servir de contre-modèles, même s’ils n’ont pas encore été joués.",
+    "axes_de_variation_obligatoires": [
+      "Pression extérieure : geôliers, gardiens, tribunal, alliés méfiants, foule, conseil religieux, inspection, quarantaine, entité non humaine, IA de sécurité.",
+      "Enjeu protégé : survie, mission, identité d’un membre, innocents absents, alliance, accès vital, vérité dangereuse, cohésion future, réputation secondaire.",
+      "Statut de la vérité : vérité complète trop coûteuse, mensonge protecteur, responsabilité collective, faute d’un absent, couverture d’un allié, événement incompris, récit volontairement incomplet.",
+      "Structure de version : version unique à tenir, deux récits concurrents, version publique et version privée, version technique et version morale, aveu partiel, récit de transfert de responsabilité.",
+      "Place du personnage protégé : membre actif, témoin protégé, héritier caché, espion, déserteur, médecin recherché, créature déguisée, porteur d’un code, coupable secondaire défendable.",
+      "Forme des contradictions : horaires, objets, serments, blessures, communications, souvenirs divergents, preuves matérielles, traces administratives, messages privés.",
+      "Coût final : libération, perte d’un accès, sacrifice d’une mission, révélation de l’identité, condamnation d’absents, rupture de cohésion, victoire collective moralement coûteuse."
+    ],
+    "regle_de_divergence": "Deux scénarios issus de ce profil doivent diverger sur plusieurs dimensions structurelles importantes et pas seulement sur le décor ou les noms. En cas de ressemblance avec un scénario du corpus, varier prioritairement l'enjeu protégé, la pression extérieure, la forme de la version finale, les relations entre personnages et la nature des coûts assumés.",
+    "a_eviter": [
+      "toujours utiliser des prisonniers de guerre",
+      "toujours protéger un espion, un héritier ou une singularité personnelle",
+      "toujours faire de la vérité complète la bonne solution",
+      "toujours finir par sacrifier un membre du groupe",
+      "toujours utiliser les mêmes jauges de crédibilité et de suspicion sans les adapter",
+      "changer seulement le décor ou les noms",
+      "confondre version commune avec simple couverture d’une personne cachée"
+    ],
+    "controle_final_attendu": "Avant de rendre le scénario, vérifier que son résumé permet d'identifier qui exerce la pression, quelle ligne commune doit être arrêtée, ce que plusieurs personnages ont de bonnes raisons de protéger, ce que chaque version fait réellement payer et pourquoi aucune conduite n'est évidemment correcte.",
+    "souplesse_effectif": "Le profil est optimisé pour 5 joueurs. À 4 joueurs, renforcer l’interdépendance et éviter les personnages optionnels. À 6 ou 7 joueurs, ajouter des rôles satellites utiles mais non indispensables : témoin, porte-parole, gardien d’une preuve, protecteur d’un absent ou rival d’une version."
+  },
+  "corpus_anti_redite": {
+    "dossier_canonique": "Scenarios/",
+    "principe": "Lorsqu’une génération est demandée avec une archive Intrigarium, les scénarios présents dans Scenarios/Officiels, Scenarios/Personnels et Scenarios/Archives constituent la bibliothèque active et le corpus anti-redite.",
+    "portee": "Un scénario présent dans Scenarios/, y compris Archives, est un repère structurel à éviter qu’il ait déjà été joué ou non.",
+    "consigne_generation": "Le nouveau scénario ne doit pas reproduire la structure dramaturgique des scénarios présents avec un autre décor, une autre époque ou d’autres rôles.",
+    "divergences_attendues": [
+      "diverger sur la pression extérieure et la nature du huis clos",
+      "diverger sur l’enjeu protégé et les contradictions",
+      "diverger sur la structure du vote final de version commune",
+      "diverger sur le coût du mensonge, de la vérité ou de l’omission",
+      "diverger sur la place éventuelle de l’identité protégée ou choisir de ne pas en utiliser",
+      "diverger sur la place des absents, de la mission ou de l’accès vital"
+    ],
+    "references_utilisateur": "Si l’utilisateur fournit un scénario précis à éviter ou un souvenir de partie, cette référence devient le contre-modèle prioritaire.",
+    "sous_dossiers": [
+      "Scenarios/Officiels",
+      "Scenarios/Personnels",
+      "Scenarios/Archives"
+    ]
+  },
+  "flux_information_chronologique": {
+    "principe": "Les informations importantes ne doivent pas toutes être disponibles dès le départ. Leur progression doit suivre la dramaturgie et la densité réglée dans Intrigagen, sans minimum chiffré propre au profil et sans transformer la partie en collecte de preuves.",
+    "fiches_initiales": "Chaque personnage doit disposer dès l'ouverture d'assez de faits, relations, responsabilités et raisons de parler pour participer à la construction de version, sans connaître toutes les conséquences ni toutes les loyautés des autres.",
+    "acquisitions_en_jeu": "Une information nouvelle doit requalifier une version, une relation, une responsabilité, un risque, un engagement ou une possibilité d'action. Un déverrouillage purement formel d'un fait déjà connu ne compte pas comme progression réelle.",
+    "preuve_verrouillee": "Une preuve verrouillée est utile lorsqu'elle change ce que le groupe peut soutenir, assumer, révéler ou protéger ; elle ne doit pas seulement confirmer un soupçon déjà installé.",
+    "information_confirmee": "Quand un élément devient public, distinguer le fait établi de l'interprétation qui reste discutable et de la décision que le groupe doit encore prendre.",
+    "garde_fou": "La progression d'information doit nourrir les arbitrages humains et les conséquences. Elle ne doit pas devenir la forme dominante du jeu ni retarder artificiellement une vérité nécessaire pour agir."
+  },
+  "anti_redite": true,
+  "densite_jeu": {
+    "prereglage": "simple",
+    "base_prereglage": "simple",
+    "actions_candidates_personnage_tour": 4,
+    "suspicions_actives_personnage": 3,
+    "profondeur_chaine": 3,
+    "atomes_prerequis": 2
+  },
+  "doctrine_generation_concrete": {
+    "statut": "profil aligné sur la génération concrète, romanesque, humaniste, la fidélité à la forme dominante, les votes causaux et le contre-moteur",
+    "portee": "texte de profil uniquement ; aucune modification de moteur, de vote, de jauge, de condition ou d'interface",
+    "regles": [
+      "La matière de jeu doit provenir prioritairement de décisions humaines qui engagent des personnes, des relations, des engagements, des responsabilités, des informations asymétriques, des protections, des renoncements, des risques et les conséquences de la version commune",
+      "La richesse ludique du huis clos ne doit pas être fournie principalement par des procédures, contrôles, vérifications, comparaisons, authentifications, documents, registres, inventaires, manipulations de matériel ou démarches administratives",
+      "Une action technique, matérielle ou documentaire ne doit être retenue comme action de jeu que si son intérêt vient d'un choix ou d'une conséquence fictionnelle distincte de sa bonne exécution : elle doit notamment pouvoir protéger ou exposer quelqu'un, engager une responsabilité, ouvrir ou fermer une possibilité, modifier le prix d'une version ou rendre un renoncement effectif",
+      "Une action du moteur ne doit pas convaincre, interroger, négocier, menacer, faire promettre, obtenir un aveu ou produire l'adhésion d'un autre personnage à la place des joueurs ; elle doit seulement rendre effectif ce que le personnage peut réellement provoquer dans la fiction",
+      "Les votes doivent décider d'une conduite, d'un engagement ou d'une conséquence fictionnelle réelle. Un vote structurant doit avoir une descendance causale et ne doit pas être court-circuité par une action équivalente déjà librement disponible avant lui",
+      "Les contradictions, preuves et informations doivent modifier une décision, une relation, une responsabilité, un risque ou la défendabilité d'une version ; elles ne doivent pas constituer une chaîne d'enquête dont la bonne résolution fournirait automatiquement la meilleure issue",
+      "Les jauges et états internes doivent être traduits sur les surfaces joueur par des manifestations et conséquences fictionnelles compréhensibles sans vocabulaire de tableau de bord",
+      "Les faits concrets nécessaires à une causalité, une relation, un accès, une autorité ou une conséquence doivent être créés dès la génération initiale plutôt qu'inventés en correction tardive",
+      "Les décisions structurantes doivent préserver de vraies raisons concurrentes : aucune ligne de vérité, omission, mensonge, protection, aveu ou sacrifice ne doit être systématiquement optimale sur les axes collectif, personnel, moral et mécanique"
+    ]
+  },
+  "referentiel_resultats_personnels": "intrigarium.scores.v1"
+}

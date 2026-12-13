@@ -1,0 +1,147 @@
+{
+  "format": "intrigarium.projet_generation_initiale.v0.7",
+  "titre": "Profil — Horreur fantastique sous doute — suspicions progressives",
+  "cadre": "Groupe restreint confronté à des signes inquiétants dont la nature reste d’abord incertaine. Le scénario doit faire naître l’horreur du décalage entre ce que les personnages constatent, ce qu’ils croient comprendre, ce qu’ils ont à perdre et ce qu’ils décident de faire avant d’être certains de la cause. La menace peut relever d’un phénomène surnaturel réel, d’une causalité rationalisable ou d’une ambiguïté maintenue, selon la variante structurelle de vérité active.",
+  "effectif_optimal": 6,
+  "effectif_min_tolere": 5,
+  "effectif_max_tolere": 8,
+  "joueurs_min": 5,
+  "joueurs_max": 8,
+  "tours": 9,
+  "duree": "1 h 45 à 2 h 30 selon densité et effectif ; architecture prévue pour 9 tours",
+  "ton": "horreur fantastique, doute, inquiétude, conséquences humaines de l'incertitude",
+  "ton_source": "Autre…",
+  "ton_autre": "horreur fantastique, doute, inquiétude, conséquences humaines de l'incertitude",
+  "complexite": "moyenne",
+  "mode": "sans_mj",
+  "mode_generation_ia": "simple",
+  "mode_generation_ia_libelle": "Génération simple",
+  "modele_ia_destinataire": "IA avancée",
+  "visibilite_votes": {
+    "preference": "mixte",
+    "selon_necessites_narratives": true
+  },
+  "densite_traces_privees_observabilite": "renforcée",
+  "fiabilite_suspicions": "personnalisée",
+  "fiabilite_suspicions_precision": "Les suspicions doivent être des fragments interprétables qui modifient réellement ce qu’un personnage peut craindre, croire, protéger, révéler ou risquer. Elles ne doivent pas toutes être présentes d’emblée : certaines informations importantes doivent apparaître en cours de jeu par des actions, événements, messages déclenchés ou autres mécanismes compatibles avec le scénario. La progression ne doit pas devenir une collecte obligatoire d’objets, de documents ou de vérifications techniques, et aucun quota fixe de suspicions ou d’acquisitions ne doit se substituer à la densité de jeu réglée par Intrigagen.",
+  "parametres_suspicion": {
+    "fiabilite_suspicions": "personnalisée",
+    "precision_personnalisee": "Les suspicions doivent être des fragments interprétables qui modifient réellement ce qu’un personnage peut craindre, croire, protéger, révéler ou risquer. Elles ne doivent pas toutes être présentes d’emblée : certaines informations importantes doivent apparaître en cours de jeu par des actions, événements, messages déclenchés ou autres mécanismes compatibles avec le scénario. La progression ne doit pas devenir une collecte obligatoire d’objets, de documents ou de vérifications techniques, et aucun quota fixe de suspicions ou d’acquisitions ne doit se substituer à la densité de jeu réglée par Intrigagen."
+  },
+  "variante_structurelle_verite": {
+    "format": "intrigarium.variante_structurelle_verite.v1",
+    "axe": "nature réelle de la menace",
+    "selection_auteur": {
+      "mode": "tirage_selon_profil",
+      "variante_forcee_id": ""
+    },
+    "possibilites": [
+      {
+        "id": "rationalisable",
+        "nom": "Rationalisable",
+        "description": "Les manifestations reçoivent une explication fictionnelle cohérente ancrée dans des causes humaines, matérielles, sociales, criminelles ou psychologiques.",
+        "probabilite": 33.333333,
+        "contrat_positif": "La vérité canonique repose sur une causalité humaine, matérielle, sociale, criminelle ou psychologique fictionnelle cohérente qui suffit à rendre compte de l’ensemble des manifestations et de leurs conséquences."
+      },
+      {
+        "id": "ambigu_maintenu",
+        "nom": "Ambiguïté maintenue",
+        "description": "Les faits et leurs conséquences sont établis, tandis que leur cause ultime demeure compatible avec plusieurs lectures cohérentes jusqu’à la clôture.",
+        "probabilite": 33.333333,
+        "contrat_positif": "La vérité canonique fixe les faits et leurs conséquences tout en laissant leur cause ultime ouverte ; au moins deux lectures cohérentes restent compatibles avec l’ensemble de ce qui s’est réellement produit, y compris après la clôture."
+      },
+      {
+        "id": "fantastique_avere",
+        "nom": "Fantastique avéré",
+        "description": "Une causalité réellement surnaturelle appartient à la vérité canonique, même si les personnages peuvent conserver des doutes sur son interprétation.",
+        "probabilite": 33.333334,
+        "contrat_positif": "La vérité canonique comporte au moins une causalité réellement surnaturelle ; les causalités, manifestations, révélations tardives et fins sont construites de bout en bout à partir de cette réalité."
+      }
+    ]
+  },
+  "mecaniques": {
+    "secrets": "imposer",
+    "jauges": "imposer",
+    "votes": "imposer",
+    "evenements_globaux": "imposer",
+    "evenements_etat": "imposer",
+    "conditions_fin": "imposer",
+    "saisie_texte": "autoriser",
+    "messages_declenches": "imposer",
+    "actions_debloquees": "imposer",
+    "votes_ponderes": "autoriser"
+  },
+  "ambiance": "Profil dramaturgique : l’horreur naît de faits observables qui deviennent progressivement plus inquiétants et des conséquences humaines des décisions prises sous incertitude.\nLes manifestations concrètes, y compris matérielles, sont légitimes lorsqu’elles troublent une relation, une responsabilité, un souvenir, une protection ou une décision. Leur présence doit nourrir directement ce que les personnages choisissent de faire et ce qu’ils acceptent de risquer.\nLa progression privilégie la situation vécue, les réactions humaines et les manifestations elles-mêmes ; elle garde l’explication cosmique à sa juste place et varie les formes de l’étrange plutôt que d’empiler mécaniquement des effets plus spectaculaires.",
+  "personnages": "Prévoir des personnages complets dont chacun possède des relations, responsabilités, intérêts, vulnérabilités et engagements qui existent au-delà de son opinion sur le paranormal.\nLeur manière de lire les signes doit pouvoir diverger pour des raisons biographiques, affectives, morales ou pratiques, sans les réduire à des fonctions comme « le sceptique », « le croyant » ou « l’expert ».\nChaque personnage doit disposer de moyens compatibles avec son statut réel et capables d’affecter la situation, de protéger ou d’exposer quelqu’un, de révéler ou retenir une information, d’accepter un risque ou d’y renoncer. Un bouton ne doit pas lui créer une autorité, une compétence ou un accès absent de la fiction.",
+  "indispensables": "Respecter la doctrine Intrigarium : actions et votes font évoluer des jauges, états ou conséquences, puis événements et fins.\n\nLes jauges nécessaires doivent être incarnées par la situation et rester compatibles avec le doute initial porté par la variante structurelle active lorsqu’elle n’est pas annoncée aux joueurs. Les surfaces joueur doivent traduire leur évolution par des conséquences fictionnelles compréhensibles plutôt que par un vocabulaire abstrait de progression.\n\nLes événements d’état décrivent les segments de jauge sans modifier directement les jauges.\n\nLes votes doivent porter sur ce que le groupe décide de faire, permettre, empêcher, protéger, révéler ou risquer. Ils ne doivent pas décider par eux-mêmes si le surnaturel existe. Les votes ne répètent pas les mêmes questions au fil des tours. Ils visent à régler des questions parallèles, en veillant à ce que leur répétition et contenu ne brisent bien sûr pas la causalité.\n\nLes fins doivent combiner l’état collectif, les décisions prises, les conséquences personnelles et le régime de vérité canonique sans réduire la résolution à une simple réussite technique.\n\nLes décisions structurantes doivent créer de véritables arbitrages entre des biens, protections, loyautés, responsabilités, libertés, besoins de compréhension ou risques légitimes. Le scénario ne doit pas aligner systématiquement la conduite humainement la plus prudente avec l’option mécaniquement la plus favorable, l’intérêt personnel de tous les personnages et la meilleure réponse à la causalité réelle de la menace. Une conduite protectrice peut préserver des personnes tout en faisant perdre une information, une autonomie, une possibilité, une relation ou une autre forme de marge ; inversement, une option plus exposée ne doit pas être proposée comme un simple mauvais choix mais reposer sur une raison fictionnelle défendable.\n\nL’étrange doit continuer à progresser après l’installation des premiers arbitrages humains. La seconde partie ne doit pas se contenter d’organiser les conséquences des signes initiaux : de nouvelles manifestations, incompatibilités, conséquences impossibles ou recontextualisations doivent encore modifier ce que les personnages croient possible et rendre l’incertitude plus inquiétante. Cette intensification peut rester sobre et domestique ; elle n’exige ni spectaculaire, ni preuve surnaturelle, ni accumulation d’objets. Lorsque la variante active est `ambigu_maintenu`, les faits peuvent devenir franchement difficiles à expliquer tout en laissant ouverte leur cause ultime.",
+  "interactions": "Privilégier des actions concrètes qui transforment la situation, les possibilités, les relations, la protection, l’exposition ou la circulation d’une information.\n\nUne manifestation matérielle, un témoignage, une anomalie ou un élément comparable peut être examiné ou confronté à d’autres faits si cela nourrit réellement un choix. Le scénario doit garder comme matière principale les décisions, relations, protections, expositions et responsabilités humaines plutôt que les objets, registres, inventaires, procédures ou chaînes de vérification. Les actions peuvent aussi signer une interaction avec un personnage ou entités extérieurs aux joueurs.\n\nLes messages privés et révélations progressives doivent apporter des faits, observations, paroles ou manifestations nouvelles qui changent une décision, une responsabilité, un risque, une relation, une protection ou une possibilité d’action.\n\nLes actions rendent une confrontation possible, révèlent un fait, ouvrent ou ferment une possibilité, ou rendent effectif un choix que le personnage a réellement le pouvoir d’accomplir. La discussion, la conviction, l’interrogation, la négociation, la menace, la promesse et l’aveu restent dans les mains des joueurs.\n\nLorsque plusieurs conduites sont proposées, elles doivent pouvoir être défendues pour des raisons humaines distinctes. Les joueurs doivent pouvoir choisir ce qu’ils protègent et ce qu’ils acceptent de risquer, avec des avantages et des renoncements compréhensibles propres à chaque conduite.\n\nLa progression relationnelle accompagne une progression fantastique toujours active. Après les premières décisions d’organisation ou de protection, le jeu fait encore survenir ou recontextualise des faits étranges qui changent ce que les personnages envisagent, ce qu’ils craignent et les possibilités d’action qui leur restent.\n\nIl doit y avoir au moins un vote sur au moins 80% des tours.",
+  "exclusions": "Ne pas produire un simple slasher, une chasse au monstre ou une suite d’apparitions gratuites.\nNe pas résoudre le scénario par une collecte obligatoire d’objets suivie d’un geste automatique sans dilemme humain.\nNe pas transformer la progression du doute en enquête procédurale où fouilles, comparaisons, registres ou contrôles techniques constituent l’essentiel du jeu.\nNe pas utiliser le médical réel comme explication clinique sérieuse ; toute rationalisation médicale éventuelle doit rester fictionnelle et dramaturgique.\nNe pas créer de contenu gore gratuit, sexuel, humiliant ou centré sur la torture.\nNe pas imposer une possession d’enfant comme ressort obligatoire.\nNe pas faire parler une entité comme un PNJ libre qu’un moteur Sans MJ devrait improviser et ne pas demander au moteur de comprendre des incantations libres.\nNe pas transformer le scénario en enquête policière classique à coupable unique, sauf si cette structure sert réellement la variante rationalisable sans effacer l’identité fantastique du profil.\nNe pas révéler dans le pitch ou les fiches initiales le régime de vérité retenu lorsque le doute initial doit être préservé.\nNe pas construire une ligne de conduite moralement évidente qui soit systématiquement optimale sur les plans collectif, personnel, mécanique et métaphysique ; les choix importants doivent conserver de vraies raisons concurrentes et des renoncements compréhensibles.\nNe pas laisser la seconde moitié du scénario devenir seulement la gestion domestique, sociale ou logistique des premières anomalies : l’étrange doit continuer à produire des faits nouveaux ou des relectures qui augmentent réellement l’inquiétude, même lorsque la cause reste indécidable.",
+  "remarque_libre": "Créer une horreur fantastique compatible Sans MJ dans laquelle les personnages doivent agir avant de savoir avec certitude ce qui leur arrive. Le profil doit pouvoir produire des scénarios très différents sans banque d’exemples imposée. Les faits nécessaires à la causalité doivent être créés dès la génération initiale dans la vérité canonique ; les corrections ultérieures ne doivent pas inventer rétrospectivement une autorité, un objet indispensable, une relation ou une cause absente de cette vérité.\n\nVoici les 4 critères sur lesquels l'intérêt ludique du scénario sera particulièrement jugé:\n- la différenciation des choix des personnages (conséquences réellement différentes?)\n- la divergence des intérêts des personnages\n- l'influence mutuelle des personnages\n- la valeur décisionnelle des informations (les informations de tour peuvent entre autres y aider)",
+  "profil_dramaturgique": {
+    "famille": "horreur fantastique sous doute",
+    "variante": "manifestation surnaturelle avérée, causalité rationalisable ou ambiguïté maintenue",
+    "usage": "profil de génération Intrigagen, non jouable directement",
+    "principe": "Un groupe doit prendre des décisions coûteuses face à des manifestations inquiétantes avant de connaître avec certitude leur nature. La peur vient autant de ce que ces manifestations font aux personnes et à leurs liens que de leur explication ultime.",
+    "moteur_de_tension": [
+      "signes progressifs et interprétables",
+      "interprétations concurrentes sans vote de vérité",
+      "protections, révélations et renoncements coûteux",
+      "conséquences humaines qui survivent aux changements d’hypothèse",
+      "résolution cohérente avec la variante structurelle de vérité active"
+    ],
+    "taille_recommandee": "5 à 8 joueurs, optimal 6",
+    "duree_recommandee": "9 tours"
+  },
+  "resume_profil": "Horreur fantastique où le groupe doit agir avant de savoir si la menace est rationalisable, réellement surnaturelle ou durablement ambiguë. Le scénario fait progresser signes et informations sans devenir une chasse aux objets, maintient des personnages complets au-delà de leurs croyances, et clôt l’histoire par les conséquences humaines des décisions prises sous incertitude.",
+  "flux_information_chronologique": {
+    "principe": "Les informations importantes ne doivent pas toutes être disponibles dès le départ. La progression doit cependant suivre les besoins de la dramaturgie et la densité réglée dans Intrigagen, sans pourcentage ni minimum fixe propre à ce profil.",
+    "fiches_initiales": "Chaque personnage doit disposer dès le début d’assez de raisons, relations, inquiétudes ou informations pour agir et parler. Les acquisitions ultérieures enrichissent ensuite la situation par de nouveaux faits, observations, paroles ou manifestations.",
+    "acquisitions_en_jeu": "Les nouvelles informations doivent réellement être nouvelles pour leurs destinataires et changer une relation, un risque, une responsabilité, une protection, une décision ou une possibilité d’action. Chaque acquisition présente d’abord le fait fictionnel nouvellement accessible et laisse les joueurs décider de la place qu’ils lui donnent dans leur compréhension de la nuit.",
+    "garde_fou": "La progression de connaissance ne doit pas devenir la forme dominante du jeu par défaut : elle doit rester liée à des décisions et conséquences qui transforment aussi la situation."
+  },
+  "anti_redite": true,
+  "densite_jeu": {
+    "prereglage": "moyenne",
+    "base_prereglage": "moyenne",
+    "actions_candidates_personnage_tour": 7,
+    "suspicions_actives_personnage": 5,
+    "profondeur_chaine": 4,
+    "atomes_prerequis": 3
+  },
+  "progression_dramaturgique": {
+    "principe": "La partie fait évoluer ce que les personnages perçoivent, redoutent et osent faire sans imposer une recette tour par tour. Les premiers signes permettent plusieurs lectures ; des contradictions ou manifestations ultérieures rendent les choix plus coûteux ; puis le groupe agit avec les faits dont il dispose. La progression de l’étrange reste active après les premiers arbitrages : des manifestations nouvelles, des incompatibilités plus difficiles à réconcilier ou des recontextualisations tardives changent encore la situation et ce que les personnages pensent possible. Lorsque plusieurs lectures doivent rester compatibles avec la vérité canonique, cette pluralité émerge de la juxtaposition des faits, de leurs circonstances et de leurs conséquences dans la fiction.",
+    "memoire": "Les décisions antérieures doivent laisser des conséquences : une protection accordée ou refusée, une confiance rompue, une vérité révélée, un lieu rendu accessible, une personne exposée ou un geste irréversible doit pouvoir peser sur la suite.",
+    "cloture": "La clôture doit raconter ce qui a été sauvé, perdu, assumé, révélé, protégé ou laissé irrésolu, ainsi que les conséquences personnelles des décisions prises.",
+    "arbitrages": "À mesure que le doute se resserre, les décisions importantes doivent opposer des biens ou responsabilités réellement défendables plutôt qu’une bonne conduite évidente à une mauvaise. La causalité du phénomène peut rendre certaines protections efficaces ou dangereuses, mais elle ne doit pas transformer rétrospectivement toute prudence relationnelle en stratégie parfaite. Les conséquences humaines d’un choix doivent garder leur autonomie par rapport à l’efficacité contre la menace."
+  },
+  "principes_de_construction": {
+    "cadre": "Choisir un cadre où des personnes ont déjà des liens, obligations ou raisons de rester impliquées lorsque les premiers signes apparaissent.",
+    "regime": "Appliquer la variante structurelle de vérité déjà figée dans la session avant de concevoir l’intrigue ; `variante_active` et son `contrat_positif` constituent la vérité canonique structurante de cette génération.",
+    "signes": "Introduire des signes concrets, sensibles et suffisamment riches pour susciter plusieurs lectures chez les joueurs. Leur forme, leur contexte et leurs conséquences doivent porter l’incertitude dans la fiction elle-même.",
+    "personnages": "Construire les personnages comme des personnes avant de distribuer leurs lectures des phénomènes ; leurs intérêts et relations doivent produire des raisons distinctes d’agir.",
+    "progression": "Faire apparaître en cours de jeu de nouvelles informations ou manifestations qui changent les décisions, les risques, les responsabilités, les relations ou les possibilités d’action, sans nombre minimal imposé et sans vider les fiches initiales. La seconde moitié doit encore contenir une progression effective de l’étrange. Lorsque la variante active est `ambigu_maintenu`, construire des faits très inquiétants ou apparemment impossibles dont l’ensemble reste compatible avec au moins deux causalités ultimes cohérentes.",
+    "bascule": "Prévoir au moins une décision importante qui doit être prise avant que le groupe dispose d’une certitude complète sur la nature de la menace.",
+    "cloture": "Faire dépendre la clôture de ce que les personnages ont protégé, exposé, révélé, détruit, accepté ou refusé, et non de la seule exécution correcte d’une procédure.",
+    "arbitrages": "Construire les décisions structurantes de sorte qu’aucune ligne morale unique ne domine tous les axes. Une conduite protectrice doit pouvoir comporter un renoncement réel, et une conduite plus risquée doit avoir une raison fictionnelle légitime ; éviter les options repoussoirs dont la seule fonction serait de faire gagner l’option prudente.",
+    "surfaces_joueur": "Écrire les surfaces joueur comme de la fiction vécue : faits, perceptions, paroles, documents, gestes et conséquences. Les analyses de causalité, la vérification du régime de vérité et la compatibilité entre lectures appartiennent aux couches auteur et de contrôle ; le texte joueur donne la matière à interpréter."
+  },
+  "anti_redite_directive": "Le profil doit varier librement les cadres, relations, formes de manifestation et types de conséquences. Il ne doit pas recycler mécaniquement les images, lieux, objets ou dispositifs d’anciens scénarios ou d’anciens exemples de profil. L’anti-redite doit venir de la diversité de la situation humaine et de la variante structurelle de vérité, non d’une nouvelle banque d’exemples.",
+  "doctrine_generation_concrete": {
+    "statut": "profil aligné sur la génération concrète, romanesque, humaniste et le contre-moteur",
+    "portee": "texte de profil uniquement ; aucune modification de moteur, de scénario, de vote, de jauge, de condition ou d'interface",
+    "regles": [
+      "Les personnages doivent être écrits comme des personnes complètes avec relations, responsabilités, intérêts, vulnérabilités et engagements propres ; ils ne doivent pas être réduits à une position de croyant, sceptique, victime, expert ou gardien de l’explication",
+      "Sur toutes les surfaces destinées aux joueurs, présenter affirmativement ce qui est perçu, entendu, découvert, lu, reconnu, accompli ou rendu possible. Une information, une preuve ou une révélation s’arrête au fait fictionnel qu’elle apporte et à ses conséquences concrètes ; les joueurs relient eux-mêmes les faits disponibles et tirent leurs propres conclusions. L’incertitude doit naître des faits, de leurs circonstances, de leur distribution et de leurs conséquences dans la fiction.",
+      "Les manifestations, objets, traces, documents et vérifications matérielles ne doivent pas constituer par défaut la matière principale du jeu ; lorsqu’un élément matériel est utilisé, son intérêt ludique doit venir de ce qu’il change dans une relation, une responsabilité, un risque, une protection, une décision ou une possibilité d’action",
+      "La progression des suspicions et informations doit être réelle mais ne doit pas être régie par un quota fixe ni transformer le scénario en collecte de preuves ; elle doit respecter la densité de jeu réglée par Intrigagen et rester liée à des transformations de situation",
+      "Une action ne doit pas convaincre, interroger, négocier, menacer, faire promettre, obtenir un aveu ou produire l’adhésion d’un autre personnage à la place des joueurs ; elle doit seulement rendre effectif ce que le personnage peut réellement provoquer dans la fiction",
+      "Les votes doivent décider d’une conduite collective ou d’une conséquence fictionnelle et ne doivent pas décider par eux-mêmes de la vérité métaphysique du scénario, de la sincérité d’un personnage ou de l’interprétation correcte d’un signe",
+      "Les moyens d’action doivent être compatibles avec le statut réel des personnages ; aucun bouton ne doit créer une autorité, une compétence, un accès, un objet ou un pouvoir absent de la vérité canonique",
+      "Les jauges et états internes doivent être traduits sur les surfaces joueur par des manifestations et conséquences fictionnelles compréhensibles sans vocabulaire de tableau de bord, y compris lorsque la manifestation décrite est surnaturelle ou inexplicable",
+      "Les faits concrets nécessaires à une causalité, une relation, un accès, une manifestation ou une conséquence doivent être créés dès la génération initiale plutôt qu’inventés en correction tardive",
+      "Les décisions structurantes doivent créer de véritables arbitrages entre des biens, protections, loyautés, responsabilités, libertés ou risques légitimes ; une même ligne de conduite ne doit pas être systématiquement la plus favorable sur les axes collectifs, personnels, mécaniques et sur la causalité réelle de la menace, et les options concurrentes ne doivent pas être de simples repoussoirs sans raison fictionnelle défendable",
+      "La progression de l’étrange doit rester active tout au long du scénario : après les premiers signes et les premiers arbitrages, de nouvelles manifestations, incompatibilités ou recontextualisations doivent encore modifier ce que les personnages croient possible et augmenter l’inquiétude ; en régime ambigu_maintenu, des faits peuvent devenir objectivement très troublants ou apparemment impossibles tout en conservant, dans la vérité canonique d’auteur, au moins deux causalités ultimes cohérentes avec l’ensemble ; la seconde moitié reste une progression vécue de l’étrange et des choix humains"
+    ]
+  },
+  "referentiel_resultats_personnels": "intrigarium.scores.v1"
+}

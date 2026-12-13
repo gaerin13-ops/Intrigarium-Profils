@@ -1,0 +1,228 @@
+{
+  "format": "intrigarium.projet_generation_initiale.v0.7",
+  "titre": "Profil — Traître caché sous objectif collectif",
+  "cadre": "Groupe réuni autour d’un objectif collectif réellement partagé et suffisamment important pour maintenir la coopération, alors qu’un personnage poursuit secrètement un objectif incompatible avec une part essentielle de cette réussite commune.",
+  "effectif_optimal": 8,
+  "effectif_min_tolere": 6,
+  "effectif_max_tolere": 10,
+  "joueurs_min": 6,
+  "joueurs_max": 10,
+  "tours": 8,
+  "duree": "2 heures",
+  "ton": "dramatique",
+  "ton_source": "dramatique",
+  "ton_autre": "",
+  "complexite": "moyenne",
+  "mode": "sans_mj",
+  "mode_generation_ia": "simple",
+  "mode_generation_ia_libelle": "Génération simple",
+  "modele_ia_destinataire": "IA avancée",
+  "visibilite_votes": {
+    "preference": "majoritairement privés",
+    "selon_necessites_narratives": true
+  },
+  "densite_traces_privees_observabilite": "standard",
+  "fiabilite_suspicions": "personnalisée",
+  "fiabilite_suspicions_precision": "Les suspicions doivent partir de faits, choix, contradictions, conséquences ou comportements réellement présents dans la fiction. Elles peuvent être sérieuses sans constituer une preuve de trahison : les personnages non traîtres doivent eux aussi pouvoir avoir des raisons compréhensibles de cacher, refuser, retarder ou protéger quelque chose. Une suspicion intéressante modifie ce que le groupe accepte de confier, protéger, partager ou risquer ; elle ne sert pas seulement à remplir un dossier d'accusation.",
+  "parametres_suspicion": {
+    "fiabilite_suspicions": "personnalisée",
+    "precision_personnalisee": "Les suspicions doivent partir de faits, choix, contradictions, conséquences ou comportements réellement présents dans la fiction. Elles peuvent être sérieuses sans constituer une preuve de trahison : les personnages non traîtres doivent eux aussi pouvoir avoir des raisons compréhensibles de cacher, refuser, retarder ou protéger quelque chose. Une suspicion intéressante modifie ce que le groupe accepte de confier, protéger, partager ou risquer ; elle ne sert pas seulement à remplir un dossier d'accusation."
+  },
+  "ambiance": "Profil dramaturgique : un groupe poursuit un objectif collectif fort et lisible. L’un des personnages est réellement traître sur une dimension essentielle de cette réussite, mais il reste une personne engagée dans le monde commun : il peut tenir à certains membres du groupe, vouloir sincèrement sauver une partie de l’objectif, protéger quelqu’un, respecter une promesse ou agir selon une loyauté qu’il juge supérieure.\n\nLa matière de jeu doit provenir prioritairement de décisions humaines, de relations, de responsabilités, de protections, d’engagements et de renoncements sous confiance imparfaite. Il faut notamment décider à qui confier une responsabilité, quel pouvoir partager ou retirer, quelle personne protéger, quelle information transmettre, quel engagement rendre public, quelle méthode abandonner et quel coût accepter pour éviter de livrer au traître un levier décisif. L’identification du traître peut aider, mais elle ne doit pas devenir l’unique activité ni l’unique condition de réussite.\n\nLa trahison doit produire une action réelle sur le monde : détourner une décision, préserver un accès dangereux, empêcher une protection, exposer une personne, retarder un engagement, faire choisir une méthode avantageuse pour son objectif secret, conserver une information au mauvais endroit ou orienter une ressource vers un résultat incompatible avec l’intérêt collectif. Elle ne doit pas se résumer à faire baisser discrètement une jauge.\n\nLa méfiance doit elle aussi avoir un prix humain et pratique. Retirer une responsabilité à quelqu’un, protéger un accès, imposer une cosignature, changer de méthode ou rendre une information publique peut contenir le traître, mais peut aussi blesser une relation, exposer un innocent, perdre une compétence, fermer une solution ou transférer le risque vers d’autres personnes.\n\nLes preuves, vérifications, traces et procédures peuvent soutenir ces décisions lorsqu’elles requalifient réellement la situation. Elles ne doivent jamais devenir la boucle dominante du jeu. Le scénario ne doit jamais être une succession d’audits menant mécaniquement à une accusation finale.\n\nAnti-redite obligatoire : si l’archive Intrigarium complète est fournie, analyser les scénarios présents dans Scenarios/Officiels, Scenarios/Personnels et Scenarios/Archives. Le nouveau scénario doit diverger substantiellement par son objectif commun, le motif et la forme de la trahison, les relations mises en danger, les leviers dont dispose le traître, les manières de contenir son projet et le prix humain de la méfiance.",
+  "personnages": "Prévoir par défaut un traître réel au sein d’un groupe dont la majorité souhaite sincèrement atteindre l’objectif collectif. Une variante à plusieurs traîtres reste possible si les réglages ou la demande de l’utilisateur l’exigent, mais leurs fonctions et loyautés doivent alors être distinctes.\n\nLe traître doit être construit comme un personnage avant d’être construit comme un mécanisme. Son objectif secret est réellement incompatible avec une part essentielle de la réussite commune, mais ses raisons doivent être compréhensibles dans la fiction : loyauté extérieure, personne à protéger, dette, conviction, promesse, intérêt, responsabilité passée, peur ou autre attachement concret. Compréhensible ne signifie ni innocent ni moralement excusé.\n\nLe traître peut sincèrement vouloir certaines réussites du groupe. Il doit pouvoir prendre des décisions utiles aux autres lorsqu’elles ne contredisent pas son objectif secret, afin que son comportement ne se résume pas à chercher chaque tour l’action la plus nuisible.\n\nLes personnages non traîtres doivent eux aussi avoir des intérêts, fautes, secrets, loyautés, peurs ou responsabilités qui peuvent raisonnablement susciter le doute. Ils ne sont pas de simples innocents transparents opposés à un coupable opaque. Chacun doit posséder une fonction utile au groupe, des relations et au moins un levier qui peut modifier une décision importante.\n\nLes rôles optionnels peuvent enrichir les soupçons, protections, relations ou voies de contre-jeu, mais aucun rôle optionnel ne doit porter seul une information, une action ou une chaîne indispensable à la réussite normale du groupe.",
+  "indispensables": "Respecter la doctrine Intrigarium : la discussion libre sert à questionner, convaincre, négocier, menacer, promettre, se justifier, accuser ou défendre quelqu’un ; le moteur rend effectifs uniquement les faits, engagements, transmissions, restrictions, protections, accès et conséquences objectivables.\n\nL’objectif collectif doit être concret, réellement partagé et suffisamment important pour que le traître lui-même ait souvent intérêt à préserver une partie du monde commun. Son objectif secret doit cependant rendre au moins une issue essentielle incompatible avec la réussite recherchée par le groupe.\n\nN’utiliser que les jauges et états nécessaires à cette histoire. Avancement collectif, sécurité d’une personne, disponibilité d’un accès, exposition, stabilité d’un accord ou capacité de repli sont des dimensions possibles, pas un paquet obligatoire. Éviter une jauge générale de cohésion ou de soupçon lorsqu’elle ne produit pas de conséquences distinctes et observables.\n\nLa trahison doit posséder des leviers fictionnels identifiables : accès, autorité, responsabilité, information, relation, ressource, droit, position dans une chaîne de décision, possibilité de retarder ou d’orienter une action. Les décisions du traître doivent être socialement défendables au moment où elles sont proposées, sans être artificiellement nommées comme sabotage sur les surfaces joueur.\n\nLe groupe doit disposer de plusieurs formes possibles de contre-jeu adaptées à la fiction. Il peut partager une responsabilité, retirer ou transférer un accès, protéger un tiers, changer de méthode, rendre un engagement public, confier une information à plusieurs personnes, imposer une validation croisée, abandonner une option trop exploitable ou présenter une preuve qui requalifie la confiance. Ces moyens peuvent fonctionner même si l’identité du traître reste incertaine.\n\nUne fenêtre d’accusation ou de surveillance ciblée peut exister si elle sert réellement cette histoire, mais elle n’est pas un passage obligé du profil. Lorsqu’elle existe, ses conséquences doivent être fermées, causales, limitées et prévues dans le JSON. Une accusation correcte ne doit pas supprimer globalement un personnage ; elle modifie des droits, accès, responsabilités ou possibilités précises. Une accusation erronée doit avoir un coût fictionnel compréhensible.\n\nLes votes structurants doivent trancher de vraies décisions collectives et avoir une descendance causale. Une action déjà disponible ne doit pas permettre d’exécuter avant le vote ce que celui-ci prétend décider. Les votes ne doivent pas servir seulement à mesurer la confiance ou à désigner périodiquement un suspect.\n\nLes informations nouvelles, preuves ou contradictions doivent requalifier des décisions, relations, responsabilités ou protections lorsqu’elles apparaissent. Ne pas retenir artificiellement une information nécessaire pour agir et ne pas imposer de quota numérique d’indices ou de révélations.\n\nLes événements doivent découler des décisions, engagements, conséquences ou actes de trahison déjà produits plutôt que constituer une simple succession d’incidents. Les fins doivent croiser la réussite collective, ce que le traître a réellement obtenu ou perdu, les personnes protégées ou exposées, les relations et responsabilités transformées, et le prix payé par le groupe pour se protéger.\n\nRobustesse d’effectif : toute chaîne indispensable doit rester accessible au noyau recommandé ou disposer d’une voie alternative fermée lorsque des rôles optionnels sont absents.\n\nDoctrine de génération concrète 0.981aq : les jauges, soupçons, pressions et qualités de réussite restent des repères internes. Sur les surfaces joueur, les conséquences doivent apparaître sous forme de personnes, droits, responsabilités, accès, engagements, retraits de soutien, protections, risques, objets ou changements de situation compréhensibles sans citer les jauges. Tout fait nécessaire à la causalité doit être créé dès la génération initiale dans la vérité canonique et les champs appropriés.",
+  "interactions": "Privilégier la discussion libre, les alliances provisoires, les confidences choisies, les demandes de garantie, les responsabilités partagées, les refus, les protections et les décisions dont plusieurs personnes peuvent légitimement contester le prix.\n\nLe traître cherche à orienter le groupe vers un résultat compatible avec son objectif secret en utilisant les mêmes outils sociaux que les autres joueurs : proposer une méthode, défendre une priorité, protéger quelqu’un, demander qu’un accès reste ouvert, retarder une décision, soutenir une personne ou garder une information dans un cercle limité. Le moteur ne décide jamais si son argument convainc.\n\nLes actions du moteur rendent effectif ce qu’un personnage peut réellement faire : remettre ou retenir un objet, transmettre une information déjà formulée, ouvrir ou fermer un accès, confier ou retirer une responsabilité, protéger une personne, cosigner un acte, renoncer à une option, déplacer une ressource, publier une pièce ou fixer une restriction. Elles ne doivent pas interroger, convaincre, négocier, menacer, obtenir un aveu, arracher une promesse ou déterminer ce qu’un autre personnage croit à la place des joueurs. Elles peuvent en revanche signer une interaction avec un personnage extérieur aux joueurs.\n\nLe contre-jeu doit porter prioritairement sur les leviers de la trahison plutôt que sur l’étiquette « traître ». Il doit être possible de réduire la capacité de nuisance par des décisions intelligentes sans exiger une certitude parfaite sur l’identité de l’adversaire. À l’inverse, identifier correctement le traître ne garantit pas la réussite si ses conséquences sont déjà devenues irréversibles.\n\nLes preuves et vérifications distinguent ce qui est matériellement établi de ce que les joueurs doivent encore interpréter. Elles sont utiles lorsqu’elles changent à qui l’on confie un droit, une information, une personne, une ressource ou une décision. Elles ne doivent pas former une chaîne d’enquête exhaustive.\n\nChaque vote doit être une décision de fiction compréhensible et causalement nécessaire à ce qu’il prétend décider : partager une autorité, fermer une voie, protéger un tiers, choisir une méthode, publier une information, retirer un accès ou assumer une restriction. Les votes ne répètent pas les mêmes questions au fil des tours. Ils visent à régler des questions parallèles, en veillant à ce que leur répétition et contenu ne brisent bien sûr pas la causalité. Un vote de surveillance ou d’accusation reste possible lorsqu’il correspond réellement à la situation, mais il ne constitue pas le modèle obligatoire du profil.\n\nIl doit y avoir au moins un vote sur au moins 80% des tours.",
+  "exclusions": "Ne pas créer de mécanique d’élimination directe d’un joueur ni de blocage total durable du personnage soupçonné.\nNe pas faire reposer la victoire sur un vote final qui désigne simplement le traître.\nNe pas construire le scénario comme une succession obligatoire soupçon → vérification → surveillance → accusation → neutralisation.\nNe pas faire du traître le seul personnage autorisé à cacher, mentir, protéger un intérêt secondaire ou produire des faits ambigus.\nNe pas rendre toutes les actions du traître mécaniquement nuisibles ni toutes celles des autres personnages mécaniquement bénéfiques.\nNe pas transformer la richesse du scénario en simulation d’audit, collecte exhaustive de preuves, succession de contrôles, inventaire d’objets ou optimisation de jauges.\nNe pas écrire d’action qui interroge, convainc, négocie, menace, fait promettre, obtient un aveu ou impose une croyance à la place des joueurs.\nNe pas faire de la transparence maximale une stratégie automatiquement supérieure : protéger, limiter ou différer une information peut être légitime selon la fiction.\nNe pas utiliser une jauge de cohésion, confiance ou soupçon comme résumé moral des relations si elle ne produit pas de conséquences distinctes et observables.\nNe pas permettre qu’un vote structurant soit causalement orphelin ou court-circuité par une action disponible avant lui.\nNe pas faire dépendre une chaîne indispensable d’un personnage optionnel absent du noyau recommandé.\nNe pas exposer aux joueurs les noms ou identifiants de jauges comme vocabulaire artificiel de confiance, sabotage ou cohésion.\nNe pas dépendre d’une interprétation subjective libre d’une réponse textuelle : si une saisie textuelle existe, sa validation doit rester objective et fermée.\nNe pas inventer de mécanique non supportée par Intrigarium et ne pas demander de modification d’interface pour faire fonctionner le profil.\nNe pas produire un simple rhabillage d’un scénario existant : changer l’époque, les noms ou les professions ne suffit pas.",
+  "mecaniques": {
+    "secrets": "imposer",
+    "jauges": "imposer",
+    "votes": "imposer",
+    "evenements_globaux": "imposer",
+    "evenements_etat": "imposer",
+    "conditions_fin": "imposer",
+    "saisie_texte": "autoriser",
+    "messages_declenches": "imposer",
+    "actions_debloquees": "imposer",
+    "votes_ponderes": "autoriser"
+  },
+  "profil_dramaturgique": {
+    "famille": "traître caché",
+    "variante": "objectif collectif sous loyauté réellement contradictoire",
+    "usage": "profil de génération Intrigagen, non jouable directement",
+    "principe": "Le groupe doit réussir quelque chose ensemble alors qu’un personnage travaille réellement contre une part essentielle de cette réussite. Le récit porte autant sur ce que le groupe accepte de confier, protéger ou sacrifier sous la méfiance que sur l’identité du traître.",
+    "difference_avec_secrets_sous_objectif_commun": "Dans Secrets sous objectif commun, les zones d’ombre compliquent la confiance mais aucun personnage n’a pour fonction structurelle de faire échouer une part essentielle de l’objectif partagé. Ici, un traître réel poursuit activement un résultat incompatible avec cette réussite.",
+    "difference_avec_enquete_asymetrique": "Comprendre les faits et identifier le traître peuvent être utiles, mais la réussite principale vient de la capacité du groupe à poursuivre l’objectif et à contenir les leviers de la trahison, pas d’un verdict correct à lui seul.",
+    "difference_avec_factions_divergentes": "Le groupe n’est pas structuré en camps concurrents assumés. La plupart des personnages poursuivent le même objectif public et la loyauté contradictoire du traître reste cachée.",
+    "compatibilite_sans_mj": "Compatible si les effets de la trahison et du contre-jeu sont pré-écrits sous forme d’actions, accès, états, votes, informations, protections et conséquences fermées. Le moteur constate les actes ; il ne détermine ni la culpabilité sociale ni la persuasion.",
+    "structure_recommandee": [
+      "Ouverture : objectif commun immédiatement lisible, responsabilités distribuées et raisons concrètes de coopérer.",
+      "Mise sous tension : une première décision crée ou révèle un levier que le traître peut exploiter sans rendre son identité évidente.",
+      "Développement : décisions utiles, actes de trahison, secrets secondaires et conséquences déplacent les responsabilités et la confiance.",
+      "Recomposition : le groupe doit protéger certains leviers, changer de méthode ou redistribuer des pouvoirs sans disposer nécessairement d’une certitude sur le traître.",
+      "Bascule : une décision ou une conséquence rend incompatible la préservation simultanée de plusieurs sécurités et oblige chacun à assumer le prix de la méfiance.",
+      "Clôture : l’issue croise réussite commune, effets réels de la trahison, protections ou dommages causés par le contre-jeu, relations et responsabilités transformées."
+    ],
+    "construction_du_traitre": {
+      "principe": "Le traître est une personne qui trahit réellement, pas une fonction abstraite de sabotage.",
+      "dimensions": [
+        "objectif secret incompatible avec une part essentielle de la réussite commune",
+        "raison humaine ou loyauté concrète qui explique cet objectif sans l’annuler",
+        "au moins une relation ou une responsabilité que le traître veut sincèrement préserver",
+        "leviers de trahison intégrés à sa fonction normale dans le groupe",
+        "possibilité d’actions authentiquement utiles au collectif sur les dimensions qu’il ne cherche pas à compromettre"
+      ],
+      "garde_fou": "La génération ne doit pas rendre le traître reconnaissable par un secret qualitativement plus sombre, une fonction systématiquement plus suspecte ou des actions dont les effets sont visiblement inférieurs à ceux des autres personnages."
+    },
+    "cout_de_la_mefiance": {
+      "principe": "Se protéger du traître doit modifier le monde commun et les relations plutôt que seulement faire monter ou descendre une jauge.",
+      "formes_possibles": [
+        "retirer ou partager une responsabilité importante",
+        "renoncer à une méthode efficace mais trop exploitable",
+        "exposer une information ou une personne pour sécuriser une décision",
+        "perdre une compétence, un soutien ou un accès en visant un innocent",
+        "transformer une relation par une accusation, une restriction ou une protection"
+      ]
+    },
+    "anti_redite": "Obligatoire : traiter les scénarios présents dans Scenarios/ comme corpus anti-redite lorsque l’archive Intrigarium est fournie. Diverger substantiellement sur le type d’objectif, la loyauté du traître, ses leviers, la structure des relations, les formes de contre-jeu et la logique de clôture, sans quota numérique de différences.",
+    "corpus_intrigarium": {
+      "dossier": "Scenarios/",
+      "regle": "Chaque scénario présent dans Scenarios/Officiels, Scenarios/Personnels ou Scenarios/Archives est un repère structurel à éviter, même s’il n’a pas encore été joué.",
+      "sous_dossiers": [
+        "Officiels",
+        "Personnels",
+        "Archives"
+      ]
+    }
+  },
+  "resume_profil": "Profil Traître caché sous objectif collectif, orientation romanesque et humaniste : le groupe poursuit sincèrement un objectif commun tandis qu’un personnage travaille réellement contre une part essentielle de cette réussite. Le traître reste une personne avec des relations, des attachements et parfois des buts sincèrement compatibles avec ceux des autres. Le jeu porte sur la distribution de la confiance, des responsabilités, des protections et des leviers autant que sur l’identité du traître. Le groupe doit pouvoir contenir la trahison sans transformer la partie en procédure d’accusation, et l’identification correcte ne remplace jamais la réussite de l’objectif collectif.",
+  "procedure_contre_jeu_traitre": {
+    "objectif": "Produire un contre-jeu compatible Sans MJ qui agit sur les leviers réels de la trahison et conserve des coûts humains, sans imposer une procédure unique d’identification ou de neutralisation.",
+    "principes": [
+      "Identifier d’abord ce que le traître peut réellement détourner, retarder, exposer, conserver ou empêcher grâce à sa fonction normale.",
+      "Donner au groupe plusieurs décisions capables de réduire ces leviers : partager une autorité, transférer un accès, protéger un tiers, changer de méthode, rendre un engagement effectif, diffuser une information à plusieurs détenteurs ou fermer une option trop exploitable.",
+      "Faire en sorte que ces protections aient aussi un prix : perte d’efficacité, exposition, responsabilité supplémentaire, relation blessée, compétence écartée ou autre conséquence de fiction.",
+      "Permettre qu’un groupe prudent contienne partiellement la trahison sans certitude sur l’identité du traître.",
+      "Permettre qu’une identification correcte arrive trop tard ou ne suffise pas si les conséquences déjà produites n’ont pas été réparées."
+    ],
+    "accusation_ou_surveillance_si_utile": [
+      "Une fenêtre ciblée peut être utilisée si elle correspond naturellement à la fiction et apporte une décision différente des autres contre-leviers.",
+      "Ses cibles et effets doivent être fermés et prévus dans le JSON ; aucune compréhension dynamique d’un nom ou d’une culpabilité n’est demandée au moteur.",
+      "Une bonne cible modifie seulement des accès, responsabilités ou actions précises pendant une fenêtre justifiée ; elle ne supprime pas le personnage.",
+      "Une mauvaise cible produit une conséquence fictionnelle identifiable pour l’innocent, le groupe ou l’objectif collectif.",
+      "Ce dispositif reste un outil possible parmi d’autres et ne constitue pas la structure obligatoire du profil."
+    ],
+    "preuves_et_soupcons": [
+      "Une preuve établit un fait ou une trace ; les joueurs décident ce qu’elle signifie pour leur confiance et leurs décisions.",
+      "Les indices doivent pouvoir concerner aussi des personnages non traîtres afin que l’incertitude provienne de responsabilités humaines réelles plutôt que de fausses pistes artificielles.",
+      "Une information nouvelle est utile lorsqu’elle change un choix, un droit, une protection, un accès ou une relation ; aucun quota d’indices n’est requis."
+    ],
+    "anti_patterns_a_eviter": [
+      "vote périodique de suspect sans conséquence autre que mesurer la méfiance",
+      "matrice d’accusations disponible à tous les tours",
+      "traître réduit à une suite d’actions secrètement négatives",
+      "groupe obligé d’accumuler un dossier complet avant de pouvoir se protéger",
+      "neutralisation totale qui transforme le joueur visé en spectateur",
+      "révélation finale du traître qui remplace les conséquences réellement jouées"
+    ]
+  },
+  "axes_de_variation_anti_redite": {
+    "objectif": "Réutiliser ce profil sans reproduire une même chasse au traître sous un autre décor.",
+    "principe": "Le profil fixe une famille dramaturgique, pas une trame. La divergence doit porter sur ce que le groupe cherche à accomplir, ce que le traître veut réellement infléchir, les relations qu’il met en danger, les leviers dont il dispose, les protections accessibles au groupe et le prix de la méfiance.",
+    "consigne_intrigagen": "Si une archive Intrigarium est fournie, inspecter Scenarios/Officiels, Scenarios/Personnels et Scenarios/Archives comme bibliothèque active. Toute référence utilisateur devient un contre-modèle prioritaire. Rechercher une divergence substantielle de l’expérience de jeu plutôt qu’un score de différence.",
+    "axes_de_variation": [
+      "nature de l’objectif collectif et raison pour laquelle le groupe doit continuer à coopérer",
+      "objectif incompatible du traître et personne, promesse, loyauté ou intérêt qui le motive",
+      "levier par lequel la trahison peut modifier réellement le monde",
+      "relations qui rendent la méfiance coûteuse",
+      "formes de contre-jeu disponibles sans certitude parfaite",
+      "type d’information ou de conséquence qui requalifie les soupçons",
+      "moment où les décisions antérieures deviennent difficiles à réparer",
+      "rapport final entre réussite commune, projet du traître et dommages causés par la méfiance"
+    ],
+    "a_eviter": [
+      "toujours utiliser un saboteur technique disposant d’un accès privilégié",
+      "toujours faire progresser le soupçon par accumulation linéaire de preuves",
+      "toujours placer une surveillance ou accusation médiane comme bascule obligatoire",
+      "toujours conclure par la révélation publique du traître",
+      "changer seulement l’époque, les noms ou les professions",
+      "faire du traître le seul personnage possédant un secret compromettant"
+    ],
+    "controle_final_attendu": "Avant de rendre le scénario, vérifier que l’on peut expliquer en quelques phrases l’objectif commun, ce que le traître cherche réellement à obtenir, pourquoi cette personne reste crédible dans le groupe, quels leviers peuvent être protégés ou redistribués et quel prix humain la méfiance fait payer, sans décrire le scénario comme une simple procédure d’enquête.",
+    "souplesse_effectif_et_nombre_de_traitres": "Le profil suit les réglages d’effectif. Par défaut, un traître suffit. Si plusieurs traîtres sont explicitement demandés ou nécessaires à l’effectif, différencier leurs objectifs, relations et leviers afin qu’ils ne forment pas une simple équipe de sabotage interchangeable."
+  },
+  "corpus_anti_redite": {
+    "dossier_canonique": "Scenarios/",
+    "principe": "Lorsqu'une generation est demandee avec une archive Intrigarium, les scenarios presents dans Scenarios/Officiels, Scenarios/Personnels et Scenarios/Archives constituent la bibliotheque active et le corpus anti-redite. Ils doivent etre inspectes avant de figer la structure du nouveau scenario.",
+    "portee": "Un scenario present dans Scenarios/, y compris dans Archives, est un repere structurel a eviter qu'il ait deja ete joue ou non. La question n'est pas seulement l'historique du groupe, mais l'existence d'un scenario deja disponible dans la bibliotheque.",
+    "consigne_generation": "Le nouveau scénario ne doit pas reproduire la structure dramaturgique des scénarios présents dans Scenarios/ avec un autre décor, une autre époque ou d'autres rôles.",
+    "divergences_attendues": [
+      "diverger sur les secrets, jauges, événements, votes et indices",
+      "diverger sur les moments de bascule, les formes de contre-jeu et les conditions de fin",
+      "éviter de reprendre la même combinaison de trahison, dommage, temporalité du soupçon et outil de surveillance ou d'accusation"
+    ],
+    "references_utilisateur": "Si l'utilisateur fournit en plus un scénario précis à éviter, un souvenir de scénario déjà joué ou une contrainte de non-ressemblance dans la remarque libre, cette référence doit être traitée comme contre-modèle prioritaire.",
+    "sous_dossiers": [
+      "Scenarios/Officiels",
+      "Scenarios/Personnels",
+      "Scenarios/Archives"
+    ]
+  },
+  "flux_information_chronologique": {
+    "regle": "Ne pas placer automatiquement toutes les informations sensibles dans les fiches initiales, mais ne pas retenir artificiellement ce qui est nécessaire pour agir. La progression vient de requalifications réelles des décisions et des relations.",
+    "repartition_recommandee": {
+      "initiale": "Chaque personnage reçoit assez de contexte, de relations, de responsabilités et de raisons de douter ou de faire confiance pour pouvoir agir dès l’ouverture.",
+      "en_cours_de_jeu": "Informations, conséquences, preuves ou changements de destinataire apparaissent lorsqu’ils modifient une décision, une protection, un accès, une responsabilité ou l’interprétation d’un comportement.",
+      "preuve_verrouillee": "Une preuve verrouillée est utile si son accès permet d’établir un fait nouveau ou de requalifier un choix ; elle ne doit pas dupliquer une suspicion déjà complète.",
+      "information_confirmee": "Lorsqu’une preuve devient publique, distinguer le fait établi de l’interprétation de culpabilité ou de loyauté qui reste aux joueurs."
+    },
+    "garde_fou": "La qualité de la progression ne se mesure pas au nombre d’indices acquis. Elle se mesure au fait que les joueurs doivent réellement reconsidérer ce qu’ils confient, protègent, partagent, retirent ou risquent."
+  },
+  "remarque_libre": "Créer un scénario Traître caché sous objectif collectif compatible Sans MJ. Il existe réellement un traître, mais le récit ne doit pas se réduire à sa découverte. Le groupe doit avoir besoin de continuer à agir ensemble tandis que les responsabilités, relations et protections rendent chaque mesure de méfiance coûteuse.\n\nLe traître doit posséder une raison humaine et des attachements réels sans cesser de poursuivre un objectif incompatible avec une part essentielle de la réussite commune. Les autres personnages doivent être imparfaits, utiles et capables eux aussi de produire des faits ambigus.\n\nOrientation romanesque et humaniste : les jauges, soupçons, états et rapports de force servent l’auteur et Intrigagen. Sur les surfaces joueur, ils doivent prendre la forme de personnes, gestes, responsabilités, engagements, protections, accès et conséquences. Les éléments techniques ou matériels ne sont retenus que lorsqu’ils rendent une décision humaine plus nette.\n\nDoctrine de génération concrète : si une clarification exige un nom, un lieu, un objet, un détenteur, une autorité, une relation ou une causalité, ce fait doit être créé dès la génération initiale dans la vérité canonique et les champs appropriés.\n\nVoici les 4 critères sur lesquels l'intérêt ludique du scénario sera particulièrement jugé:\n- la différenciation des choix des personnages (conséquences réellement différentes?)\n- la divergence des intérêts des personnages\n- l'influence mutuelle des personnages\n- la valeur décisionnelle des informations (les informations de tour peuvent entre autres y aider)",
+  "anti_redite": true,
+  "densite_jeu": {
+    "prereglage": "moyenne",
+    "base_prereglage": "moyenne",
+    "actions_candidates_personnage_tour": 7,
+    "suspicions_actives_personnage": 5,
+    "profondeur_chaine": 4,
+    "atomes_prerequis": 3
+  },
+  "doctrine_generation_concrete": {
+    "statut": "profil aligné sur la génération concrète, romanesque et humaniste",
+    "portee": "texte de profil uniquement ; aucune modification de moteur, de scénario, de vote, de jauge, de condition ou d’interface",
+    "regles": [
+      "traduire les jauges et états internes en manifestations fictionnelles compréhensibles pour les joueurs",
+      "faire provenir la matière principale des décisions humaines, relations, responsabilités, protections, engagements et renoncements",
+      "reléguer vérifications, recoupements, documents et procédures au rôle de soutiens lorsqu’ils ouvrent une vraie décision",
+      "ne jamais faire interroger, convaincre, négocier, menacer, confesser ou promettre un personnage par une action moteur à la place des joueurs",
+      "distinguer le fait ou l’objet de preuve de la conclusion de culpabilité ou de loyauté que les joueurs en tirent",
+      "créer dès la génération initiale les personnes, lieux, objets, droits, détenteurs, autorités et causalités nécessaires plutôt que les inventer en correction tardive",
+      "ne pas exposer les noms ou identifiants de jauges comme vocabulaire artificiel de confiance, sabotage, cohésion ou suspicion"
+    ]
+  },
+  "variante_structurelle_verite": {
+    "format": "intrigarium.variante_structurelle_verite.v1",
+    "axe": "Intérêts initiaux du traître",
+    "selection_auteur": {
+      "mode": "tirage_selon_profil",
+      "variante_forcee_id": ""
+    },
+    "possibilites": [
+      {
+        "id": "agent_infiltre",
+        "nom": "Agent infiltré",
+        "description": "Le  personnage du traître est un agent extérieur.",
+        "probabilite": 50.0,
+        "contrat_positif": "Le traître agit pour le compte d'un intérêt extérieur au groupe, avec une intention clairement destructrice et assumée. Sa présence même au sein du groupe fait partie d'un projet de contrecarrer les plans du groupe par sa position même. Il n'y voit aucun inconvénient, ni tension morale."
+      },
+      {
+        "id": "traitre_tourmente",
+        "nom": "Traître tourmenté",
+        "description": "Le personnage du traître est tiraillé par des intérêts contraires, la traîtrise est contingente.",
+        "probabilite": 50.0,
+        "contrat_positif": "Le traître est structurellement partie prenante du groupe, mais il est confronté à une telle pression venant d'un ou plusieurs axes étrangers au groupe qu'il se retrouve en situation antagoniste vis-à-vis des intérêts du groupe, au point de devoir agir à contre-courant du groupe, parfois malgré ses propres principes et ses propres valeurs."
+      }
+    ]
+  },
+  "referentiel_resultats_personnels": "intrigarium.scores.v1"
+}

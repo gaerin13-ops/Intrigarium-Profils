@@ -1,0 +1,288 @@
+{
+  "format": "intrigarium.projet_generation_initiale.v0.7",
+  "titre": "Profil — Opération sous tension",
+  "cadre": "Mission collective à haut risque menée par une petite équipe spécialisée : extraction, sauvetage, récupération, évacuation, fuite, franchissement, protection ou autre opération concrète. Un objectif commun clair, un plan initial crédible et des circonstances changeantes obligent l'équipe à adapter sa méthode.",
+  "effectif_optimal": 5,
+  "effectif_min_tolere": 4,
+  "effectif_max_tolere": 6,
+  "joueurs_min": 4,
+  "joueurs_max": 6,
+  "tours": 8,
+  "duree": "1 h 30 à 2 h",
+  "ton": "dramatique",
+  "ton_source": "dramatique",
+  "ton_autre": "",
+  "complexite": "simple",
+  "mode": "sans_mj",
+  "mode_generation_ia": "simple",
+  "mode_generation_ia_libelle": "Génération simple",
+  "modele_ia_destinataire": "IA avancée",
+  "visibilite_votes": {
+    "preference": "mixte",
+    "selon_necessites_narratives": true
+  },
+  "densite_traces_privees_observabilite": "renforcée",
+  "fiabilite_suspicions": "personnalisée",
+  "fiabilite_suspicions_precision": "Secrets, suspicions et preuves peuvent représenter des leviers opérationnels plutôt que des accusations : risque, dette, accès, contrainte, information, appui ou possibilité alternative. Une clarification générale suffit ; les titres décrivent leur fonction dans la fiction. Appliquer le flux d'information et la robustesse définis ci-dessous.",
+  "parametres_suspicion": {
+    "fiabilite_suspicions": "personnalisée",
+    "precision_personnalisee": "Secrets, suspicions et preuves peuvent représenter des leviers opérationnels plutôt que des accusations : risque, dette, accès, contrainte, information, appui ou possibilité alternative. Une clarification générale suffit ; les titres décrivent leur fonction dans la fiction. Appliquer le flux d'information et la robustesse définis ci-dessous."
+  },
+  "mecaniques": {
+    "secrets": "imposer",
+    "jauges": "imposer",
+    "votes": "imposer",
+    "evenements_globaux": "imposer",
+    "evenements_etat": "imposer",
+    "conditions_fin": "imposer",
+    "saisie_texte": "autoriser",
+    "messages_declenches": "imposer",
+    "actions_debloquees": "imposer",
+    "votes_ponderes": "autoriser"
+  },
+  "ambiance": "Dramatique et humaine. Les personnages vivent une mission dont la situation évolue par leurs actes. La tension vient des possibilités qui changent, des risques assumés et des décisions difficiles. Les compétences ouvrent des choix ; elles ne transforment pas les personnages en exécutants de procédures. Les vérifications et calculs restent secondaires.",
+  "personnages": "Une équipe réduite et interdépendante. Chaque personnage obligatoire possède une fonction opérationnelle, un pouvoir de décision et un intérêt propre. Sa responsabilité, son mandat, ses relations ou ses limites rendent certaines méthodes préférables à d'autres. Sa compétence doit ouvrir des possibilités et susciter des négociations.\n\nAux petits effectifs, réunir les fonctions compatibles. Aux effectifs supérieurs, ajouter des responsabilités, relations et possibilités distinctes, sans dépendance essentielle à un rôle absent.",
+  "indispensables": "PRIORITÉ : les personnages réalisent effectivement la mission au cours de la partie. Dès les premiers tours, leurs actes changent la situation opérationnelle. Des étapes concrètes sont franchies, manquées ou rendues inutiles selon les décisions prises. La préparation ne doit pas occuper toute la partie avant une résolution finale.\n\nLe plan initial est compréhensible et praticable, mais devient insuffisant. Les obstacles, conséquences des choix et informations nouvelles changent les possibilités d'action. Plusieurs méthodes restent défendables, avec des risques et coûts distincts. Deux stratégies doivent pouvoir produire des histoires opérationnelles différentes, même lorsque leur résultat final est identique. Éviter autant le parcours unique que l'arbre de tours complexe.\n\nLes intérêts personnels influencent la conduite de la mission sans s'y substituer. Les scores peuvent évoluer jusqu’à la clôture. Ils découlent des faits de jeu. Les bénéfices personnels se recherchent auprès des autres, selon la doctrine 05/06. La seule distribution finale de moyens ne doit pas résumer l'activité ludique.\n\nEn Sans MJ, actions, votes, informations, événements et fins sont pré-écrits et résolus objectivement. N'utiliser que les états nécessaires, aux conséquences distinctes et observables. Une décision structurante change la situation ou les possibilités ultérieures, sans action équivalente permettant de la court-circuiter.\n\nLa fin combine le résultat de la mission et ses coûts : protections, expositions, engagements et renoncements réellement produits. Aucune méthode ne maximise gratuitement tous les enjeux. Les chaînes indispensables restent accessibles au noyau recommandé, conformément aux règles de robustesse.",
+  "interactions": "La discussion libre permet de coordonner, convaincre, négocier, refuser, répartir les risques et choisir une méthode. Les actions rendent effectives des décisions dans la fiction. Elles ne parlent pas à la place des joueurs. Une interaction avec un personnage extérieur peut être matérialisée.\n\nLes informations privées et publiques doivent modifier les choix. Une preuve distingue son objet, ce qu'elle établit et ce qui reste à décider. Les vérifications, documents et gestes techniques restent secondaires.\n\nLes votes tranchent des décisions de fiction dont les conséquences sont réelles. Il doit y avoir au moins un vote sur au moins 80% des tours.",
+  "exclusions": "Pas d'enquête à coupable central, de traître caché, de factions fixes ni de conseil moral abstrait comme moteur principal.\nPas de simulation technique, checklist, gestion de jauges ou inventaire comme activité dominante.\nPas d'action qui convainc, interroge, négocie, menace ou obtient une promesse, un aveu ou l'adhésion d'un autre joueur à sa place.\nPas de personnage-outil, de rôle décoratif, de joueur éliminé ou durablement privé d'action.\nPas d'action miracle, de chaîne unique manifestement optimale, de vote court-circuitable ni de solution sans contrepartie.\nPas de vocabulaire de jauges exposé aux joueurs, ni de modification d'interface requise.\nPas de chaîne indispensable réservée à un optionnel absent du noyau recommandé.",
+  "remarque_libre": "L'intérêt ludique sera jugé selon quatre critères :\n- différenciation des choix des personnages et de leurs conséquences ;\n- divergence des intérêts personnels ;\n- influence mutuelle des personnages ;\n- valeur décisionnelle des informations, notamment celles reçues pendant les tours.\n\nAppliquer ces critères à l'opération effectivement vécue, et non seulement aux négociations ou au résultat final. Varier substantiellement la structure des missions entre générations, selon les axes anti-redite et les contraintes particulières du sujet.",
+  "profil_dramaturgique": {
+    "famille": "opération sous tension",
+    "variante": "mission collective à rôles spécialisés et plan qui se dégrade",
+    "usage": "profil de génération Intrigagen, non jouable directement",
+    "principe": "Une mission réalisée collectivement, dont la méthode évolue lorsque le plan initial ne suffit plus. Les intérêts humains influencent les actes opérationnels.",
+    "difference_avec_cellule_de_crise": "La cellule de crise contient une situation qui se dégrade. Ici, les personnages exécutent une mission concrète et font évoluer leur situation.",
+    "difference_avec_enquete_asymetrique": "Les informations servent à agir, non à identifier un coupable ou établir une vérité finale.",
+    "difference_avec_factions_divergentes": "Les intérêts divergent au sein d’une équipe poursuivant une mission commune, sans camps fixes.",
+    "compatibilite_sans_mj": "Les recompositions sont pré-écrites : états, prérequis, messages, actions débloquées, votes et événements. Aucun plan improvisé à interpréter par le moteur.",
+    "clarification_joueur_stable": "Les informations privées ne sont pas nécessairement des accusations. Elles peuvent représenter une contrainte, un appui, une obligation ou une possibilité utile à la mission.",
+    "structure_recommandee": [
+      "Ouverture : mission, plan initial, fonctions, dépendances et premier choix concret.",
+      "Mise en mouvement : des actes engagent réellement l’équipe ; la situation évolue.",
+      "Recomposition : un fait ou une conséquence change les possibilités. Plusieurs réponses restent défendables.",
+      "Bascule : les engagements et décisions rendent certaines conséquences irréversibles.",
+      "Clôture : résultat de la mission, coûts, protections, expositions, engagements et renoncements."
+    ],
+    "jauges_recommandees": {
+      "principe": "Ne retenir que les dimensions nécessaires, sans liste obligatoire.",
+      "exemples_non_obligatoires": [
+        {
+          "fonction": "Progression effective."
+        },
+        {
+          "fonction": "Exposition et réaction adverse."
+        },
+        {
+          "fonction": "Ressource consommable imposant un choix."
+        },
+        {
+          "fonction": "Sécurité d’une personne ou d’un bien."
+        },
+        {
+          "fonction": "Coût humain, social ou matériel pour des tiers."
+        }
+      ],
+      "garde_fou": "Pas de jauges redondantes ni de jauge psychologique remplaçant une relation jouée."
+    },
+    "cartes_leviers": {
+      "principe": "Une carte change une possibilité, un risque ou une responsabilité. Le titre annonce sa fonction.",
+      "types_recommandes": [
+        {
+          "type": "Pari risqué",
+          "fonction": "Possibilité forte avec un risque conditionnel.",
+          "exemple_titre": "Pari risqué — Une promesse incertaine"
+        },
+        {
+          "type": "Issue alternative",
+          "fonction": "Possibilité différente, avec contrepartie.",
+          "exemple_titre": "Issue alternative — Un autre accord"
+        },
+        {
+          "type": "Dette",
+          "fonction": "Aide associée à une obligation.",
+          "exemple_titre": "Dette — Une faveur ancienne"
+        },
+        {
+          "type": "Faille du plan",
+          "fonction": "Information qui remet le plan en question.",
+          "exemple_titre": "Faille du plan — Une assurance trompeuse"
+        },
+        {
+          "type": "Contrainte personnelle",
+          "fonction": "Priorité ou limite propre à un personnage.",
+          "exemple_titre": "Contrainte personnelle — Une responsabilité"
+        },
+        {
+          "type": "Preuve exploitable",
+          "fonction": "Fait établi qui change une possibilité, un risque ou une négociation.",
+          "exemple_titre": "Preuve exploitable — Un témoignage confirmé"
+        }
+      ],
+      "anti_repetition": "Une seule clarification générale des catégories suffit."
+    },
+    "roles_recommandes": [
+      "éclaireur ou guide",
+      "technicien ou spécialiste",
+      "négociateur ou représentant",
+      "protecteur ou soignant",
+      "logisticien, opérateur radio ou coordinateur",
+      "initié local ou ancien membre du lieu",
+      "personne à protéger, témoin ou porteur d’un objet essentiel"
+    ],
+    "progression_sans_embranchements_complexes": {
+      "principe": "Une progression modifiable par les décisions, sans arbre complexe ni parcours unique.",
+      "moyens": [
+        "occasions saisies ou perdues",
+        "actions ouvertes ou fermées par des faits",
+        "événements matérialisant une conséquence",
+        "votes conditionnant la méthode",
+        "alternatives aux coûts différents",
+        "fins fondées sur les faits produits"
+      ],
+      "garde_fou": "Pas de succession arbitraire d’incidents imposés."
+    },
+    "roles_optionnels_et_chaines_critiques": {
+      "principe": "Les optionnels enrichissent la mission.",
+      "application": "Appliquer les règles de robustesse des chaînes indispensables.",
+      "usage_des_optionnels": "Variantes, protections, coûts ou résultats différents."
+    }
+  },
+  "procedure_operation_sous_tension": {
+    "objectif": "Construire une mission vécue, fondée sur des actes concrets, l’adaptation et l’interdépendance.",
+    "etapes_de_generation": [
+      "Définir l’objectif et son importance immédiate.",
+      "Construire le plan initial et les étapes effectivement réalisables.",
+      "Distribuer fonctions, pouvoirs de décision et enjeux personnels.",
+      "Relier les états nécessaires à des conséquences concrètes.",
+      "Relier décisions et votes aux possibilités ultérieures.",
+      "Introduire les informations lorsqu’elles changent les choix.",
+      "Prévoir plusieurs méthodes défendables avec des contreparties distinctes.",
+      "Relier la clôture au résultat de la mission et aux conséquences humaines ou matérielles.",
+      "Vérifier les chaînes indispensables du noyau recommandé.",
+      "Réserver aux optionnels des enrichissements, sans chaîne critique exclusive."
+    ],
+    "controle_final_attendu": [
+      "Mission et enjeu immédiatement compréhensibles.",
+      "Actes opérationnels dominants ; progression effective avant la clôture.",
+      "Fonctions et intérêts distincts des personnages.",
+      "Choix et obstacles modifiant les possibilités ultérieures.",
+      "Informations nouvelles à valeur décisionnelle.",
+      "Votes nécessaires à leurs conséquences, non court-circuitables.",
+      "États distincts et conséquences observables.",
+      "Aucune méthode sans contrepartie.",
+      "Chaînes indispensables accessibles au noyau recommandé.",
+      "Clôture fondée sur les faits, même après un renoncement."
+    ]
+  },
+  "axes_de_variation_anti_redite": {
+    "objectif": "Renouveler les opérations sans imposer un décor ou un déroulement type.",
+    "principe": "Varier l’activité réelle et les enjeux, pas seulement le décor ou les noms.",
+    "consigne_intrigagen": "Appliquer le corpus anti-redite de Scenarios/ avant de fixer la structure.",
+    "axes_de_variation_obligatoires": [
+      "nature de l’objectif opérationnel",
+      "forme du plan initial",
+      "cause de sa dégradation",
+      "personnes ou biens à protéger",
+      "leviers, relations et ressources",
+      "coût de la réussite et logique de fin"
+    ],
+    "regle_de_divergence": "Diverger substantiellement du contre-modèle proche : mission, obstacle, arbitrages, leviers et logique de fin. Respecter les contraintes particulières du sujet.",
+    "a_eviter": [
+      "répéter les mêmes obstacles, accès, commanditaires ou chronologies",
+      "répéter les mêmes issues ou arbitrages",
+      "réduire les leviers à des accusations ou secrets honteux",
+      "changer seulement les noms, l’époque ou le décor"
+    ],
+    "controle_final_attendu": "Décrire l’opération, sa progression, les choix et leurs conséquences sans citer les jauges.",
+    "souplesse_effectif": "Respecter les effectifs structurés : quatre à six joueurs, optimal cinq. Fusionner les fonctions aux petits effectifs ; ajouter des possibilités distinctes aux plus grands."
+  },
+  "corpus_anti_redite": {
+    "dossier_canonique": "Scenarios/",
+    "principe": "Scenarios/ contient les contre-modèles actifs, même non joués.",
+    "portee": "Officiels, Personnels et Archives.",
+    "consigne_generation": "Ne pas reproduire une structure existante en changeant seulement son habillage.",
+    "divergences_attendues": [
+      "diverger sur l’objectif opérationnel, dans les limites du sujet imposé",
+      "diverger sur la ressource critique",
+      "diverger sur les leviers personnels",
+      "diverger sur la menace principale",
+      "diverger sur le coût final",
+      "diverger sur la fonction des votes"
+    ],
+    "references_utilisateur": "Un contre-modèle fourni par l’utilisateur est prioritaire.",
+    "sous_dossiers": [
+      "Scenarios/Officiels",
+      "Scenarios/Personnels",
+      "Scenarios/Archives"
+    ]
+  },
+  "flux_information_chronologique": {
+    "regle": "Distribuer les informations selon leur utilité décisionnelle et l’évolution réelle de la mission.",
+    "repartition_recommandee": {
+      "initiale": "Mission, fonction, premier dilemme et faits nécessaires pour agir.",
+      "en_cours_de_jeu": "Informations nouvelles qui changent les décisions ou les possibilités.",
+      "preuve_verrouillee": "Acquisition utile seulement si elle change une possibilité ou un risque.",
+      "information_confirmee": "Distinguer fait établi, possibilité ouverte et décision restante."
+    },
+    "garde_fou": "Pas de quota d’acquisitions ni de rétention artificielle d’information nécessaire."
+  },
+  "robustesse_chaines_indispensables": {
+    "objectif": "Préserver la jouabilité des chaînes indispensables malgré les absences.",
+    "noyau_recommande": {
+      "definition": "En Sans MJ, le noyau recommandé est l’ensemble des personnages obligatoires, complété par la composition optimale si elle est renseignée dans casting_options ou dans le profil de génération.",
+      "usage": "Toutes les chaînes indispensables lui restent accessibles."
+    },
+    "elements_a_controler": [
+      "secrets avec indispensable: true",
+      "preuves prévues qui changent une décision ou ouvrent une action critique",
+      "actions nécessaires à l’objectif principal, à l’extraction, à la fuite ou à la clôture",
+      "fenêtres d’opportunité qui conditionnent une trajectoire normale",
+      "messages ou grant_secret qui débloquent une information critique",
+      "événements, prérequis et fins qui supposent une information ou action portée par un rôle absent"
+    ],
+    "regles_generation": [
+      "Les optionnels enrichissent les possibilités et les résultats.",
+      "Un optionnel absent du noyau recommandé ne porte pas seul une chaîne indispensable.",
+      "Toute information indispensable dispose d’une voie d’accès par le noyau.",
+      "Toute action critique dispose d’une voie d’action par le noyau, éventuellement plus coûteuse.",
+      "Une fin temporelle de secours ne suffit pas à rendre une chaîne robuste."
+    ],
+    "corrections_attendues_si_alerte": [
+      "ajouter une voie alternative par un personnage obligatoire",
+      "déplacer une information critique vers un binôme obligatoire plus optionnel",
+      "ajouter une action équivalente mais plus coûteuse au noyau recommandé",
+      "modifier la composition optimale pour inclure explicitement le rôle qui porte la chaîne",
+      "retirer le statut indispensable si l’élément est en réalité un enrichissement ou une meilleure voie seulement"
+    ],
+    "signal_audit_attendu": "Alerte forte de jouabilité : chaîne indispensable dépendant d’un optionnel absent du noyau recommandé."
+  },
+  "casting_et_robustesse": {
+    "regle": "La composition optimale sert de référence pour la jouabilité.",
+    "composition_optimale": "Inclure les rôles nécessaires ou des voies alternatives.",
+    "roles_optionnels_prioritaires": "Inclure dans le noyau ou doubler tout levier indispensable.",
+    "test_attendu": "Vérifier les trajectoires avec les seuls obligatoires puis avec la composition optimale."
+  },
+  "doctrine_generation_concrete_0_981ai_bis": {
+    "statut": "profil aligne sur la generation concrete",
+    "portee": "texte de profil uniquement ; aucune modification de moteur, de scenario, de vote, de jauge, de condition ou d interface",
+    "regles": [
+      "traduire les jauges et axes internes en manifestations fictionnelles observables",
+      "formuler les actions comme effets objectifs d'une décision jouée, sans faire dialoguer ou convaincre les personnages à la place des joueurs",
+      "formuler les votes comme décisions de fiction causalement nécessaires à leurs conséquences",
+      "distinguer objet ou témoignage, conclusion permise et interprétation encore ouverte",
+      "créer les faits concrets nécessaires pendant la génération initiale plutôt qu'en correction tardive"
+    ]
+  },
+  "anti_redite": true,
+  "densite_jeu": {
+    "prereglage": "simple",
+    "base_prereglage": "simple",
+    "actions_candidates_personnage_tour": 4,
+    "suspicions_actives_personnage": 3,
+    "profondeur_chaine": 3,
+    "atomes_prerequis": 2
+  },
+  "referentiel_resultats_personnels": "intrigarium.scores.v1",
+  "densite_jeu_minimum_80": true,
+  "controle_cadence_votes": true
+}

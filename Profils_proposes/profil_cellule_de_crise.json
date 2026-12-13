@@ -1,0 +1,238 @@
+{
+  "format": "intrigarium.projet_generation_initiale.v0.7",
+  "titre": "Profil — Cellule de crise",
+  "cadre": "Groupe restreint réuni pour gérer une situation instable qui se dégrade sous ses yeux. Le groupe doit comprendre, contenir, arbitrer et assumer avant de tout savoir. Le conflit principal ne vient pas d’un coupable à démasquer ni de factions fixes, mais d’une crise qui change d’état selon les décisions prises, les ressources consommées, les informations révélées et les coûts différés. La crise est le moteur de l’action ; les personnages, leurs attachements, leurs responsabilités et ce qu’ils acceptent de perdre ou de préserver sont le sujet du récit.",
+  "effectif_optimal": 8,
+  "effectif_min_tolere": 5,
+  "effectif_max_tolere": 11,
+  "joueurs_min": 5,
+  "joueurs_max": 11,
+  "tours": 12,
+  "duree": "2 h à 3 h selon format ; 8 tours possible pour crise aiguë, 12 tours recommandé pour crise systémique",
+  "ton": "dramatique",
+  "ton_source": "dramatique",
+  "ton_autre": "",
+  "complexite": "simple",
+  "mode": "sans_mj",
+  "mode_generation_ia": "simple",
+  "mode_generation_ia_libelle": "Génération simple",
+  "modele_ia_destinataire": "IA avancée",
+  "visibilite_votes": {
+    "preference": "mixte",
+    "selon_necessites_narratives": true
+  },
+  "densite_traces_privees_observabilite": "renforcée",
+  "fiabilite_suspicions": "personnalisée",
+  "fiabilite_suspicions_precision": "Les suspicions ne doivent pas transformer le profil en enquête à coupable unique ou en traître caché. Elles doivent concerner des faits qui modifient réellement un choix, une responsabilité, un accès, un coût ou une relation. Elles peuvent révéler une erreur, une omission ou une dissimulation, mais celles-ci doivent rester humainement compréhensibles et ne pas désigner automatiquement un personnage comme adversaire. Une partie réelle de ces informations doit apparaître en cours de jeu.",
+  "parametres_suspicion": {
+    "fiabilite_suspicions": "personnalisée",
+    "precision_personnalisee": "Les suspicions ne doivent pas transformer le profil en enquête à coupable unique ou en traître caché. Elles doivent concerner des faits qui modifient réellement un choix, une responsabilité, un accès, un coût ou une relation. Elles peuvent révéler une erreur, une omission ou une dissimulation, mais celles-ci doivent rester humainement compréhensibles et ne pas désigner automatiquement un personnage comme adversaire. Une partie réelle de ces informations doit apparaître en cours de jeu."
+  },
+  "formats_recommandes": {
+    "court_8_tours": {
+      "usage": "Crise aiguë ou fortement resserrée. À privilégier quand quelques décisions sous délai suffisent à produire un arc complet.",
+      "architecture": [
+        "Tours 1-2 : alerte, premiers signaux, périmètre de crise.",
+        "Tours 3-4 : réponse initiale, première consommation de ressources, premiers risques visibles.",
+        "Tours 5-6 : aggravation, révélation d’une hypothèse fausse ou coût d’une décision antérieure.",
+        "Tours 7-8 : choix final, stabilisation partielle, récit assumé et conséquences personnelles."
+      ],
+      "garde_fou": "Ne pas multiplier les sous-crises. Le format court doit resserrer l’étau, pas raconter une chronique complète."
+    },
+    "long_12_tours": {
+      "usage": "Crise systémique ou évolutive. À privilégier quand les effets différés, la révision du diagnostic, les relations et la responsabilité finale doivent avoir le temps de se transformer.",
+      "architecture": [
+        "Tours 1-3 : comprendre ; signaux discordants, premiers choix de cadrage, information incomplète.",
+        "Tours 4-6 : contenir ; réponses concrètes, mobilisation de ressources, premiers coûts différés.",
+        "Tours 7-9 : encaisser la bascule ; la crise change de nature ou révèle que le problème initial était mal cadré.",
+        "Tours 10-12 : stabiliser et assumer ; choisir ce qui est sauvé, sacrifié, rendu public ou enterré."
+      ],
+      "garde_fou": "Le format long doit être structuré en phases. Ne pas ajouter quatre tours de complications gratuites."
+    }
+  },
+  "ambiance": "Profil dramaturgique : les personnages sont réunis parce qu’ils doivent agir, pas seulement débattre. La crise progresse par conséquences concrètes, décisions, retards, ressources consommées et effets différés. Une bonne décision immédiate peut créer une dette future ; une vérité dite trop tôt ou trop tard peut avoir un coût.\nLe scénario doit cependant rester centré sur des êtres humains plutôt que sur la seule gestion d’un système. Les fonctions, compétences et responsabilités rendent les personnages capables d’agir, mais ne doivent pas constituer leur identité principale. Les choix importants doivent engager, autant que possible, une relation, une promesse, une responsabilité, une fidélité, une faute compréhensible, un renoncement ou la protection de personnes concrètes.\nPrivilégier les conflits entre valeurs légitimes et les responsabilités sans méchant évident. Éviter qu’une solution apparaisse simplement comme la bonne procédure que les joueurs auraient dû découvrir.",
+  "personnages": "Prévoir un groupe de personnages fonctionnels et pleinement incarnés. Chacun doit disposer d’une raison crédible d’être présent dans la cellule, d’un levier concret sur la crise et d’au moins un enjeu humain qui ne se réduit pas à sa fonction. La fonction explique ce que le personnage peut faire ; son histoire, ses attachements, ses promesses, ses responsabilités ou ses erreurs expliquent pourquoi ses choix comptent.\nAucun personnage ne doit être seulement « l’expert », « le logisticien » ou « le responsable ». Un personnage optionnel retenu au casting est traité comme un personnage complet, avec de vrais leviers, informations, enjeux et barèmes de scores personnels.",
+  "indispensables": "Respecter la doctrine Intrigarium : actions et votes font évoluer des jauges ou états, puis événements et fins. Les événements d’état représentent des segments de jauges et ne doivent pas remplacer les décisions des joueurs.\nPrévoir uniquement les jauges nécessaires à la structure. Toute jauge abstraite doit produire des conséquences fictionnelles observables et compréhensibles sans que les joueurs aient besoin de raisonner en vocabulaire mécanique.\nPrévoir plusieurs votes d’arbitrage portant sur de véritables décisions de fiction. Le vote final doit contribuer à déterminer ce qui a été sauvé, ce qui a été sacrifié, ce qui a été rendu public ou gardé, et le prix humain de cette issue.\nLes votes ne répètent pas les mêmes questions au fil des tours. Ils visent à régler des questions parallèles, en veillant à ce que leur répétition et contenu ne brisent bien sûr pas la causalité.\n\nDoctrine de génération concrète : les jauges, coûts, pressions, rapports de force et qualités de réussite restent des repères internes de conception. Dans les textes destinés aux joueurs, ils doivent être traduits en personnes, objets, lieux, décisions, absences, documents, accès, ressources ou conséquences visibles. Si un fait concret est nécessaire à la causalité, il doit être créé dès la génération initiale dans la vérité canonique.",
+  "interactions": "Privilégier les actions concrètes, les arbitrages sous délai, le partage d’informations, les aveux utiles, les promesses coûteuses, les choix de communication, l’emploi de ressources limitées et la protection de personnes présentes ou absentes.\nUne action doit pouvoir être visualisée comme une scène courte : le personnage fait réellement quelque chose dans la fiction, et cette initiative a une conséquence préécrite. Les actions importantes ne doivent pas être de simples commandes techniques ; elles gagnent à engager quelqu’un, à exposer une responsabilité, à tenir ou rompre un engagement, ou à rendre un renoncement visible.  Elles peuvent signer une interaction avec un personnage extérieur aux joueurs.\nLes messages privés doivent donner des informations exploitables qui modifient un choix, un accès, un coût, une relation, une responsabilité ou l’interprétation d’un fait. Chaque vote doit être une décision de fiction compréhensible. Chaque preuve ou suspicion doit distinguer l’élément concret présenté et ce qu’il permet raisonnablement d’établir.\n\nIl doit y avoir au moins un vote sur au moins 80% des tours.",
+  "exclusions": "Ne pas produire une simple enquête à coupable unique.\nNe pas imposer un traître caché comme moteur central.\nNe pas produire une guerre de factions où chaque camp vote mécaniquement pour sa ligne.\nNe pas faire une suite d’incidents indépendants sans mémoire des choix précédents.\nNe pas faire empirer la crise automatiquement quoi que fassent les joueurs.\nNe pas transformer le scénario en simulation de procédure, en tableau d’optimisation de ressources ou en recherche d’une solution objectivement parfaite.\nNe pas réduire les personnages à leur fonction professionnelle ou institutionnelle.\nNe pas opposer systématiquement la personne compétente et rationnelle à la personne émotionnelle ou fautive : privilégier des choix défendables pour des raisons différentes.\nNe pas multiplier les traumatismes, fautes graves ou sacrifices uniquement pour produire artificiellement de l’émotion.\nNe pas écrire des actions abstraites sans geste fictionnel concret.\nSi la crise touche à un domaine réel sensible, rester dans une fiction dramaturgique et ne pas produire de protocole opérationnel réel.\nNe pas résoudre par une morale finale indépendante des décisions, votes, preuves, ressources et sacrifices réellement joués.",
+  "remarque_libre": "Créer un scénario de cellule de crise compatible Sans MJ. La crise doit se transformer, conserver la mémoire des choix et produire des coûts différés. Le scénario doit rester distinct de Conseil sous pression, de Factions divergentes, du Traître caché et de l’Enquête asymétrique.\n\nOrientation romanesque et humaniste : la crise est le moteur de l’action, mais les personnages sont le sujet du récit. La génération doit chercher des responsabilités compréhensibles, des attachements réels, des conflits entre valeurs légitimes et des décisions dont plusieurs issues restent humainement défendables. Les conséquences collectives doivent autant que possible prendre un visage humain, sans transformer chaque enjeu en mélodrame.\n\nDoctrine de génération concrète : le vocabulaire mécanique guide l’auteur et Intrigagen, mais ne doit pas devenir le vocabulaire principal des joueurs. Si une clarification exige un nom, un lieu, un objet, un détenteur ou une causalité, ce fait doit être créé dès la génération initiale dans la vérité canonique et dans les champs de jeu appropriés.\n\nVoici les 4 critères sur lesquels l'intérêt ludique du scénario sera particulièrement jugé:\n- la différenciation des choix des personnages (conséquences réellement différentes?)\n- la divergence des intérêts des personnages\n- l'influence mutuelle des personnages\n- la valeur décisionnelle des informations (les informations de tour peuvent entre autres y aider)",
+  "mecaniques": {
+    "secrets": "imposer",
+    "jauges": "imposer",
+    "votes": "imposer",
+    "evenements_globaux": "imposer",
+    "evenements_etat": "imposer",
+    "conditions_fin": "imposer",
+    "saisie_texte": "autoriser",
+    "messages_declenches": "imposer",
+    "actions_debloquees": "imposer",
+    "votes_ponderes": "autoriser"
+  },
+  "profil_dramaturgique": {
+    "famille": "cellule de crise",
+    "variante": "crise évolutive à coûts différés",
+    "usage": "profil de génération Intrigagen, non jouable directement",
+    "principe": "Un groupe opérationnel doit gérer une crise qui change d’état. Les décisions produisent des bénéfices immédiats, des pertes visibles et des dettes qui reviennent plus tard. Cette mécanique doit révéler ce que les personnages protègent, assument, refusent ou sacrifient. La fin évalue à la fois l’issue collective et le prix humain réellement payé.",
+    "difference_avec_conseil_sous_pression": "Le groupe ne se contente pas de choisir une orientation collective ; il agit sur un système instable par mesures concrètes, ressources et informations sous délai.",
+    "difference_avec_factions_divergentes": "Les personnages peuvent défendre des intérêts ou méthodes incompatibles, mais les factions ne sont pas le moteur principal. Le moteur principal est l’évolution de la crise et la capacité à la stabiliser.",
+    "difference_avec_secrets_sous_objectif_commun": "Les secrets ne doivent pas seulement gêner la confiance. Ils doivent modifier le diagnostic, le coût d’une mesure, l’accès à une ressource ou la responsabilité finale.",
+    "difference_avec_traitre_cache": "La crise ne dépend pas d’un saboteur central. Une faute ou une dissimulation peut exister, mais le scénario doit fonctionner sans neutralisation d’un traître.",
+    "difference_avec_enquete_asymetrique": "Comprendre aide à agir, mais la vérité n’est pas l’unique condition de victoire. Il faut décider avant de tout savoir.",
+    "compatibilite_sans_mj": "Compatible si les mesures, votes, seuils de jauge, messages, coûts différés, événements et fins sont pré-écrits sous forme fermée. Le moteur ne doit pas interpréter librement un plan improvisé.",
+    "anti_redite": "Obligatoire : traiter les scénarios présents dans Scenarios/ comme corpus anti-redite lorsque l’archive Intrigarium est fournie. Diverger sur la nature de la crise, le système menacé, les ressources, les seuils de bascule, le rapport au public, les formes de secrets et les fins.",
+    "anti_abstraction": "Obligatoire : transformer chaque enjeu mécanique en élément fictionnel concret et observable, sans imposer de catalogue préfabriqué. Le concret doit être inventé en fonction du cadre choisi et relié aux personnes qui auront à en supporter les conséquences.",
+    "axes_variation_prioritaires": [
+      "nature et origine de la crise",
+      "format et rythme de transformation",
+      "système ou communauté menacés",
+      "nature, détenteurs et rareté des ressources",
+      "erreur ou incertitude du diagnostic initial",
+      "forme et moment des coûts différés",
+      "relations humaines mises sous pression",
+      "responsabilités passées ou présentes",
+      "moment et nature de la bascule",
+      "ce que la clôture oblige à sauver, perdre, révéler ou assumer"
+    ],
+    "corpus_intrigarium": {
+      "dossier": "Scenarios/",
+      "regle": "Chaque scénario présent dans Scenarios/Officiels, Scenarios/Personnels ou Scenarios/Archives doit servir de corpus anti-redite lorsque l’archive est disponible."
+    }
+  },
+  "resume_profil": "Profil Cellule de crise, orientation romanesque et humaniste : un groupe restreint gère une situation instable sous incertitude. La crise évolue par décisions, ressources, informations, votes et coûts différés, mais elle sert surtout à révéler les personnes, leurs attachements, leurs responsabilités et les prix qu’elles acceptent de payer. Le scénario doit rester concret, compatible Sans MJ, distinct d’une enquête, d’un traître caché, d’une guerre de factions et d’une simulation de procédure.",
+  "procedure_cellule_de_crise": {
+    "objectif": "Produire un scénario où les joueurs doivent stabiliser une crise évolutive sans disposer immédiatement du bon diagnostic ni de ressources suffisantes, tandis que leurs décisions révèlent progressivement ce qu’ils sont prêts à protéger, perdre ou assumer.",
+    "architecture_recommandee": [
+      "Ouverture : présenter un incident concret, une urgence réelle et assez d’éléments personnels pour que chaque personnage ait immédiatement quelque chose à défendre ou à craindre de perdre.",
+      "Premier tiers : faire émerger plusieurs interprétations plausibles et forcer une première décision imparfaite dont le coût n’est pas encore entièrement visible.",
+      "Milieu : montrer les conséquences des choix initiaux ; une information nouvelle, une erreur ancienne ou un coût différé doit requalifier au moins une décision sans rendre les choix précédents absurdes.",
+      "Bascule : faire changer la crise de nature ou de portée tout en conservant la mémoire causale et humaine de ce qui a déjà été décidé.",
+      "Dernier tiers : obliger le groupe à arbitrer entre plusieurs biens légitimes, en faisant apparaître clairement qui ou quoi supportera le prix de chaque option.",
+      "Clôture : établir l’issue collective et les conséquences personnelles à partir de ce qui a été réellement sauvé, sacrifié, révélé, réparé, assumé ou abandonné."
+    ],
+    "variantes_autorisees": [
+      {
+        "nom": "Crise aiguë",
+        "description": "La situation se resserre rapidement autour de quelques décisions irréversibles ou difficilement réparables.",
+        "format_recommande": "8 tours",
+        "garde_fou": "Conserver un arc humain complet sans multiplier les sous-crises."
+      },
+      {
+        "nom": "Crise systémique",
+        "description": "La situation évolue par phases ; les effets différés et la révision du diagnostic ont le temps de transformer les relations et les responsabilités.",
+        "format_recommande": "12 tours",
+        "garde_fou": "Chaque phase doit modifier la situation ou le sens des décisions précédentes ; ne pas ajouter de complications gratuites."
+      }
+    ],
+    "regles_anti_abstraction": [
+      "Chaque action doit pouvoir être visualisée comme une scène courte.",
+      "Chaque vote doit porter sur une décision de fiction dont les personnes affectées ou les conséquences sont compréhensibles.",
+      "Chaque secret utile doit modifier un choix, un accès, une ressource, une relation, une responsabilité ou une fin.",
+      "Chaque jauge abstraite doit produire des manifestations fictionnelles observables.",
+      "Chaque fin doit répondre à l’issue collective et au prix humain réellement payé."
+    ]
+  },
+  "scenarios_tests_recommandes": {
+    "test_12_tours": {
+      "type": "crise systémique à inventer",
+      "objectif_du_test": "Vérifier que le format long produit des phases distinctes, une bascule médiane, des effets différés, une évolution des relations et une clôture robuste.",
+      "consigne_courte": "Inventer un cadre inédit et générer une cellule de crise en 12 tours selon ce profil, sans reprendre les exemples d’autres scénarios ou profils."
+    },
+    "test_8_tours": {
+      "type": "crise aiguë à inventer",
+      "objectif_du_test": "Vérifier que le format court reste nerveux, concret et humain, sans devenir une enquête pure, un traître caché ou une simulation de procédure.",
+      "consigne_courte": "Inventer un cadre inédit et générer une cellule de crise en 8 tours selon ce profil, avec peu de sous-crises et des décisions à conséquences humaines visibles."
+    }
+  },
+  "axes_de_variation_anti_redite": {
+    "crises": [
+      "origine et nature de la menace",
+      "échelle et vitesse de dégradation",
+      "degré d’incertitude sur ce qui se passe"
+    ],
+    "ressources_concretes": [
+      "nature et rareté de la ressource",
+      "personne ou institution qui la contrôle",
+      "coût humain, relationnel ou stratégique de son emploi"
+    ],
+    "votes": [
+      "objet concret de la décision",
+      "degré d’irréversibilité",
+      "personnes ou engagements affectés"
+    ],
+    "fins": [
+      "issue collective",
+      "prix humain",
+      "responsabilité assumée ou refusée",
+      "vérité devenue publique, partagée ou conservée"
+    ]
+  },
+  "corpus_anti_redite": {
+    "dossier": "Scenarios/",
+    "regle": "Lorsque l’archive Intrigarium est disponible, comparer la proposition aux scénarios déjà présents dans Scenarios/Officiels, Scenarios/Personnels et Scenarios/Archives. Éviter les reprises de structure, même sous un autre décor.",
+    "sous_dossiers": [
+      "Officiels",
+      "Personnels",
+      "Archives"
+    ]
+  },
+  "flux_information_chronologique": {
+    "regle": "Ne pas placer 100 % des suspicions/secrets dans les fiches initiales. Les personnages doivent commencer avec assez d'éléments pour agir, mais une partie réelle de l'information sensible doit être découverte pendant la partie.",
+    "repartition_recommandee": {
+      "initiale": "Suspicion, dette, relation, accroche ou fragment suffisant pour lancer le jeu dès le tour 1, sans livrer tout le dossier.",
+      "en_cours_de_jeu": "Plusieurs suspicions ou informations nouvelles octroyées par grant_secret non redondant, messages privés déclenchés, actions, événements, votes ou preuves verrouillées.",
+      "preuve_verrouillee": "Une preuve verrouillée n'est pas une suspicion nouvelle si tout le soupçon est déjà connu. Elle doit compléter la chronologie, pas la remplacer.",
+      "information_confirmee": "Quand une preuve est présentée, distinguer l'objet public montré et l'information retenue par le groupe."
+    },
+    "durcissement_v057bf": {
+      "objectif_general": "Prévoir au moins quelques suspicions ou informations sensibles absentes des fiches initiales quand la forme dramaturgique le permet.",
+      "repere_pratique": "Pour un scénario standard de 8 à 10 tours, viser au moins 2 à 3 acquisitions réelles d'information en cours de jeu.",
+      "grant_secret_non_redondant": "Un grant_secret ne compte comme progression que si au moins un destinataire ne figurait pas déjà dans connu_par du secret correspondant.",
+      "souplesse": "Ce repère n'est pas un quota aveugle : un profil peut justifier davantage d'informations initiales, mais il doit alors compenser par preuves, messages ou changements d'interprétation réellement progressifs."
+    },
+    "garde_fou": "Éviter à la fois la fiche saturée d'indices dès l'ouverture et la rétention arbitraire qui empêcherait de jouer. La chronologie doit créer une progression narrative, pas cacher le scénario."
+  },
+  "doctrine_generation_concrete_0_981ai_bis": {
+    "statut": "profil aligne sur la generation concrete",
+    "portee": "texte de profil uniquement ; aucune modification de moteur, de scenario, de vote, de jauge, de condition ou d interface",
+    "regles": [
+      "traduire les jauges et axes internes en manifestations fictionnelles visibles pour les joueurs",
+      "formuler actions et votes comme gestes ou decisions de fiction",
+      "distinguer objet de preuve, conclusion permise",
+      "creer les faits concrets necessaires pendant la generation initiale plutot qu en correction tardive"
+    ]
+  },
+  "anti_redite": false,
+  "densite_jeu": {
+    "prereglage": "simple",
+    "base_prereglage": "simple",
+    "actions_candidates_personnage_tour": 4,
+    "suspicions_actives_personnage": 3,
+    "profondeur_chaine": 3,
+    "atomes_prerequis": 2
+  },
+  "orientation_romanesque_humaniste": {
+    "statut": "prioritaire dans l’écriture et la conception dramaturgique, sans modifier les mécaniques fondamentales du profil",
+    "principe_central": "La crise est le moteur de l’action ; les personnages sont le sujet du récit.",
+    "regles": [
+      "La fonction d’un personnage détermine ses moyens d’action mais ne constitue pas son identité principale.",
+      "Chaque personnage doit avoir quelque chose de personnel, relationnel ou moral réellement engagé par la crise.",
+      "Privilégier les responsabilités sans méchant évident et les conflits entre valeurs légitimes.",
+      "Une erreur, une dissimulation ou une décision contestable doit pouvoir rester humainement compréhensible sans être excusée mécaniquement.",
+      "Les choix importants doivent éviter la solution optimale évidente : plusieurs options peuvent être raisonnables tout en faisant payer des prix différents.",
+      "Faire évoluer l’interprétation des personnages, leurs relations ou leur responsabilité au fil des conséquences et des informations nouvelles.",
+      "Les libellés des gains et pertes de points doivent rendre compréhensible ce que chacun a préservé, perdu, assumé, réparé, trahi ou laissé derrière lui, en lien avec ce qui a réellement été joué.",
+      "L’émotion doit naître des choix et de leurs conséquences plutôt que d’une accumulation de drames imposés."
+    ]
+  },
+  "doctrine_exemples": {
+    "principe": "Limiter volontairement les exemples de contenu afin de ne pas fournir à l’IA une banque d’idées à recycler.",
+    "regles": [
+      "Employer un exemple seulement lorsqu’il est nécessaire pour distinguer une catégorie de consigne ou éviter une abstraction.",
+      "Préférer les propriétés attendues d’un élément à une liste d’objets, de métiers, de lieux, de crises ou de scènes possibles.",
+      "Éviter les longues listes de verbes, ressources, professions, décors, fins ou situations.",
+      "Lorsqu’un exemple est conservé, le considérer comme illustratif et non comme une proposition préférentielle.",
+      "Les axes de variation doivent décrire des dimensions à inventer, non proposer un catalogue de contenus."
+    ]
+  },
+  "referentiel_resultats_personnels": "intrigarium.scores.v1"
+}

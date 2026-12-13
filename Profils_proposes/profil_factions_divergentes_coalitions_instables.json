@@ -1,0 +1,197 @@
+{
+  "format": "intrigarium.projet_generation_initiale.v0.7",
+  "titre": "Profil — Factions divergentes / coalitions instables",
+  "cadre": "Plusieurs factions doivent continuer à partager un même cadre alors que leurs intérêts, leurs devoirs ou leurs visions de l'avenir ne coïncident plus. Aucune ne peut simplement partir, éliminer les autres ou obtenir seule une issue satisfaisante. La coopération reste nécessaire, mais elle exige des concessions, des garanties, des renoncements et des coalitions qui peuvent changer lorsque les personnages découvrent ce que les autres cherchent réellement à protéger. Le scénario doit faire émerger une issue commune ou une rupture à partir de ces dépendances croisées, sans réduire les personnages à leur appartenance de faction.",
+  "effectif_optimal": 8,
+  "effectif_min_tolere": 6,
+  "effectif_max_tolere": 12,
+  "joueurs_min": 6,
+  "joueurs_max": 12,
+  "tours": 8,
+  "duree": "1 h 30 à 2 h 30",
+  "ton": "dramatique",
+  "ton_source": "dramatique",
+  "ton_autre": "",
+  "complexite": "riche",
+  "mode": "sans_mj",
+  "mode_generation_ia": "simple",
+  "mode_generation_ia_libelle": "Génération simple",
+  "modele_ia_destinataire": "IA avancée",
+  "visibilite_votes": {
+    "preference": "mixte",
+    "selon_necessites_narratives": true
+  },
+  "densite_traces_privees_observabilite": "renforcée",
+  "fiabilite_suspicions": "personnalisée",
+  "fiabilite_suspicions_precision": "Les suspicions et informations privées doivent porter sur des faits, des actes, des engagements, des omissions, des relations ou des responsabilités qui peuvent être établis dans la fiction. Elles ne doivent pas se réduire à une intention générale attribuée à une faction. Une information nouvelle doit pouvoir modifier une confiance, une coalition, une concession, une protection, une responsabilité ou la lecture d'un choix. Les personnages ne commencent pas avec toute la situation déjà comprise : une part réelle de l'information sensible doit apparaître en cours de jeu lorsque cela nourrit une décision ou requalifie une loyauté.",
+  "parametres_suspicion": {
+    "fiabilite_suspicions": "personnalisée",
+    "precision_personnalisee": "Les suspicions et informations privées doivent porter sur des faits, des actes, des engagements, des omissions, des relations ou des responsabilités qui peuvent être établis dans la fiction. Elles ne doivent pas se réduire à une intention générale attribuée à une faction. Une information nouvelle doit pouvoir modifier une confiance, une coalition, une concession, une protection, une responsabilité ou la lecture d'un choix. Les personnages ne commencent pas avec toute la situation déjà comprise : une part réelle de l'information sensible doit apparaître en cours de jeu lorsque cela nourrit une décision ou requalifie une loyauté."
+  },
+  "ambiance": "Orientation romanesque et humaniste. Les factions représentent des appartenances, des responsabilités et des intérêts collectifs réels, mais elles ne constituent jamais toute l'identité d'un personnage. Chaque camp doit avoir de bonnes raisons de défendre sa ligne et des personnes capables de la nuancer, de la contester ou d'en payer différemment le prix. Les coalitions deviennent intéressantes lorsqu'elles obligent des personnages à choisir entre fidélités compatibles en principe mais difficiles à tenir simultanément.\n\nLe monde commun doit paraître habité : les décisions peuvent affecter des proches, des collègues, des dépendants, des absents, des adversaires respectés ou des personnes dont aucune faction ne possède entièrement la voix. Les contraintes matérielles, techniques, juridiques ou institutionnelles sont admises lorsqu'elles rendent un choix humain plus aigu ; elles ne sont jamais la matière principale du jeu.\n\nLa tension doit venir de ce que chaque accord protège quelqu'un ou quelque chose tout en faisant payer ailleurs un coût de confiance, de responsabilité, de loyauté, d'exposition ou de renoncement. Le scénario ne doit pas chercher le romanesque par une accumulation de drames : il doit le faire naître des décisions et de leurs conséquences.",
+  "personnages": "Prévoir une majorité de personnages clairement rattachés à une faction, mais construire chacun comme une personne avant d'en faire un représentant. Chaque faction importante doit disposer d'au moins un personnage actif ; lorsque plusieurs personnages appartiennent au même camp, ils ne doivent pas défendre mécaniquement la même ligne ni supporter les mêmes coûts.\n\nRéserver un petit nombre de rôles pivots, partiellement alignés ou non alignés : 0 ou 1 pour 6 joueurs, 1 ou 2 pour 7 à 9 joueurs, 2 et rarement 3 pour 10 à 12 joueurs. Un rôle pivot ne doit jamais être neutre, spectateur ou arbitre : il possède ses propres engagements et un levier réel sur la situation.\n\nChaque personnage doit avoir au moins une raison personnelle ou relationnelle de ne pas voter automatiquement avec sa faction : dette, promesse, responsabilité, attachement, ancien désaccord, personne à protéger ou conséquence qu'il devra assumer. Ces loyautés croisées doivent rester lisibles et défendables. Les objectifs personnels doivent pouvoir déplacer une coalition sans rendre rationnel le sabotage pur du cadre commun.\n\nLes actions proposées à un personnage doivent rester compatibles avec son statut, ses accès, ses relations et ses responsabilités. Une appartenance de faction ne lui confère pas automatiquement une autorité sur les autres.",
+  "indispensables": "Respecter la doctrine Intrigarium : actions, votes, informations, événements et fins sont pré-écrits et résolus sans arbitrage subjectif. Les événements d'état représentent des segments d'état ou de jauge et ne doivent pas devenir un second système libre d'interprétation.\n\nPrévoir uniquement les jauges nécessaires à la situation. Elles doivent représenter des dimensions réellement collectives et produire des conséquences fictionnelles observables. Ne pas multiplier les jauges d'influence par faction si cela transforme la partie en tableau de scores politiques.\n\nPlusieurs décisions collectives intermédiaires doivent transformer réellement les possibilités ultérieures : une coalition ne doit pas apparaître seulement dans un vote final. Les accords, concessions et refus doivent créer ou fermer des possibilités, redistribuer des responsabilités ou modifier ce que certains personnages sont encore prêts à soutenir.\n\nLe vote final doit choisir ou entériner une ligne d'issue commune, pas simplement désigner la faction majoritaire. La résolution doit tenir compte de l'état du cadre commun, des coalitions effectivement construites, des engagements pris, des protections ou renoncements réellement créés et de leurs conséquences humaines.\n\nLe concret ne signifie pas accumuler des objets, stocks, registres, procédures ou opérations techniques. Une action est concrète lorsqu'elle peut être visualisée comme une courte scène et qu'elle change une relation, une responsabilité, une protection, une possibilité, un engagement ou une conséquence. Si un fait précis est nécessaire à la causalité, il doit être créé dès la génération initiale dans la vérité canonique et les champs appropriés.",
+  "interactions": "La négociation, la persuasion, la confrontation, la promesse et la construction verbale d'une coalition appartiennent aux joueurs. Les actions du moteur rendent effectif un geste, un engagement, une transmission, une protection, un retrait de soutien, une ouverture ou fermeture de possibilité, mais elles ne doivent pas décider ce qu'un autre personnage accepte, croit ou promet à la place de son joueur. Elles peuvent aussi signer une interaction avec un personnage extérieur aux joueurs.\n\nLes coalitions doivent naître de dépendances croisées et de concessions réelles. Une faction peut avoir besoin d'un personnage d'un autre camp parce que celui-ci détient une relation, une responsabilité, un accès, une confiance, une information ou la capacité d'assumer une conséquence ; ces leviers doivent rester subordonnés aux enjeux humains plutôt que former un inventaire de ressources.\n\nLes messages privés et informations nouvelles doivent être exploitables parce qu'ils changent ce qu'un personnage peut défendre, risquer, révéler, protéger ou négocier. Ils ne doivent pas seulement ajouter du contexte.\n\nChaque vote doit être une décision de fiction compréhensible dont les options engagent des conséquences différentes. Après une action ou un vote, la conséquence visible doit pouvoir être racontée sans citer les jauges, et une discussion, une responsabilité ou un choix humain significatif doit rester ouvert. Les votes ne répètent pas les mêmes questions au fil des tours. Ils visent à régler des questions parallèles, en veillant à ce que leur répétition et contenu ne brisent bien sûr pas la causalité.\n\nIl doit y avoir au moins un vote sur au moins 80% des tours.",
+  "exclusions": "Ne pas produire une simple guerre de deux camps où chacun vote mécaniquement pour sa faction.\nNe pas réduire les personnages à des porte-parole idéologiques ni faire de leur appartenance une personnalité complète.\nNe pas imposer un traître caché comme moteur central et ne pas transformer la partie en enquête à coupable unique.\nNe pas transformer la richesse du scénario en simulation de procédure, gestion de stocks, succession de contrôles, inventaire d'objets ou optimisation de ressources.\nNe pas confondre incarnation et matérialité : une relation, une promesse, une protection, une responsabilité ou un renoncement peuvent être aussi concrets en jeu qu'un objet.\nNe pas écrire d'action qui convainc, interroge, négocie, menace, fait promettre ou obtient l'adhésion d'un autre personnage à la place des joueurs.\nNe pas attribuer à un personnage une autorité, un accès ou une capacité absents de sa fiche et de la fiction établie.\nNe pas faire des rôles pivots des arbitres neutres ni des personnages supérieurs aux factions.\nNe pas prévoir d'élimination directe, de blocage durable d'un personnage ou de victoire purement numérique d'une faction.\nNe pas cacher une solution optimale que les joueurs auraient seulement dû découvrir. Plusieurs issues doivent rester défendables et faire payer des coûts différents.\nNe pas résoudre la partie par une morale finale indépendante des coalitions, engagements, relations, décisions et conséquences réellement joués.",
+  "remarque_libre": "Créer un scénario de Factions divergentes / coalitions instables compatible Sans MJ. Le moteur du récit est une coopération devenue politiquement et humainement difficile : plusieurs groupes ont besoin du même monde commun, mais ils ne veulent pas le sauver au même prix ni sous la même forme.\n\nLa variante prioritaire reste celle des loyautés croisées. Un personnage appartient à une faction, mais une relation, une dette, une promesse, une responsabilité ou une personne concrète peut l'obliger à négocier autrement que son camp. Cette seconde loyauté n'est pas un twist décoratif : elle doit pouvoir modifier une action, un vote, une concession ou le score d’un personnage.\n\nOrientation romanesque et humaniste : les jauges, rapports de force et états servent l'auteur et Intrigagen. Sur les surfaces joueur, ils doivent autant que possible prendre la forme de personnes, de gestes, de choix, d'engagements et de conséquences. Les éléments techniques ou matériels ne sont retenus que lorsqu'ils rendent une décision humaine plus nette. Si une clarification exige un nom, un lieu, un détenteur ou une causalité, ce fait doit être créé dès la génération initiale et non inventé en correction de surface.\n\nVoici les 4 critères sur lesquels l'intérêt ludique du scénario sera particulièrement jugé:\n- la différenciation des choix des personnages (conséquences réellement différentes?)\n- la divergence des intérêts des personnages\n- l'influence mutuelle des personnages\n- la valeur décisionnelle des informations (les informations de tour peuvent entre autres y aider)",
+  "mecaniques": {
+    "secrets": "imposer",
+    "jauges": "imposer",
+    "votes": "imposer",
+    "evenements_globaux": "imposer",
+    "evenements_etat": "imposer",
+    "conditions_fin": "imposer",
+    "saisie_texte": "autoriser",
+    "messages_declenches": "imposer",
+    "actions_debloquees": "imposer",
+    "votes_ponderes": "autoriser"
+  },
+  "profil_dramaturgique": {
+    "famille": "factions divergentes",
+    "variante": "coalitions instables et loyautés croisées",
+    "usage": "profil de génération Intrigagen, non jouable directement",
+    "principe": "Plusieurs factions doivent continuer à partager un même cadre alors qu'elles défendent des intérêts ou des responsabilités partiellement incompatibles. La partie fait évoluer leurs coalitions par des décisions, des engagements, des informations, des concessions et des conséquences humaines, jusqu'à une issue qui ne peut être réduite au score d'un camp.",
+    "variante_prioritaire": "Loyautés croisées : chaque personnage possède une appartenance principale, mais certains liens, promesses, responsabilités ou dettes traversent les frontières de faction. Ces loyautés doivent pouvoir déplacer une coalition sans rendre le personnage incohérent ni transformer sa faction en simple décor.",
+    "difference_avec_conseil_sous_pression": "Le groupe ne forme pas seulement une instance qui cherche une décision légitime pour tous. Les factions veulent aussi préserver leur propre avenir, leurs personnes ou leurs engagements, et la stabilité du cadre commun peut entrer en concurrence avec ces fidélités.",
+    "difference_avec_secrets_sous_objectif_commun": "Le but commun ne suffit pas à aligner les personnages : plusieurs formes de survie, de continuité ou de compromis restent politiquement et personnellement différentes selon les factions.",
+    "difference_avec_traitre_cache": "Le conflit est public et légitime dans son principe. Les secrets servent à requalifier des loyautés, des responsabilités ou le coût d'un accord, pas à identifier un saboteur caché.",
+    "difference_avec_enquete_asymetrique": "Des faits et révélations peuvent compter, mais leur fonction principale est de modifier les coalitions, les responsabilités et les concessions, non d'établir l'identité d'un coupable.",
+    "compatibilite_sans_mj": "Compatible si les informations, actions, votes, conséquences, changements d'état et fins nécessaires aux coalitions sont préparés sous forme fermée. Le moteur ne doit jamais décider librement qu'un discours a convaincu un autre personnage.",
+    "anti_redite": "Obligatoire : traiter les scénarios présents dans Scenarios/ comme corpus anti-redite lorsque l'archive Intrigarium est fournie. Diverger sur la nature des factions, leurs dépendances, les loyautés croisées, les formes de concession, la progression des coalitions et la logique des fins, pas seulement sur le décor.",
+    "anti_abstraction": "Obligatoire : chaque enjeu collectif doit produire des choix ou conséquences fictionnelles observables reliés à des personnes. Le concret ne doit pas être obtenu par accumulation d'accessoires procéduraux ou techniques.",
+    "axes_variation_prioritaires": [
+      "nature et histoire des factions",
+      "raison pour laquelle elles doivent continuer à partager le même cadre",
+      "personnes ou engagements que chaque faction cherche à préserver",
+      "loyautés croisées entre personnages",
+      "dépendances réciproques et leviers de négociation",
+      "formes et coûts des concessions",
+      "moments où les coalitions peuvent se recomposer",
+      "conséquences humaines et relationnelles des fins"
+    ],
+    "corpus_intrigarium": {
+      "dossier": "Scenarios/",
+      "regle": "Chaque scénario présent dans Scenarios/Officiels, Scenarios/Personnels ou Scenarios/Archives est un repère structurel à éviter, même s’il n’a pas encore été joué.",
+      "sous_dossiers": [
+        "Officiels",
+        "Personnels",
+        "Archives"
+      ]
+    }
+  },
+  "resume_profil": "Profil Factions divergentes / coalitions instables, orientation romanesque et humaniste : plusieurs groupes doivent continuer à partager un même cadre malgré des intérêts partiellement incompatibles. Les personnages ne sont pas de simples porte-parole ; leurs loyautés, relations, dettes, responsabilités et personnes à protéger traversent les frontières de camp. Les coalitions se construisent par des décisions fermées, des concessions et des engagements dont les conséquences restent humaines et observables, sans transformer le jeu en procédure, inventaire de ressources ou victoire numérique d'une faction.",
+  "procedure_factions_divergentes": {
+    "objectif": "Produire un scénario où plusieurs factions ont besoin les unes des autres sans pouvoir faire disparaître leurs divergences, et où les coalitions se construisent à partir de personnages, d'engagements et de coûts réellement joués.",
+    "architecture_recommandee": [
+      "Ouverture : établir le cadre commun, ce qui empêche les factions de simplement se séparer, les premières divergences légitimes et les personnes déjà affectées.",
+      "Premier mouvement : donner à chaque personnage des raisons personnelles d'agir, faire apparaître les premières dépendances croisées et permettre des engagements qui dépassent le vote de camp.",
+      "Développement : introduire des conséquences et informations qui rendent les lignes pures plus coûteuses, révèlent des loyautés croisées et donnent une valeur réelle aux concessions.",
+      "Bascule : faire en sorte qu'au moins une coalition plausible doive être renégociée, élargie, rompue ou payée plus cher à cause de ce qui s'est produit en jeu.",
+      "Dernier mouvement : obliger les factions à choisir ce qu'elles acceptent réellement de préserver, de céder, de garantir ou de laisser perdre pour rendre une issue commune possible.",
+      "Clôture : résoudre l'état du cadre commun puis raconter ce que les coalitions, ruptures, promesses et renoncements ont fait aux personnages et aux groupes qu'ils représentent."
+    ],
+    "construction_des_factions": "Créer des factions distinctes par leurs intérêts, leurs responsabilités ou leur vision de l'avenir, sans en faire des blocs homogènes. Chaque faction doit contenir ou rencontrer des raisons crédibles de compromis et de désaccord interne.",
+    "construction_des_loyautes": "Donner aux personnages des liens et obligations qui traversent les frontières de camp. Une loyauté croisée doit pouvoir modifier une décision ou un coût sans effacer l'appartenance principale.",
+    "construction_des_coalitions": "Une coalition doit reposer sur des concessions ou engagements objectivables et rester susceptible d'évoluer lorsque de nouvelles conséquences apparaissent. Elle ne doit pas être calculée automatiquement à partir des appartenances.",
+    "construction_des_actions": "Les actions doivent rendre effectifs des gestes, protections, engagements, transmissions, retraits de soutien ou ouvertures de possibilités que le personnage peut réellement provoquer. La discussion et l'accord d'autrui restent aux joueurs.",
+    "construction_des_votes": "Les votes structurants doivent décider d'une conduite de fiction et rendre visibles les responsabilités assumées. Ils servent à trancher une divergence que les actions et relations précédentes ont réellement transformée.",
+    "construction_des_fins": "Les fins croisent l'état du cadre commun, la forme des coalitions et les coûts réellement supportés. Elles racontent aussi ce que chaque personnage a préservé, trahi, réparé, assumé ou perdu.",
+    "garde_fous": [
+      "aucune faction ne doit disposer d'une ligne mécaniquement correcte ou victorieuse par défaut",
+      "un personnage ne doit pas être contraint de suivre son camp indépendamment de ses relations et informations",
+      "une concession doit protéger ou obtenir quelque chose tout en faisant payer un coût ailleurs",
+      "les objets et ressources ne doivent apparaître que lorsqu'ils servent un choix ou une conséquence",
+      "les rôles pivots doivent avoir leurs propres engagements et ne jamais devenir des arbitres neutres",
+      "les coalitions doivent rester compréhensibles sans être réduites à un tableau de scores"
+    ]
+  },
+  "axes_de_variation_anti_redite": {
+    "objectif": "Réutiliser la famille Factions divergentes sans reproduire la même politique sous un autre décor.",
+    "principe": "Le profil fixe une dynamique de dépendance et de coalition, pas une banque de crises, de ressources ou d'institutions. La génération doit varier les raisons de l'appartenance, les loyautés croisées, les coûts de coopération et la forme de la clôture.",
+    "axes_de_variation_obligatoires": [
+      "nature et histoire des factions",
+      "raison de leur interdépendance",
+      "personnes et engagements affectés par les choix",
+      "relations qui traversent les frontières de camp",
+      "forme des concessions et de leurs coûts",
+      "progression et recomposition des coalitions",
+      "rapport entre préservation du cadre commun et avenir de chaque faction",
+      "conséquences collectives et personnelles de la clôture"
+    ],
+    "regle_de_divergence": "Deux scénarios issus de ce profil doivent diverger nettement sur plusieurs de ces dimensions structurantes ; changer les noms, le décor ou la ressource visible ne suffit pas.",
+    "a_eviter": [
+      "reproduire automatiquement trois camps autour d'une ressource rare",
+      "faire des factions des idéologies interchangeables avec seulement un autre nom",
+      "réutiliser les mêmes loyautés croisées ou la même logique de concession",
+      "faire du vote final le seul moment où les coalitions comptent",
+      "changer le décor sans changer la dynamique humaine des alliances"
+    ]
+  },
+  "corpus_anti_redite": {
+    "dossier": "Scenarios/",
+    "regle": "Lorsque l’archive Intrigarium est disponible, comparer la proposition aux scénarios déjà présents dans Scenarios/Officiels, Scenarios/Personnels et Scenarios/Archives. Éviter les reprises de structure, même sous un autre décor.",
+    "sous_dossiers": [
+      "Officiels",
+      "Personnels",
+      "Archives"
+    ]
+  },
+  "flux_information_chronologique": {
+    "regle": "Ne pas saturer les fiches initiales de toutes les informations sensibles. Les personnages doivent commencer avec assez d'éléments pour agir et défendre une première position, tandis qu'une part réelle de l'information doit apparaître en cours de partie et requalifier des coalitions, des responsabilités ou des loyautés.",
+    "repartition_recommandee": {
+      "initiale": "Donner à chacun son appartenance, ses engagements essentiels, des relations et des prises suffisantes pour participer immédiatement sans livrer toutes les conséquences futures.",
+      "en_cours_de_jeu": "Faire émerger des informations, messages, conséquences ou révélations lorsqu'ils modifient ce qu'un personnage peut soutenir, demander, céder, protéger ou reprocher.",
+      "preuve_verrouillee": "Une preuve verrouillée doit apporter un fait ou une portée nouvelle utile à une coalition ou à une décision ; elle ne doit pas seulement confirmer ce que tous savaient déjà.",
+      "information_confirmee": "Lorsqu'une information devient publique, distinguer le fait établi de ce que les personnages choisissent d'en conclure pour leurs relations et leurs alliances."
+    },
+    "garde_fou": "Éviter à la fois les fiches saturées dès l'ouverture et la rétention arbitraire qui empêcherait de négocier. La chronologie doit faire évoluer les alliances et les responsabilités, pas simplement retarder l'information."
+  },
+  "anti_redite": false,
+  "densite_jeu": {
+    "prereglage": "riche",
+    "base_prereglage": "riche",
+    "actions_candidates_personnage_tour": 10,
+    "suspicions_actives_personnage": 7,
+    "profondeur_chaine": 5,
+    "atomes_prerequis": 4
+  },
+  "doctrine_generation_concrete": {
+    "statut": "profil aligné sur la génération concrète, romanesque et humaniste",
+    "portee": "texte de profil uniquement ; aucune modification de moteur, de scénario, de vote, de jauge, de condition ou d'interface",
+    "regles": [
+      "Les actions et votes doivent être formulés comme des gestes ou décisions qui engagent des personnes, des relations, des responsabilités ou des conséquences, plutôt que comme la simple exécution correcte d'une procédure",
+      "La richesse ludique des factions ne doit pas être fournie principalement par des procédures, contrôles, registres, inventaires, manipulations techniques, stocks ou démarches administratives",
+      "La matière de jeu doit provenir prioritairement des loyautés, relations, engagements, informations asymétriques, concessions, renoncements, risques, protections et conséquences humaines qui font évoluer les coalitions",
+      "Une action technique, matérielle ou institutionnelle ne doit être retenue comme action de jeu que si son intérêt ludique vient d'un choix ou d'une conséquence fictionnelle distincte de sa seule bonne exécution",
+      "Une action ne doit pas convaincre, interroger, négocier, menacer, faire promettre ou obtenir l'adhésion d'un autre personnage à la place des joueurs ; elle doit seulement rendre effectif ce que le personnage peut réellement provoquer",
+      "Les factions ne doivent pas déterminer automatiquement les votes ou les actions de leurs membres ; les personnages doivent conserver des loyautés, responsabilités et raisons personnelles capables de déplacer une coalition",
+      "Les jauges et états internes doivent être traduits, sur les surfaces joueur, par des manifestations et conséquences fictionnelles compréhensibles sans vocabulaire de tableau de bord",
+      "Les faits concrets nécessaires à une causalité, un accès, une relation ou une conséquence doivent être créés dès la génération initiale plutôt qu'inventés en correction tardive"
+    ]
+  },
+  "orientation_romanesque_humaniste": {
+    "statut": "prioritaire dans l'écriture et la conception dramaturgique, sans modifier les mécaniques fondamentales du profil",
+    "principe_central": "Les factions organisent les conflits ; les personnes, leurs loyautés et ce qu'elles acceptent de faire les rendent romanesques.",
+    "regles": [
+      "Chaque personnage doit exister au-delà de son camp et avoir quelque chose de personnel ou relationnel réellement engagé par les décisions.",
+      "Les factions doivent contenir des désaccords internes crédibles et ne pas être traitées comme des blocs moraux homogènes.",
+      "Les loyautés croisées doivent créer des dilemmes défendables plutôt que des trahisons automatiques.",
+      "Les coalitions doivent se construire par des engagements et des concessions qui ont un coût visible pour certaines personnes.",
+      "Les personnes absentes ou dépendantes peuvent donner un visage aux conséquences sans devenir des prétextes mélodramatiques.",
+      "Une erreur, une dissimulation ou un refus de compromis doit pouvoir rester humainement compréhensible sans être mécaniquement excusé.",
+      "Les libellés des gains et pertes de points doivent rendre compréhensible ce que chacun a préservé, cédé, assumé, réparé, trahi ou laissé derrière lui en lien avec les coalitions réellement jouées.",
+      "L'émotion doit naître des choix, des relations et des conséquences plutôt que d'une accumulation de crises ou de traumatismes."
+    ]
+  },
+  "doctrine_exemples": {
+    "principe": "Limiter volontairement les exemples de contenu afin de ne pas fournir à l'IA une banque de cadres, ressources, objets, factions ou scènes à recycler.",
+    "regles": [
+      "Employer un exemple seulement lorsqu'il est nécessaire pour distinguer une catégorie de consigne ou éviter une abstraction.",
+      "Préférer les propriétés attendues d'une faction, d'une loyauté, d'une concession ou d'une action à une liste d'objets ou de situations possibles.",
+      "Éviter les catalogues de cadres, ressources, institutions, votes, actions ou fins.",
+      "Lorsqu'un exemple est conservé, le considérer comme illustratif et non comme une proposition préférentielle.",
+      "Les axes de variation doivent décrire des dimensions à inventer, non proposer une banque de contenus."
+    ]
+  },
+  "referentiel_resultats_personnels": "intrigarium.scores.v1"
+}

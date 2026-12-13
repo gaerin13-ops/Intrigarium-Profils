@@ -1,0 +1,224 @@
+{
+  "format": "intrigarium.projet_generation_initiale.v0.7",
+  "titre": "Profil — Enquête asymétrique",
+  "cadre": "Enquête collective avec accès inégal aux informations : un ou deux investigateurs, des témoins utiles, des suspects crédibles, une vérité prouvable mais incomplète, et une conclusion finale à établir sans arbitrage subjectif.",
+  "effectif_optimal": 8,
+  "effectif_min_tolere": 6,
+  "effectif_max_tolere": 11,
+  "joueurs_min": 6,
+  "joueurs_max": 11,
+  "tours": 9,
+  "duree": "2 heures",
+  "ton": "policier",
+  "ton_source": "Autre…",
+  "ton_autre": "policier",
+  "complexite": "riche",
+  "mode": "sans_mj",
+  "mode_generation_ia": "simple",
+  "mode_generation_ia_libelle": "Génération simple",
+  "modele_ia_destinataire": "IA avancée",
+  "visibilite_votes": {
+    "preference": "majoritairement privés",
+    "selon_necessites_narratives": true
+  },
+  "densite_traces_privees_observabilite": "standard",
+  "fiabilite_suspicions": "personnalisée",
+  "fiabilite_suspicions_precision": "Les soupçons doivent être orientés par des preuves ou indices confirmables. Une suspicion sociale ne suffit jamais à établir une conclusion finale. Les suspicions ne doivent pas toutes être présentes d’emblée : prévoir une progression par informations acquises en jeu.",
+  "parametres_suspicion": {
+    "fiabilite_suspicions": "personnalisée",
+    "precision_personnalisee": "Les soupçons doivent être orientés par des preuves ou indices confirmables. Une suspicion sociale ne suffit jamais à établir une conclusion finale. Les suspicions ne doivent pas toutes être présentes d’emblée : prévoir une progression par informations acquises en jeu."
+  },
+  "ambiance": "Profil dramaturgique policier : une vérité importante doit être reconstruite dans un temps limité. Le groupe n'est pas symétrique : certains rôles ont autorité d'enquête, d'autres détiennent des fragments, d'autres sont suspects ou compromis, selon la variante retenue.\nLe cœur du jeu n'est pas de deviner librement un coupable, mais de transformer des informations partielles en preuves exploitables, puis en conclusion défendable.\n\nLe scénario ne doit pas devenir un simple interrogatoire du MJ ni un jeu où seul l'investigateur agit. Chaque personnage doit avoir un levier réel.\n\nAnti-redite obligatoire : ce profil ne doit pas produire automatiquement un meurtre en huis clos avec détective et vote final contre le coupable. À chaque génération, varier fortement la nature de l'affaire, la place de l'investigateur, le type de preuve, les formes de fausse piste, les coûts de procédure et la logique de fin, sans contredire la variante structurelle de vérité sélectionnée pour la session. Si une archive Intrigarium accompagne la génération, les scénarios présents dans Scenarios/Officiels, Scenarios/Personnels et Scenarios/Archives doivent servir de corpus anti-redite.",
+  "personnages": "Prévoir un ou deux rôles d'investigation, mais ne pas leur confier tout le jeu. L'investigateur peut ouvrir des procédures, recouper des preuves, rendre une conclusion possible ou porter un vote à voix unique sur une surveillance ponctuelle si le scénario le justifie. Les autres rôles doivent rester actifs, à titre d'exemples non restrictifs : témoins partiels, suspects crédibles, experts, responsables institutionnels, victimes indirectes, protecteurs d'une source, personnes compromises par une faute secondaire et bien d'autres possibilités.",
+  "indispensables": "Respecter la doctrine Intrigarium : actions et votes font évoluer des jauges ou états, puis événements et fins. L'enquête doit être objectivable sans MJ : preuves pré-écrites, secrets exploitables, révélations cadrées, votes fermés, fins automatiques robustes.\n\nPrévoir les jauges nécessaires à la structure et à la situation, dont au moins une jauge centrale permettant de suivre la progression de l'enquête, la solidité des preuves ou un enjeu structurel équivalent. Ne pas utiliser seulement une jauge de soupçon.\n\nPrévoir une distinction nette entre secret privé, indice, preuve exploitable, preuve publique et conclusion. Une action peut déverrouiller un secret ou une preuve ; une révélation peut rendre cette preuve publique ; un vote ou une fin peut ensuite tenir compte de cette preuve. Les preuves importantes doivent être concrètes et circonstanciées dans la fiction.\n\nLe vote final, s'il existe, doit utiliser des options fermées correspondant aux hypothèses crédibles réellement créées par le scénario. Il doit permettre une conclusion compatible avec la variante structurelle de vérité sélectionnée, y compris l'absence de responsabilité intentionnelle lorsque cette variante l'exige. Les fins doivent vérifier la décision finale et la qualité des preuves ou états pertinents, pas seulement le résultat brut du vote.\n\nDoctrine de génération concrète 0.981aq : les jauges, axes, coûts, pressions, rapports de force, progression, cohésion ou qualité de réussite restent des repères internes de conception. Dans les textes destinés aux joueurs, ces repères doivent être traduits par des manifestations fictionnelles observables et concrètes. Le contexte commun peut nommer quelques ancrages publics indispensables lorsqu’ils structurent la scène ; il ne doit pas les remplacer par des notions générales.",
+  "interactions": "Doctrine de génération concrète 0.981aq : privilégier discussion libre, entretien cadré, recoupement, priorisation des pistes et votes de procédure. Les actions d'enquête doivent créer des informations exploitables, pas résoudre automatiquement l'affaire. Elles peuvent signer une interaction avec un personnage extérieur aux joueurs. Les témoins doivent pouvoir parler, mais le scénario ne doit pas dépendre d'une improvisation libre pour révéler une preuve essentielle.\n\nUne mécanique de surveillance ponctuelle par l'investigateur est autorisée seulement si elle sert réellement le gameplay. Elle doit rester limitée dans le temps, viser des possibilités pré-codées et ne jamais neutraliser globalement un personnage. Une mauvaise cible doit pouvoir avoir un coût ou laisser passer une autre opportunité. Le joueur concerné reste actif dans la discussion et conserve des possibilités de jeu.\n\nLes votes pondérés peuvent être utilisés ponctuellement pour représenter une récusation, un conflit d'intérêts, un avis consultatif ou une autorité particulière. Lorsqu'une voix ne compte pas sur un scrutin précis, le joueur doit rester actif dans le reste de la partie et être informé de la situation de manière cohérente avec la fiction.\n\nIl doit y avoir au moins un vote sur au moins 80% des tours.",
+  "exclusions": "Ne pas faire reposer le scénario sur un interrogatoire libre arbitré par un MJ.\nNe pas utiliser une accusation textuelle libre qui oblige le moteur à interpréter dynamiquement un nom.\nNe pas créer une élimination de joueur, un blocage total de personnage ou une interdiction durable de participer. Ne pas transformer automatiquement un secret en culpabilité.\nNe pas faire de la conclusion finale une simple désignation sociale sans preuves.\nNe pas créer un scénario où seul l'investigateur joue et où les autres attendent d'être interrogés.\nNe pas réutiliser systématiquement la structure meurtre / détective / suspects / coupable. Le ton peut rester policier sans imposer cette combinaison.\n\nNe pas utiliser de formulations de preuve génériques lorsqu'un fait concret est nécessaire. Chaque preuve publique importante doit exister dans la fiction sous une forme précise. Éviter également les fins qui disent seulement que le groupe a choisi correctement : elles doivent dépendre des preuves, décisions et coûts réellement joués.",
+  "remarque_libre": "Créer un scénario d'enquête asymétrique de ton policier, compatible Sans MJ, avec vérité prouvable, rôles actifs et conclusion finale fermée. La mécanique de surveillance ponctuelle par l'investigateur est autorisée seulement si elle sert vraiment le gameplay et reste limitée à des possibilités sensibles pré-codées.\n\nDoctrine de génération concrète 0.981aq : le vocabulaire mécanique du profil guide l’auteur et Intrigagen, mais il ne doit pas devenir le vocabulaire principal des joueurs. Si une clarification exige un nom, un lieu, un objet, un détenteur ou une causalité, ce fait doit être créé dès la génération initiale dans la vérité canonique et dans les champs de jeu appropriés ; il ne doit pas être inventé plus tard par une correction de surface.\n\nVoici les 4 critères sur lesquels l'intérêt ludique du scénario sera particulièrement jugé:\n- la différenciation des choix des personnages (conséquences réellement différentes?)\n- la divergence des intérêts des personnages\n- l'influence mutuelle des personnages\n- la valeur décisionnelle des informations (les informations de tour peuvent entre autres y aider)",
+  "mecaniques": {
+    "secrets": "imposer",
+    "jauges": "imposer",
+    "votes": "imposer",
+    "evenements_globaux": "imposer",
+    "evenements_etat": "imposer",
+    "conditions_fin": "imposer",
+    "saisie_texte": "autoriser",
+    "messages_declenches": "imposer",
+    "actions_debloquees": "imposer",
+    "votes_ponderes": "autoriser"
+  },
+  "profil_dramaturgique": {
+    "famille": "enquête asymétrique",
+    "variante": "investigation asymétrique à vérité structurelle variable",
+    "usage": "profil de génération Intrigagen, non jouable directement",
+    "principe": "Un groupe reconstruit une vérité incomplète par preuves, recoupements, décisions de procédure et conclusion fermée.",
+    "difference_avec_traitre_cache": "Le profil n'impose pas de traître caché. Une opposition directe d'un joueur à l'établissement de la vérité n'existe que si la variante structurelle sélectionnée le prévoit.",
+    "compatibilite_sans_mj": "Compatible si toutes les preuves et conclusions essentielles sont pré-écrites, objectivées et reliées à des jauges, votes ou états.",
+    "anti_redite": "Obligatoire : traiter les scénarios présents dans Scenarios/ comme corpus anti-redite lorsque l'archive Intrigarium est fournie. Diverger sur la nature de l'affaire, la place de l'investigateur, le modèle de preuve, les fausses pistes, les coûts et les formes de conclusion, sans contredire la variante structurelle de vérité sélectionnée.",
+    "axes_variation_prioritaires": [
+      "nature de l'affaire",
+      "forme des preuves",
+      "position de l'investigateur",
+      "fausse piste dominante",
+      "coût de la procédure",
+      "logique des fins"
+    ],
+    "corpus_intrigarium": {
+      "dossier": "Scenarios/",
+      "regle": "Chaque scénario présent dans Scenarios/Officiels, Scenarios/Personnels ou Scenarios/Archives est un repère structurel à éviter, même s'il n'a pas encore été joué.",
+      "sous_dossiers": [
+        "Officiels",
+        "Personnels",
+        "Archives"
+      ]
+    }
+  },
+  "resume_profil": "Profil d'enquête asymétrique de ton policier : le groupe doit établir une vérité prouvable malgré des informations inégales. Le scénario doit fonctionner sans MJ par preuves pré-écrites, actions de recoupement, votes fermés, jauges de progression ou de procédure et fins automatiques. L'investigateur peut être plus outillé, mais ne doit pas devenir le seul joueur actif. La conclusion finale doit dépendre de preuves et d'états objectifs, pas d'une accusation libre. Les votes pondérés et les voix consultatives restent des outils ponctuels. La surveillance d'un personnage par l'enquêteur n'est qu'une option rare, limitée et pré-codée.",
+  "procedure_enquete_asymetrique": {
+    "objectif": "Produire une enquête compatible avec le moteur Intrigarium, sans dépendre d'une interprétation libre de l'IA ou du MJ.",
+    "architecture_recommandee": [
+      "Ouverture : poser l'affaire, les rôles et les premières raisons d'agir.",
+      "Développement : permettre collecte, recoupements, contradictions et premières preuves exploitables.",
+      "Approche de la conclusion : faire peser les choix de procédure, les coûts et les risques d'erreur.",
+      "Conclusion : permettre une décision fermée ou une non-conclusion défendable, puis des fins liées aux preuves et aux états."
+    ],
+    "types_de_roles": [
+      "Exemples non obligatoires : investigateur ou autorité de procédure ; témoin partiel ; suspect crédible ; expert ; protecteur d'une source ; personne compromise par une faute secondaire ; personnage exposé par une fausse piste."
+    ],
+    "types_de_preuves": [
+      "Exemples non obligatoires : document, horaire, objet, témoignage recoupé, trace matérielle ou donnée technique ; chaque preuve retenue doit être concrète et adaptée à la fiction."
+    ],
+    "vote_final_recommande": {
+      "forme": "vote ou décision à options fermées si une conclusion collective est utilisée",
+      "regle": "Les options doivent correspondre aux hypothèses réellement construites dans le scénario et rester compatibles avec la variante structurelle de vérité sélectionnée. Les fins doivent tester la décision avec les preuves et états pertinents, pas seulement le résultat brut du vote."
+    },
+    "mecanique_surveillance_facultative": {
+      "statut": "optionnelle, non systématique",
+      "principe": "Une surveillance ponctuelle peut être créée seulement si elle sert réellement le scénario. Elle doit être limitée, pré-codée, conserver des possibilités de jeu à la cible et comporter un coût ou un risque pertinent."
+    },
+    "voix_consultative_votes_ponderes": {
+      "usage": "Outil ponctuel pour représenter une récusation, un conflit d'intérêts, un avis consultatif ou une autorité particulière.",
+      "limite": "Une éventuelle neutralité de voix ne concerne que le scrutin prévu ; le joueur reste actif dans la partie."
+    }
+  },
+  "axes_de_variation_anti_redite": {
+    "objectif": "Réutiliser ce profil sans produire toujours le même récit d'enquête.",
+    "principe": "Le profil fixe une famille dramaturgique et la variante structurelle sélectionnée fixe la nature de la vérité. La génération doit varier l'affaire, les preuves, l'asymétrie, les fausses pistes, les coûts et la forme de conclusion sans contredire cette variante.",
+    "consigne_intrigagen": "Si une archive Intrigarium est fournie, inspecter Scenarios/ comme corpus anti-redite avant de figer la structure. Les scénarios existants doivent servir de contre-modèles, même s'ils n'ont pas encore été joués.",
+    "axes_de_variation_obligatoires": [
+      "Nature de l'affaire : varier fortement le type de méfait, d'incident ou de situation à élucider.",
+      "Place de l'investigateur : varier son autorité, ses moyens et sa relation au groupe.",
+      "Forme des preuves : varier les moyens concrets par lesquels la vérité peut être établie.",
+      "Fausse piste dominante : varier ce qui rend l'interprétation difficile sans rendre la vérité arbitraire.",
+      "Coût de la procédure : varier ce que l'enquête peut exposer, fragiliser, retarder ou compromettre.",
+      "Mode de conclusion : varier la manière dont la vérité devient défendable, tout en respectant la variante sélectionnée."
+    ],
+    "regle_de_divergence": "Deux scénarios issus de ce profil ne doivent pas reprendre la même combinaison sur plus de trois axes majeurs. En cas de ressemblance avec un scénario de Scenarios/, varier prioritairement la nature de l'affaire, la place de l'investigateur, la forme des preuves et la logique de fin. La variante structurelle de vérité sélectionnée reste un invariant.",
+    "a_eviter": [
+      "toujours commencer par une mort mystérieuse",
+      "toujours donner à l'investigateur le rôle central absolu",
+      "toujours utiliser les mêmes jauges de soupçon",
+      "toujours faire de la surveillance de l'enquêteur la mécanique principale",
+      "changer seulement le décor ou les noms",
+      "contredire ou remplacer la variante structurelle de vérité sélectionnée"
+    ]
+  },
+  "corpus_anti_redite": {
+    "dossier_canonique": "Scenarios/",
+    "principe": "Lorsqu'une génération est demandée avec une archive Intrigarium, les scénarios présents dans Scenarios/Officiels, Scenarios/Personnels et Scenarios/Archives constituent la bibliothèque active et le corpus anti-redite.",
+    "portee": "Un scénario présent dans Scenarios/, y compris Archives, est un repère structurel à éviter qu'il ait déjà été joué ou non.",
+    "consigne_generation": "Le nouveau scénario ne doit pas reproduire la structure dramaturgique des scénarios présents avec un autre décor, une autre époque ou d'autres rôles. La divergence doit rester compatible avec la variante structurelle de vérité sélectionnée pour la session.",
+    "divergences_attendues": [
+      "diverger sur les jauges et les preuves",
+      "diverger sur les rôles actifs et l'asymétrie d'information",
+      "diverger sur les votes de procédure et la conclusion",
+      "diverger sur les fausses pistes et les coûts de l'enquête"
+    ],
+    "references_utilisateur": "Si l'utilisateur fournit un scénario précis à éviter ou un souvenir de partie, cette référence devient le contre-modèle prioritaire.",
+    "sous_dossiers": [
+      "Scenarios/Officiels",
+      "Scenarios/Personnels",
+      "Scenarios/Archives"
+    ]
+  },
+  "flux_information_chronologique": {
+    "regle": "Ne pas placer 100 % des suspicions/secrets dans les fiches initiales. Les personnages doivent commencer avec assez d'éléments pour agir, mais une partie réelle de l'information sensible doit être découverte pendant la partie.",
+    "repartition_recommandee": {
+      "initiale": "Suspicion, dette, relation, accroche ou fragment suffisant pour lancer le jeu dès le tour 1, sans livrer tout le dossier.",
+      "en_cours_de_jeu": "Plusieurs suspicions ou informations nouvelles octroyées par grant_secret non redondant, messages privés déclenchés, actions, événements, votes ou preuves verrouillées.",
+      "preuve_verrouillee": "Une preuve verrouillée n'est pas une suspicion nouvelle si tout le soupçon est déjà connu. Elle doit compléter la chronologie, pas la remplacer.",
+      "information_confirmee": "Quand une preuve est présentée, distinguer l'objet public montré et l'information retenue par le groupe."
+    },
+    "durcissement_v057bf": {
+      "objectif_general": "Prévoir au moins quelques suspicions ou informations sensibles absentes des fiches initiales quand la forme dramaturgique le permet.",
+      "repere_pratique": "Pour un scénario standard de 8 à 10 tours, viser au moins 2 à 3 acquisitions réelles d'information en cours de jeu.",
+      "grant_secret_non_redondant": "Un grant_secret ne compte comme progression que si au moins un destinataire ne figurait pas déjà dans connu_par du secret correspondant.",
+      "souplesse": "Ce repère n'est pas un quota aveugle : un profil peut justifier davantage d'informations initiales, mais il doit alors compenser par preuves, messages ou changements d'interprétation réellement progressifs."
+    },
+    "garde_fou": "Éviter à la fois la fiche saturée d'indices dès l'ouverture et la rétention arbitraire qui empêcherait de jouer. La chronologie doit créer une progression narrative, pas cacher le scénario."
+  },
+  "doctrine_generation_concrete": {
+    "statut": "renforcement contractuel de la génération concrète, humaine et non procédurale",
+    "portee": "ajout de doctrine de profil uniquement ; aucun paramètre structuré, aucune mécanique et aucune autre consigne du profil ne sont modifiés",
+    "regles": [
+      "Les actions et votes doivent être formulés comme des gestes ou décisions qui engagent des personnes, des relations, des responsabilités, des protections, des risques ou des conséquences visibles, plutôt que comme la simple exécution correcte d'une procédure d'enquête",
+      "La progression de l'enquête ne doit pas être fournie principalement par une succession de contrôles, vérifications techniques, manipulations de documents, inventaires, procédures institutionnelles ou étapes administratives",
+      "Une action du moteur ne doit pas interroger, accuser, convaincre, négocier, obtenir un aveu, déterminer ce qu'un autre personnage accepte ni construire l'argumentation à la place des joueurs ; elle doit produire un changement objectivable et laisser la parole, l'interprétation et la confrontation aux joueurs",
+      "Une action technique ou investigative ne doit être retenue comme action de jeu que si elle ouvre ou ferme une possibilité, expose ou protège quelqu'un, engage une responsabilité, crée un coût, modifie un accès, rend une information réellement disponible ou transforme une décision humaine",
+      "Toute preuve, information ou suspicion importante doit distinguer le fait effectivement acquis ou présenté de la conclusion qu'il permet ; une orientation publique du soupçon ne doit changer que lorsqu'un fait, une publication ou une décision réellement publique justifie ce changement dans la fiction",
+      "Une information acquise en cours de jeu doit modifier ce que les personnages peuvent défendre, risquer, protéger, décider, révéler ou voter ; elle ne doit pas seulement compléter une chaîne documentaire ou confirmer sans conséquence ce qui était déjà jouable",
+      "Le statut, l'autorité, les accès et les moyens d'un personnage doivent être établis dans la fiction avant qu'une action ne les mobilise ; un bouton ne doit pas créer un pouvoir, un accès ou une capacité que le personnage ne possède pas",
+      "Les fins doivent traduire la compréhension ou l'incompréhension de l'affaire en conséquences humaines, relationnelles et collectives réellement liées aux preuves, décisions, protections et coûts joués ; elles ne doivent pas se réduire à annoncer qu'une conclusion logique était correcte ou incorrecte"
+    ]
+  },
+  "doctrine_generation_concrete_0_981ai_bis": {
+    "statut": "profil aligne sur la generation concrete",
+    "portee": "texte de profil uniquement ; aucune modification de moteur, de scenario, de vote, de jauge, de condition ou d interface",
+    "regles": [
+      "traduire les jauges et axes internes en manifestations fictionnelles visibles pour les joueurs",
+      "formuler actions et votes comme gestes ou decisions de fiction",
+      "distinguer objet de preuve, conclusion permise",
+      "creer les faits concrets necessaires pendant la generation initiale plutot qu en correction tardive"
+    ]
+  },
+  "anti_redite": true,
+  "densite_jeu": {
+    "prereglage": "riche",
+    "base_prereglage": "riche",
+    "actions_candidates_personnage_tour": 10,
+    "suspicions_actives_personnage": 7,
+    "profondeur_chaine": 5,
+    "atomes_prerequis": 4
+  },
+  "referentiel_resultats_personnels": "intrigarium.scores.v1",
+  "variante_structurelle_verite": {
+    "format": "intrigarium.variante_structurelle_verite.v1",
+    "axe": "Nature de la vérité centrale",
+    "selection_auteur": {
+      "mode": "tirage_selon_profil",
+      "variante_forcee_id": ""
+    },
+    "possibilites": [
+      {
+        "id": "coupable_joueur",
+        "nom": "Coupable joueur",
+        "description": "L'un des personnages incarnés est responsable du méfait.",
+        "probabilite": 34.0,
+        "contrat_positif": "L'un des personnages incarnés est responsable du méfait. Sa responsabilité est intentionnelle et son agence est assumée. Il possède des raisons concrètes de protéger sa responsabilité ou d'orienter l'enquête ailleurs, sans être privé de son objectif personnel propre."
+      },
+      {
+        "id": "responsable_hors_scene",
+        "nom": "Responsable hors scène",
+        "description": "Un personnage non joueur et non incarnable est responsable du méfait.",
+        "probabilite": 33.0,
+        "contrat_positif": "Un personnage non joueur et non incarnable est responsable du méfait. Sa responsabilité est intentionnelle et son agence est assumée. Aucun personnage incarné ne doit être secrètement transformé en véritable responsable principal."
+      },
+      {
+        "id": "accident",
+        "nom": "Accident",
+        "description": "Le méfait apparent résulte en réalité d'un accident ou d'un enchaînement contingent sans volonté initiale de nuire.",
+        "probabilite": 33.0,
+        "contrat_positif": "La vérité centrale est accidentelle ou contingente : il n'existe pas de responsable intentionnel principal à désigner. Des fautes secondaires, mensonges, dissimulations ou responsabilités périphériques peuvent exister, mais ils ne doivent pas convertir l'accident en méfait volontaire."
+      }
+    ]
+  }
+}
